@@ -1,0 +1,48 @@
+{
+  "run_id": "20261216T015815Z",
+  "expected_nodes": "intermediates only; endpoints excluded",
+  "eligibility": "same fully mapped branches as the original comparison; incomplete branches excluded",
+  "testharness_assets": {
+    "total": 79,
+    "single_expected_node_require_one": 68,
+    "require_two": 11
+  },
+  "branches": {
+    "total": 159,
+    "matched": 132,
+    "rate": 0.8301886792452831,
+    "mean_ndcg_at_500": 0.287887108401496
+  },
+  "node_occurrences": {
+    "total": 650,
+    "matched": 213,
+    "rate": 0.32769230769230767,
+    "mean_ndcg_at_500": 0.09230259730424797
+  },
+  "unique_pair_node_assets": {
+    "total": 355,
+    "matched": 114,
+    "rate": 0.3211267605633803,
+    "mean_ndcg_at_500": 0.08944707998467522
+  },
+  "pairs": {
+    "selected": 100,
+    "with_assessable_multihop_reference": 70,
+    "with_any_intermediate_match": 53
+  },
+  "excluded": {
+    "direct_branches": 3,
+    "mapping_incomplete_branches": 50
+  },
+  "checks": {
+    "parity_with_existing_pinned_testharness_profile": true
+  },
+  "inputs_sha256": {
+    "pathfinder-assets/runs/ci/full-testharness-20261214T144428Z/suite.json": "f78ab2452575b223d63a93c65d937d23d3e062fcd877496d67ff8f58597738a8",
+    "pathfinder-drugmechdb/runs/ci/20261216T015815Z/per-reference.json": "3123e8ab61412426e2777cc3a299404b6fcc18c0cd636daf7a7dfd348e676371",
+    "pathfinder-drugmechdb/runs/ci/20261216T015815Z/per-pair.json": "1afa23f1ff2cb8362e593ef251a65379ab312ad88ca72a13bd8c00406b46d55c",
+    "pathfinder-drugmechdb/notebooks/outputs/random100/paths.csv": "96d81e48663732a313a0555eb035247f60ddf18a0ccd572a9c6009191fbbde40",
+    "pathfinder-drugmechdb/notebooks/outputs/random100/branches.csv": "9a5e22c049aa8c85a050e7b1f8ac3c0f0637d0b0f2138f0ec388153315a94818"
+  },
+  "script_sha256": "7797a3b76f9673a7dc36b90ac687e92a9f4f5697ed15c8948558e1c2a754cd6f"
+}

@@ -1,0 +1,7 @@
+{
+  "all_440_sources_processed": true,
+  "all_candidate_matches_verified_against_saved_graph_records": true,
+  "unresolved_normalization_has_no_original_id_fallback": true,
+  "preferred_first_sensitivity_reproduces_original_440_mappings": true,
+  "ambiguous_candidates_verified_against_ci": true
+}

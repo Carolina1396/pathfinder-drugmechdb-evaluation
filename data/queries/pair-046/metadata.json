@@ -1,0 +1,15 @@
+{
+  "url": "https://shepherd.ci.transltr.io/aragorn/query",
+  "started_at_utc": "2026-12-16T02:04:11.439434+00:00",
+  "http_status": 200,
+  "response_sha256": "5aa0d4bcb2ba28e1687a6be36fdd4278aba1db32a2e3059bf7c2c94275c3ec68",
+  "response_bytes": 3404206,
+  "elapsed_seconds": 11.785769750000327,
+  "completed_at_utc": "2026-12-16T02:04:23.225206+00:00",
+  "execution_status": "response_received",
+  "service_status": "Success",
+  "returned_analyses": 500,
+  "data_release_versions": {
+    "infores:dogpark-tier0": "1.0.2"
+  }
+}

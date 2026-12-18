@@ -1,0 +1,29 @@
+{
+  "source_ids": 440,
+  "normalizer_resolved": 422,
+  "status_counts": {
+    "graph_unique": 412,
+    "normalizer_unresolved": 18,
+    "graph_unmapped": 9,
+    "graph_ambiguous": 1
+  },
+  "change_counts": {
+    "unchanged": 439,
+    "lost_or_ambiguous": 1
+  },
+  "preferred_id_direct_graph_key_match": 342,
+  "any_normalized_id_direct_graph_key_match": 342,
+  "unique_graph_matches": 412,
+  "unique_matches_outside_strict_equivalents": 71,
+  "query_ready_pairs": 98,
+  "newly_query_ready_pairs": [],
+  "reference_paths": 212,
+  "mapping_eligible_paths": 160,
+  "saved_response_assessable_paths": 160,
+  "exact_recovered_paths": 3,
+  "graph_records_matched": 407,
+  "matched_records_without_saved_ci_evidence": [
+    "MONDO:0000837"
+  ],
+  "intermediate_occurrences": 833
+}

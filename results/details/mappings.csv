@@ -1,0 +1,441 @@
+source_id,names,types,pairs,roles,normalizer_preferred_id,graph_id,status,graph_candidates,node_type
+CHEBI:16330,"[""17β-hydroxy-5α-androstan-3-one""]","[""ChemicalSubstance""]","[""pair-091""]","[""intermediate""]",CHEBI:16330,CHEBI:16330,graph_unique,"[""CHEBI:16330""]",Chemical substance
+CHEBI:36161,"[""hematin""]","[""ChemicalSubstance""]","[""pair-051""]","[""intermediate""]",CHEBI:36161,CHEBI:36161,graph_unique,"[""CHEBI:36161""]",Chemical substance
+CHEBI:4575,"[""Dihydromorphine""]","[""ChemicalSubstance""]","[""pair-018""]","[""intermediate""]",CHEBI:4575,CHEBI:4575,graph_unique,"[""CHEBI:4575""]",Chemical substance
+CHEBI:80270,"[""Glucagon-like peptide 1""]","[""ChemicalSubstance""]","[""pair-074""]","[""intermediate""]",CHEBI:80270,CHEBI:80270,graph_unique,"[""CHEBI:80270""]",Chemical substance
+CHEBI:86320,"[""1α,25-dihydroxyvitamin D2""]","[""ChemicalSubstance""]","[""pair-049""]","[""intermediate""]",CHEBI:86320,CHEBI:86320,graph_unique,"[""CHEBI:86320""]",Chemical substance
+CL:0000092,"[""Osteoclast""]","[""Cell""]","[""pair-057""]","[""intermediate""]",CL:0000092,CL:0000092,graph_unique,"[""CL:0000092""]",Cell
+CL:0000101,"[""Sensory neuron""]","[""Cell""]","[""pair-011""]","[""intermediate""]",CL:0000101,CL:0000101,graph_unique,"[""CL:0000101""]",Cell
+CL:0000542,"[""Lymphocyte""]","[""Cell""]","[""pair-088""]","[""intermediate""]",CL:0000542,CL:0000542,graph_unique,"[""CL:0000542""]",Cell
+CL:0000763,"[""Myeloid cell""]","[""Cell""]","[""pair-082""]","[""intermediate""]",CL:0000763,CL:0000763,graph_unique,"[""CL:0000763""]",Cell
+DB:DB00153,"[""ergocalciferol""]","[""Drug""]","[""pair-049""]","[""drug""]",CHEBI:27300,CHEBI:27300,graph_unique,"[""CHEBI:27300""]",Drug
+DB:DB00624,"[""Testosterone cypionate""]","[""Drug""]","[""pair-055""]","[""drug""]",CHEBI:17347,CHEBI:17347,graph_unique,"[""CHEBI:17347""]",Drug
+DB:DB01430,"[""almitrine""]","[""Drug""]","[""pair-053""]","[""drug""]",CHEBI:53778,CHEBI:53778,graph_unique,"[""CHEBI:53778""]",Drug
+DB:DB05812,"[""abiraterone acetate""]","[""Drug""]","[""pair-091""]","[""drug""]",CHEBI:68642,CHEBI:68642,graph_unique,"[""CHEBI:68642""]",Drug
+DB:DB08797,"[""Salicylamide""]","[""Drug""]","[""pair-093""]","[""drug""]",CHEBI:32114,CHEBI:32114,graph_unique,"[""CHEBI:32114""]",Drug
+DB:DB08918,"[""Levomilnacipran""]","[""Drug""]","[""pair-013""]","[""drug""]",CHEBI:136040,CHEBI:136040,graph_unique,"[""CHEBI:136040""]",Drug
+DB:DB09310,"[""Catridecacog""]","[""Drug""]","[""pair-005""]","[""drug""]",UMLS:C3709760,UMLS:C3709760,graph_unique,"[""UMLS:C3709760""]",Drug
+GO:0001516,"[""prostaglandin biosynthetic process""]","[""BiologicalProcess""]","[""pair-029"", ""pair-031"", ""pair-035"", ""pair-045"", ""pair-046"", ""pair-061"", ""pair-065"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-070"", ""pair-080"", ""pair-100""]","[""intermediate""]",GO:0001516,GO:0001516,graph_unique,"[""GO:0001516""]",Biological process
+GO:0001659,"[""Temperature Homeostasis""]","[""BiologicalProcess""]","[""pair-093""]","[""intermediate""]",GO:0001659,GO:0001659,graph_unique,"[""GO:0001659""]",Biological process
+GO:0002154,"[""Thyroid hormone mediated signaling pathway""]","[""BiologicalProcess""]","[""pair-030""]","[""intermediate""]",GO:0002154,GO:0002154,graph_unique,"[""GO:0002154""]",Biological process
+GO:0003006,"[""Developmental process involved in reproduction""]","[""BiologicalProcess""]","[""pair-081""]","[""intermediate""]",GO:0003006,GO:0003006,graph_unique,"[""GO:0003006""]",Biological process
+GO:0003035,"[""detection of increased carbon dioxide by carotid body chemoreceptor signaling""]","[""BiologicalProcess""]","[""pair-053""]","[""intermediate""]",GO:0003035,GO:0003035,graph_unique,"[""GO:0003035""]",Biological process
+GO:0003039,"[""detection of reduced oxygen by carotid body chemoreceptor signaling""]","[""BiologicalProcess""]","[""pair-053""]","[""intermediate""]",GO:0003039,GO:0003039,graph_unique,"[""GO:0003039""]",Biological process
+GO:0003092,"[""Renal water retention""]","[""BiologicalProcess""]","[""pair-010""]","[""intermediate""]",GO:0003092,GO:0003092,graph_unique,"[""GO:0003092""]",Biological process
+GO:0004016,"[""adenylate cyclase activity""]","[""BiologicalProcess""]","[""pair-096""]","[""intermediate""]",GO:0004016,GO:0004016,graph_unique,"[""GO:0004016""]",Biological process
+GO:0004558,"[""alpha-1,4-glucosidase activity""]","[""MolecularActivity""]","[""pair-075""]","[""intermediate""]",GO:0004558,GO:0004558,graph_unique,"[""GO:0004558""]",Molecular activity
+GO:0004969,"[""histamine receptor activity""]","[""MolecularActivity""]","[""pair-092""]","[""intermediate""]",GO:0004969,GO:0004969,graph_unique,"[""GO:0004969""]",Molecular activity
+GO:0005764,"[""lysosome""]","[""CellularComponent""]","[""pair-075""]","[""intermediate""]",GO:0005764,GO:0005764,graph_unique,"[""GO:0005764""]",Cellular component
+GO:0005840,"[""ribosome""]","[""CellularComponent""]","[""pair-073""]","[""intermediate""]",GO:0005840,GO:0005840,graph_unique,"[""GO:0005840""]",Cellular component
+GO:0005955,"[""Calcineurin complex""]","[""CellularComponent""]","[""pair-077""]","[""intermediate""]",GO:0005955,GO:0005955,graph_unique,"[""GO:0005955""]",Cellular component
+GO:0006198,"[""cAMP catabolic process""]","[""BiologicalProcess""]","[""pair-096""]","[""intermediate""]",GO:0006198,GO:0006198,graph_unique,"[""GO:0006198""]",Biological process
+GO:0006260,"[""Bacterial DNA replication"", ""DNA replication""]","[""BiologicalProcess""]","[""pair-017"", ""pair-047"", ""pair-050"", ""pair-088""]","[""intermediate""]",GO:0006260,GO:0006260,graph_unique,"[""GO:0006260""]",Biological process
+GO:0006265,"[""DNA topological change""]","[""BiologicalProcess""]","[""pair-039"", ""pair-072""]","[""intermediate""]",GO:0006265,GO:0006265,graph_unique,"[""GO:0006265""]",Biological process
+GO:0006281,"[""DNA repair""]","[""BiologicalProcess""]","[""pair-094""]","[""intermediate""]",GO:0006281,GO:0006281,graph_unique,"[""GO:0006281""]",Biological process
+GO:0006283,"[""Transcription-coupled nucleotide-excision repair""]","[""BiologicalProcess""]","[""pair-094""]","[""intermediate""]",GO:0006283,GO:0006283,graph_unique,"[""GO:0006283""]",Biological process
+GO:0006351,"[""Transcription, DNA-templated""]","[""BiologicalProcess""]","[""pair-088""]","[""intermediate""]",GO:0006351,GO:0006351,graph_unique,"[""GO:0006351""]",Biological process
+GO:0006412,"[""translation""]","[""BiologicalProcess""]","[""pair-008"", ""pair-041"", ""pair-058"", ""pair-073"", ""pair-079"", ""pair-095"", ""pair-097""]","[""intermediate""]",GO:0006412,GO:0006412,graph_unique,"[""GO:0006412""]",Biological process
+GO:0006702,"[""androgen biosynthetic process""]","[""BiologicalProcess""]","[""pair-091""]","[""intermediate""]",GO:0006702,GO:0006702,graph_unique,"[""GO:0006702""]",Biological process
+GO:0006704,"[""glucocorticoid biosynthetic process""]","[""BiologicalProcess""]","[""pair-091""]","[""intermediate""]",GO:0006704,GO:0006704,graph_unique,"[""GO:0006704""]",Biological process
+GO:0006814,"[""sodium ion transport""]","[""BiologicalProcess""]","[""pair-060"", ""pair-062""]","[""intermediate""]",GO:0006814,GO:0006814,graph_unique,"[""GO:0006814""]",Biological process
+GO:0006939,"[""Smooth muscle contraction""]","[""BiologicalProcess""]","[""pair-001""]","[""intermediate""]",GO:0006939,GO:0006939,graph_unique,"[""GO:0006939""]",Biological process
+GO:0006954,"[""Inflammation"", ""Inflammatory response"", ""inflammatory response""]","[""BiologicalProcess""]","[""pair-002"", ""pair-009"", ""pair-018"", ""pair-020"", ""pair-026"", ""pair-027"", ""pair-028"", ""pair-029"", ""pair-031"", ""pair-035"", ""pair-037"", ""pair-045"", ""pair-046"", ""pair-048"", ""pair-059"", ""pair-061"", ""pair-065"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-070"", ""pair-077"", ""pair-080"", ""pair-086"", ""pair-092"", ""pair-100""]","[""intermediate""]",GO:0006954,GO:0006954,graph_unique,"[""GO:0006954""]",Biological process
+GO:0006979,"[""Response to oxidative stress""]","[""BiologicalProcess""]","[""pair-003""]","[""intermediate""]",GO:0006979,GO:0006979,graph_unique,"[""GO:0006979""]",Biological process
+GO:0007041,"[""lysosomal transport""]","[""BiologicalProcess""]","[""pair-075""]","[""intermediate""]",GO:0007041,GO:0007041,graph_unique,"[""GO:0007041""]",Biological process
+GO:0007049,"[""Cell cycle""]","[""BiologicalProcess""]","[""pair-094""]","[""intermediate""]",GO:0007049,GO:0007049,graph_unique,"[""GO:0007049""]",Biological process
+GO:0007585,"[""respiratory gaseous exchange by respiratory system""]","[""BiologicalProcess""]","[""pair-053""]","[""intermediate""]",GO:0007585,GO:0007585,graph_unique,"[""GO:0007585""]",Biological process
+GO:0007600,"[""sensory perception""]","[""BiologicalProcess""]","[""pair-060"", ""pair-062""]","[""intermediate""]",GO:0007600,GO:0007600,graph_unique,"[""GO:0007600""]",Biological process
+GO:0008203,"[""cholesterol metabolic process""]","[""BiologicalProcess""]","[""pair-091""]","[""intermediate""]",GO:0008203,GO:0008203,graph_unique,"[""GO:0008203""]",Biological process
+GO:0008219,"[""Cell death""]","[""BiologicalProcess""]","[""pair-003""]","[""intermediate""]",GO:0008219,GO:0008219,graph_unique,"[""GO:0008219""]",Biological process
+GO:0008237,"[""Metallopeptidase activity""]","[""BiologicalProcess""]","[""pair-006""]","[""intermediate""]",GO:0008237,GO:0008237,graph_unique,"[""GO:0008237""]",Biological process
+GO:0008283,"[""Cell population proliferation""]","[""BiologicalProcess""]","[""pair-042"", ""pair-089"", ""pair-094""]","[""intermediate""]",GO:0008283,GO:0008283,graph_unique,"[""GO:0008283""]",Biological process
+GO:0008800,"[""beta-lactamase activity""]","[""MolecularActivity""]","[""pair-034""]","[""intermediate""]",GO:0008800,GO:0008800,graph_unique,"[""GO:0008800""]",Molecular activity
+GO:0008955,"[""peptidoglycan glycosyltransferase activity""]","[""MolecularActivity""]","[""pair-019""]","[""intermediate""]",GO:0008955,GO:0008955,graph_unique,"[""GO:0008955""]",Molecular activity
+GO:0009252,"[""peptidoglycan biosynthetic process""]","[""BiologicalProcess""]","[""pair-021"", ""pair-024"", ""pair-038"", ""pair-044"", ""pair-052"", ""pair-087""]","[""intermediate""]",GO:0009252,GO:0009252,graph_unique,"[""GO:0009252""]",Biological process
+GO:0009273,"[""peptidoglycan-based cell wall biogenesis""]","[""BiologicalProcess""]","[""pair-021"", ""pair-024"", ""pair-038"", ""pair-044"", ""pair-052"", ""pair-087""]","[""intermediate""]",GO:0009273,GO:0009273,graph_unique,"[""GO:0009273""]",Biological process
+GO:0015935,"[""small ribosomal subunit""]","[""CellularComponent""]","[""pair-041""]","[""intermediate""]",GO:0015935,GO:0015935,graph_unique,"[""GO:0015935""]",Cellular component
+GO:0016575,"[""histone deacetylation""]","[""BiologicalProcess""]","[""pair-012""]","[""intermediate""]",,,normalizer_unresolved,[],Biological process
+GO:0018104,"[""peptidoglycan-protein cross-linking""]","[""BiologicalProcess""]","[""pair-019""]","[""intermediate""]",GO:0018104,GO:0018104,graph_unique,"[""GO:0018104""]",Biological process
+GO:0019079,"[""Viral genome replication""]","[""BiologicalProcess""]","[""pair-007""]","[""intermediate""]",GO:0019079,GO:0019079,graph_unique,"[""GO:0019079""]",Biological process
+GO:0019233,"[""Sensory perception of pain"", ""sensory perception of pain""]","[""BiologicalProcess""]","[""pair-096"", ""pair-098""]","[""intermediate""]",GO:0019233,GO:0019233,graph_unique,"[""GO:0019233""]",Biological process
+GO:0019370,"[""leukotriene biosynthetic process""]","[""BiologicalProcess""]","[""pair-027"", ""pair-029"", ""pair-031"", ""pair-035"", ""pair-045"", ""pair-046"", ""pair-061"", ""pair-065"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-080"", ""pair-100""]","[""intermediate""]",GO:0019370,GO:0019370,graph_unique,"[""GO:0019370""]",Biological process
+GO:0030073,"[""Insulin secretion""]","[""BiologicalProcess""]","[""pair-074""]","[""intermediate""]",GO:0030073,GO:0030073,graph_unique,"[""GO:0030073""]",Biological process
+GO:0030282,"[""Bone mineralization""]","[""BiologicalProcess""]","[""pair-016""]","[""intermediate""]",GO:0030282,GO:0030282,graph_unique,"[""GO:0030282""]",Biological process
+GO:0030421,"[""Defecation""]","[""BiologicalProcess""]","[""pair-084""]","[""intermediate""]",GO:0030421,GO:0030421,graph_unique,"[""GO:0030421""]",Biological process
+GO:0030432,"[""peristalsis""]","[""BiologicalProcess""]","[""pair-054""]","[""intermediate""]",GO:0030432,GO:0030432,graph_unique,"[""GO:0030432""]",Biological process
+GO:0030520,"[""Intracellular estrogen receptor signaling pathway""]","[""BiologicalProcess""]","[""pair-042"", ""pair-066""]","[""intermediate""]",GO:0030520,GO:0030520,graph_unique,"[""GO:0030520""]",Biological process
+GO:0030521,"[""Androgen receptor signaling pathway""]","[""BiologicalProcess""]","[""pair-055"", ""pair-081""]","[""intermediate""]",GO:0030521,GO:0030521,graph_unique,"[""GO:0030521""]",Biological process
+GO:0031012,"[""Extracellular matrix""]","[""CellularComponent""]","[""pair-006""]","[""intermediate""]",GO:0031012,GO:0031012,graph_unique,"[""GO:0031012""]",Cellular component
+GO:0031504,"[""peptidoglycan-based cell wall organization""]","[""BiologicalProcess""]","[""pair-019""]","[""intermediate""]",GO:0031504,GO:0031504,graph_unique,"[""GO:0031504""]",Biological process
+GO:0032623,"[""Interleukin-2 production""]","[""BiologicalProcess""]","[""pair-077""]","[""intermediate""]",GO:0032623,GO:0032623,graph_unique,"[""GO:0032623""]",Biological process
+GO:0032782,"[""Bile acid secretion""]","[""BiologicalProcess""]","[""pair-036""]","[""intermediate""]",GO:0032782,GO:0032782,graph_unique,"[""GO:0032782""]",Biological process
+GO:0033028,"[""Myeloid cell apoptotic process""]","[""BiologicalProcess""]","[""pair-082""]","[""intermediate""]",GO:0033028,GO:0033028,graph_unique,"[""GO:0033028""]",Biological process
+GO:0033764,"[""steroid dehydrogenase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor""]","[""MolecularActivity""]","[""pair-091""]","[""intermediate""]",GO:0033764,GO:0033764,graph_unique,"[""GO:0033764""]",Molecular activity
+GO:0035264,"[""Multicellular organism growth""]","[""BiologicalProcess""]","[""pair-078""]","[""intermediate""]",GO:0035264,GO:0035264,graph_unique,"[""GO:0035264""]",Biological process
+GO:0035623,"[""renal glucose absorption""]","[""BiologicalProcess""]","[""pair-004""]","[""intermediate""]",GO:0035623,GO:0035623,graph_unique,"[""GO:0035623""]",Biological process
+GO:0035932,"[""aldosterone secretion""]","[""BiologicalProcess""]","[""pair-090""]","[""intermediate""]",GO:0035932,GO:0035932,graph_unique,"[""GO:0035932""]",Biological process
+GO:0039693,"[""viral DNA replication""]","[""BiologicalProcess""]","[""pair-022""]","[""intermediate""]",GO:0039693,GO:0039693,graph_unique,"[""GO:0039693""]",Biological process
+GO:0042098,"[""T cell proliferation""]","[""BiologicalProcess""]","[""pair-077""]","[""intermediate""]",GO:0042098,GO:0042098,graph_unique,"[""GO:0042098""]",Biological process
+GO:0042110,"[""T cell activation""]","[""BiologicalProcess""]","[""pair-077""]","[""intermediate""]",GO:0042110,GO:0042110,graph_unique,"[""GO:0042110""]",Biological process
+GO:0042167,"[""heme catabolic process""]","[""BiologicalProcess""]","[""pair-095""]","[""intermediate""]",GO:0042167,GO:0042167,graph_unique,"[""GO:0042167""]",Biological process
+GO:0042310,"[""Vasoconstriction"", ""vasoconstriction""]","[""BiologicalProcess""]","[""pair-026"", ""pair-064"", ""pair-071"", ""pair-090"", ""pair-099""]","[""intermediate""]",GO:0042310,GO:0042310,graph_unique,"[""GO:0042310""]",Biological process
+GO:0042373,"[""Vitamin K metabolic process""]","[""BiologicalProcess""]","[""pair-043""]","[""intermediate""]",GO:0042373,GO:0042373,graph_unique,"[""GO:0042373""]",Biological process
+GO:0043627,"[""Response to estrogen""]","[""BiologicalProcess""]","[""pair-057"", ""pair-083""]","[""intermediate""]",GO:0043627,GO:0043627,graph_unique,"[""GO:0043627""]",Biological process
+GO:0044391,"[""ribosomal subunit""]","[""CellularComponent""]","[""pair-097""]","[""intermediate""]",GO:0044391,GO:0044391,graph_unique,"[""GO:0044391""]",Cellular component
+GO:0045453,"[""Bone resorption""]","[""BiologicalProcess""]","[""pair-057""]","[""intermediate""]",GO:0045453,,graph_ambiguous,"[""GO:0045453"", ""MONDO:0000837""]",Biological process
+GO:0045777,"[""positive regulation of blood pressure""]","[""BiologicalProcess""]","[""pair-090""]","[""intermediate""]",GO:0045777,GO:0045777,graph_unique,"[""GO:0045777""]",Biological process
+GO:0045907,"[""Vasoconstriction""]","[""BiologicalProcess""]","[""pair-001""]","[""intermediate""]",GO:0045907,GO:0045907,graph_unique,"[""GO:0045907""]",Biological process
+GO:0046849,"[""Bone remodeling""]","[""BiologicalProcess""]","[""pair-057""]","[""intermediate""]",GO:0046849,GO:0046849,graph_unique,"[""GO:0046849""]",Biological process
+GO:0048245,"[""eosinophil chemotaxis""]","[""BiologicalProcess""]","[""pair-069""]","[""intermediate""]",GO:0048245,GO:0048245,graph_unique,"[""GO:0048245""]",Biological process
+GO:0050847,"[""Progesterone receptor signaling pathway""]","[""BiologicalProcess""]","[""pair-066""]","[""intermediate""]",GO:0050847,GO:0050847,graph_unique,"[""GO:0050847""]",Biological process
+GO:0050900,"[""Immune Cell Funciton""]","[""BiologicalProcess""]","[""pair-029""]","[""intermediate""]",GO:0050900,GO:0050900,graph_unique,"[""GO:0050900""]",Biological process
+GO:0051610,"[""Serotonin uptake""]","[""BiologicalProcess""]","[""pair-013"", ""pair-098""]","[""intermediate""]",GO:0051610,GO:0051610,graph_unique,"[""GO:0051610""]",Biological process
+GO:0051620,"[""Noradrenaline uptake"", ""Norepinephrine uptake""]","[""BiologicalProcess""]","[""pair-013"", ""pair-098""]","[""intermediate""]",GO:0051620,GO:0051620,graph_unique,"[""GO:0051620""]",Biological process
+GO:0060081,"[""Membrane hyperpolarization""]","[""BiologicalProcess""]","[""pair-001""]","[""intermediate""]",GO:0060081,GO:0060081,graph_unique,"[""GO:0060081""]",Biological process
+GO:0060096,"[""Serotonin secretion, neurotransmission""]","[""BiologicalProcess""]","[""pair-013"", ""pair-098""]","[""intermediate""]",GO:0060096,GO:0060096,graph_unique,"[""GO:0060096""]",Biological process
+GO:0060396,"[""Growth hormone receptor signaling pathway""]","[""BiologicalProcess""]","[""pair-078""]","[""intermediate""]",GO:0060396,GO:0060396,graph_unique,"[""GO:0060396""]",Biological process
+GO:0060767,"[""epithelial cell proliferation involved in prostate gland development""]","[""BiologicalProcess""]","[""pair-091""]","[""intermediate""]",GO:0060767,GO:0060767,graph_unique,"[""GO:0060767""]",Biological process
+GO:0061370,"[""testosterone biosynthetic process""]","[""BiologicalProcess""]","[""pair-091""]","[""intermediate""]",GO:0061370,GO:0061370,graph_unique,"[""GO:0061370""]",Biological process
+GO:0061533,"[""Norepinephrine secretion, neurotransmission""]","[""BiologicalProcess""]","[""pair-013"", ""pair-098""]","[""intermediate""]",GO:0061533,GO:0061533,graph_unique,"[""GO:0061533""]",Biological process
+GO:0070091,"[""Glucagon secretion""]","[""BiologicalProcess""]","[""pair-074""]","[""intermediate""]",GO:0070091,GO:0070091,graph_unique,"[""GO:0070091""]",Biological process
+GO:0070254,"[""Mucus secretion""]","[""BiologicalProcess""]","[""pair-085""]","[""intermediate""]",GO:0070254,GO:0070254,graph_unique,"[""GO:0070254""]",Biological process
+GO:0070294,"[""Renal sodium ion reabsorption""]","[""BiologicalProcess""]","[""pair-010""]","[""intermediate""]",GO:0070294,GO:0070294,graph_unique,"[""GO:0070294""]",Biological process
+GO:0070460,"[""Thyroid-stimulating hormone secretion""]","[""BiologicalProcess""]","[""pair-030""]","[""intermediate""]",GO:0070460,GO:0070460,graph_unique,"[""GO:0070460""]",Biological process
+GO:0070509,"[""Transmembrane calcium influx""]","[""BiologicalProcess""]","[""pair-001""]","[""intermediate""]",GO:0070509,GO:0070509,graph_unique,"[""GO:0070509""]",Biological process
+GO:0070561,"[""vitamin D receptor signaling pathway""]","[""BiologicalProcess""]","[""pair-049""]","[""intermediate""]",GO:0070561,GO:0070561,graph_unique,"[""GO:0070561""]",Biological process
+GO:0070884,"[""calcineurin-NFAT signaling cascade""]","[""BiologicalProcess""]","[""pair-077""]","[""intermediate""]",GO:0070884,GO:0070884,graph_unique,"[""GO:0070884""]",Biological process
+GO:0071385,"[""cellular response to glucocorticoid stimulus""]","[""BiologicalProcess""]","[""pair-028""]","[""intermediate""]",GO:0071385,GO:0071385,graph_unique,"[""GO:0071385""]",Biological process
+GO:0071420,"[""cellular response to histamine""]","[""BiologicalProcess""]","[""pair-092""]","[""intermediate""]",GO:0071420,GO:0071420,graph_unique,"[""GO:0071420""]",Biological process
+GO:0071897,"[""DNA biosynthetic process""]","[""BiologicalProcess""]","[""pair-095""]","[""intermediate""]",GO:0071897,GO:0071897,graph_unique,"[""GO:0071897""]",Biological process
+GO:0071972,"[""peptidoglycan L,D-transpeptidase activity""]","[""MolecularActivity""]","[""pair-019""]","[""intermediate""]",GO:0071972,GO:0071972,graph_unique,"[""GO:0071972""]",Molecular activity
+GO:0072378,"[""Blood coagulation, fibrin clot formation"", ""blood coagulation, fibrin clot formation""]","[""BiologicalProcess""]","[""pair-005"", ""pair-043""]","[""intermediate""]",GO:0072378,GO:0072378,graph_unique,"[""GO:0072378""]",Biological process
+GO:0086010,"[""membrane depolarization during action potential""]","[""BiologicalProcess""]","[""pair-060"", ""pair-062""]","[""intermediate""]",GO:0086010,GO:0086010,graph_unique,"[""GO:0086010""]",Biological process
+GO:0090592,"[""DNA synthesis involved in DNA replication""]","[""BiologicalProcess""]","[""pair-014""]","[""intermediate""]",GO:0090592,GO:0090592,graph_unique,"[""GO:0090592""]",Biological process
+GO:0098708,"[""glucose import across plasma membrane""]","[""BiologicalProcess""]","[""pair-004""]","[""intermediate""]",GO:0098708,GO:0098708,graph_unique,"[""GO:0098708""]",Biological process
+GO:0098870,"[""action potential propagation""]","[""BiologicalProcess""]","[""pair-040""]","[""intermediate""]",GO:0098870,GO:0098870,graph_unique,"[""GO:0098870""]",Biological process
+GO:0120054,"[""Intestinal motility""]","[""BiologicalProcess""]","[""pair-084""]","[""intermediate""]",GO:0120054,GO:0120054,graph_unique,"[""GO:0120054""]",Biological process
+GO:0140014,"[""Mitotic nuclear division""]","[""BiologicalProcess""]","[""pair-089""]","[""intermediate""]",GO:0140014,GO:0140014,graph_unique,"[""GO:0140014""]",Biological process
+GO:0150076,"[""neuroinflammatory response""]","[""BiologicalProcess""]","[""pair-064""]","[""intermediate""]",GO:0150076,GO:0150076,graph_unique,"[""GO:0150076""]",Biological process
+GO:1902850,"[""Microtubule cytoskeleton organization involved in mitosis""]","[""BiologicalProcess""]","[""pair-089""]","[""intermediate""]",GO:1902850,GO:1902850,graph_unique,"[""GO:1902850""]",Biological process
+GO:1904659,"[""glucose transmembrane transport""]","[""BiologicalProcess""]","[""pair-004""]","[""intermediate""]",GO:1904659,GO:1904659,graph_unique,"[""GO:1904659""]",Biological process
+GO:1905144,"[""Response to acetylcholine""]","[""BiologicalProcess""]","[""pair-084""]","[""intermediate""]",GO:1905144,GO:1905144,graph_unique,"[""GO:1905144""]",Biological process
+HP:0000989,"[""Pruritus"", ""Skin itching""]","[""PhenotypicFeature""]","[""pair-048"", ""pair-060"", ""pair-065"", ""pair-068""]","[""intermediate""]",HP:0000989,HP:0000989,graph_unique,"[""HP:0000989""]",Phenotypic feature
+HP:0001386,"[""Joint swelling""]","[""PhenotypicFeature""]","[""pair-023""]","[""intermediate""]",HP:0001386,HP:0001386,graph_unique,"[""HP:0001386""]",Phenotypic feature
+HP:0001945,"[""Fever""]","[""PhenotypicFeature""]","[""pair-086""]","[""intermediate""]",HP:0001945,HP:0001945,graph_unique,"[""HP:0001945""]",Phenotypic feature
+HP:0002665,"[""Lymphoma""]","[""PhenotypicFeature""]","[""pair-028"", ""pair-045"", ""pair-080""]","[""intermediate""]",MONDO:0005062,MONDO:0005062,graph_unique,"[""MONDO:0005062""]",Phenotypic feature
+HP:0002829,"[""Arthralgia""]","[""PhenotypicFeature""]","[""pair-023""]","[""intermediate""]",HP:0002829,HP:0002829,graph_unique,"[""HP:0002829""]",Phenotypic feature
+HP:0002960,"[""Autoimmunity""]","[""PhenotypicFeature""]","[""pair-002""]","[""intermediate""]",MONDO:0007179,MONDO:0007179,graph_unique,"[""MONDO:0007179""]",Phenotypic feature
+HP:0003074,"[""Hyperglycemia""]","[""PhenotypicFeature""]","[""pair-004"", ""pair-074""]","[""intermediate""]",MONDO:0002909,MONDO:0002909,graph_unique,"[""MONDO:0002909""]",Phenotypic feature
+HP:0005059,"[""Arthralgia/arthritis""]","[""PhenotypicFeature""]","[""pair-086""]","[""intermediate""]",HP:0005059,HP:0005059,graph_unique,"[""HP:0005059""]",Phenotypic feature
+HP:0007906,"[""Ocular hypertension""]","[""PhenotypicFeature""]","[""pair-006""]","[""intermediate""]",HP:0007906,HP:0007906,graph_unique,"[""HP:0007906""]",Phenotypic feature
+HP:0008249,"[""Thyroid hyperplasia""]","[""PhenotypicFeature""]","[""pair-030""]","[""intermediate""]",HP:0008249,HP:0008249,graph_unique,"[""HP:0008249""]",Phenotypic feature
+HP:0011104,"[""Abnormality of blood volume homeostasis""]","[""PhenotypicFeature""]","[""pair-010""]","[""intermediate""]",HP:0011104,HP:0011104,graph_unique,"[""HP:0011104""]",Phenotypic feature
+HP:0011123,"[""Inflammatory abnormality of the skin""]","[""PhenotypicFeature""]","[""pair-027"", ""pair-046"", ""pair-067""]","[""intermediate""]",MONDO:0002406,MONDO:0002406,graph_unique,"[""MONDO:0002406""]",Phenotypic feature
+HP:0012531,"[""Pain""]","[""PhenotypicFeature""]","[""pair-096""]","[""intermediate""]",HP:0012531,HP:0012531,graph_unique,"[""HP:0012531""]",Phenotypic feature
+HP:0020174,"[""Refractory drug response""]","[""PhenotypicFeature""]","[""pair-094""]","[""intermediate""]",HP:0020174,HP:0020174,graph_unique,"[""HP:0020174""]",Phenotypic feature
+HP:0030088,"[""Increased serum testosterone level""]","[""PhenotypicFeature""]","[""pair-091""]","[""intermediate""]",HP:0030088,HP:0030088,graph_unique,"[""HP:0030088""]",Phenotypic feature
+HP:0030900,"[""Pruritus on foot""]","[""PhenotypicFeature""]","[""pair-062""]","[""intermediate""]",HP:0030900,HP:0030900,graph_unique,"[""HP:0030900""]",Phenotypic feature
+HP:0031245,"[""Productive cough""]","[""PhenotypicFeature""]","[""pair-085""]","[""intermediate""]",HP:0031245,HP:0031245,graph_unique,"[""HP:0031245""]",Phenotypic feature
+HP:0031377,"[""Abnormal cell proliferation""]","[""PhenotypicFeature""]","[""pair-012"", ""pair-014"", ""pair-047""]","[""intermediate""]",HP:0031377,HP:0031377,graph_unique,"[""HP:0031377""]",Phenotypic feature
+HP:0032263,"[""Increased blood pressure""]","[""PhenotypicFeature""]","[""pair-099""]","[""intermediate""]",HP:0032263,HP:0032263,graph_unique,"[""HP:0032263""]",Phenotypic feature
+HP:4000007,"[""Bronchoconstriction""]","[""PhenotypicFeature""]","[""pair-015""]","[""intermediate""]",HP:4000007,HP:4000007,graph_unique,"[""HP:4000007""]",Phenotypic feature
+InterPro:IPR000114,"[""Ribosomal protein L16""]","[""GeneFamily""]","[""pair-079""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR000451,"[""NF-kappa-B/Dorsal""]","[""GeneFamily""]","[""pair-027""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR000477,"[""Reverse transcriptase domain""]","[""GeneFamily""]","[""pair-007""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR001211,"[""Phospholipase A2""]","[""GeneFamily""]","[""pair-037"", ""pair-059""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR001460,"[""Penicillin-binding protein, transpeptidase""]","[""GeneFamily""]","[""pair-021"", ""pair-024"", ""pair-044"", ""pair-052""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR001464,"[""Annexin""]","[""GeneFamily""]","[""pair-037"", ""pair-059""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR001696,"[""Voltage gated sodium channel, alpha subunit""]","[""GeneFamily""]","[""pair-040"", ""pair-060"", ""pair-062""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR012338,"[""Beta-lactamase/transpeptidase-like""]","[""GeneFamily""]","[""pair-034""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR013759,"[""DNA topoisomerase, type IIA, subunit B, C-terminal""]","[""GeneFamily""]","[""pair-039"", ""pair-072""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR013760,"[""DNA topoisomerase, type IIA-like domain superfamily""]","[""GeneFamily""]","[""pair-050""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR017320,"[""Histone deacetylase class II, eukaryotic-type""]","[""GeneFamily""]","[""pair-012""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR023088,"[""3'5'-cyclic nucleotide phosphodiesterase""]","[""GeneFamily""]","[""pair-096""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR035516,"[""DNA gyrase/topoisomerase IV, subunit A, C-terminal""]","[""GeneFamily""]","[""pair-050""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+InterPro:IPR035897,"[""Toll/interleukin-1 receptor homology (TIR) domain superfamily""]","[""GeneFamily""]","[""pair-002""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+MESH:C000600172,"[""delta4-abiraterone""]","[""Drug""]","[""pair-091""]","[""intermediate""]",MESH:C000600172,,graph_unmapped,[],Drug
+MESH:C005548,"[""pramocaine""]","[""Drug""]","[""pair-060"", ""pair-062""]","[""drug""]",CHEBI:8357,CHEBI:8357,graph_unique,"[""CHEBI:8357""]",Drug
+MESH:C005553,"[""Crotamiton""]","[""Drug""]","[""pair-011""]","[""drug""]",CHEBI:31439,CHEBI:31439,graph_unique,"[""CHEBI:31439""]",Drug
+MESH:C007088,"[""Clocortolone pivalate""]","[""Drug""]","[""pair-009""]","[""drug""]",CHEBI:59583,CHEBI:59582,graph_unique,"[""CHEBI:59582""]",Drug
+MESH:C007561,"[""Drostanolone propionate""]","[""Drug""]","[""pair-042""]","[""drug""]",CHEBI:31523,CHEBI:34838,graph_unique,"[""CHEBI:34838""]",Drug
+MESH:C014481,"[""dihydrocodeine""]","[""Drug""]","[""pair-018""]","[""drug""]",CHEBI:135276,CHEBI:135276,graph_unique,"[""CHEBI:135276""]",Drug
+MESH:C021650,"[""hydrocortisone acetate""]","[""ChemicalSubstance""]","[""pair-061""]","[""intermediate""]",CHEBI:17609,CHEBI:17650,graph_unique,"[""CHEBI:17650""]",Chemical substance
+MESH:C058302,"[""moexipril""]","[""Drug""]","[""pair-090""]","[""drug""]",CHEBI:6960,CHEBI:6960,graph_unique,"[""CHEBI:6960""]",Drug
+MESH:C059506,"[""moexiprilat""]","[""ChemicalSubstance""]","[""pair-090""]","[""intermediate""]",UNII:H3753190JS,UNII:H3753190JS,graph_unique,"[""UNII:H3753190JS""]",Chemical substance
+MESH:C084597,"[""chlorcyclizine""]","[""Drug""]","[""pair-092""]","[""drug""]",CHEBI:94402,CHEBI:94402,graph_unique,"[""CHEBI:94402""]",Drug
+MESH:C086232,"[""Bosentan""]","[""Drug""]","[""pair-071""]","[""drug""]",CHEBI:31300,CHEBI:31300,graph_unique,"[""CHEBI:31300""]",Drug
+MESH:C089750,"[""zolmitriptan""]","[""Drug""]","[""pair-064""]","[""drug""]",CHEBI:10124,CHEBI:10124,graph_unique,"[""CHEBI:10124""]",Drug
+MESH:C090568,"[""imiglucerase""]","[""Drug""]","[""pair-063""]","[""drug""]",UniProtKB:P04062,NCBIGene:2629,graph_unique,"[""NCBIGene:2629""]",Drug
+MESH:C099150,"[""Trabectedin""]","[""Drug""]","[""pair-094""]","[""drug""]",MESH:C099150,,graph_unmapped,[],Drug
+MESH:C111332,"[""lasofoxifene""]","[""Drug""]","[""pair-057""]","[""drug""]",CHEBI:135938,CHEBI:135938,graph_unique,"[""CHEBI:135938""]",Drug
+MESH:C447442,"[""Somatrem""]","[""Drug""]","[""pair-078""]","[""drug""]",UMLS:C0143083,UMLS:C0143083,graph_unique,"[""UMLS:C0143083""]",Drug
+MESH:C451734,"[""Etravirine""]","[""Drug""]","[""pair-007""]","[""drug""]",CHEBI:63589,CHEBI:63589,graph_unique,"[""CHEBI:63589""]",Drug
+MESH:C485333,"[""Tafluprost""]","[""Drug""]","[""pair-006""]","[""drug""]",CHEBI:66899,CHEBI:66899,graph_unique,"[""CHEBI:66899""]",Drug
+MESH:C487081,"[""belinostat""]","[""Drug""]","[""pair-012""]","[""drug""]",CHEBI:61076,CHEBI:61076,graph_unique,"[""CHEBI:61076""]",Drug
+MESH:C509951,"[""alglucosidase alfa""]","[""Drug""]","[""pair-075""]","[""drug""]",UniProtKB:P10253,NCBIGene:2548,graph_unique,"[""NCBIGene:2548""]",Drug
+MESH:C534611,"[""Albiglutide""]","[""Drug""]","[""pair-074""]","[""drug""]",UMLS:C4042963,,graph_unmapped,[],Drug
+MESH:C541220,"[""Canakinumab""]","[""Drug""]","[""pair-086""]","[""drug""]",UMLS:C2718754,UMLS:C2718754,graph_unique,"[""UMLS:C2718754""]",Drug
+MESH:C549343,"[""luseogliflozin""]","[""Drug""]","[""pair-004""]","[""drug""]",CHEBI:134725,CHEBI:134725,graph_unique,"[""CHEBI:134725""]",Drug
+MESH:C567691,"[""Hereditary factor XIII A subunit deficiency""]","[""Disease""]","[""pair-005""]","[""disease""]",MONDO:0013187,MONDO:0013187,graph_unique,"[""MONDO:0013187""]",Disease
+MESH:C580789,"[""betamethasone acetate""]","[""Drug""]","[""pair-031"", ""pair-032""]","[""drug""]",CHEBI:31275,CHEBI:3077,graph_unique,"[""CHEBI:3077""]",Drug
+MESH:D000068656,"[""mometasone furoate""]","[""Drug""]","[""pair-028""]","[""drug""]",CHEBI:47564,CHEBI:6970,graph_unique,"[""CHEBI:6970""]",Drug
+MESH:D000068736,"[""duloxetine""]","[""Drug""]","[""pair-098""]","[""drug""]",CHEBI:36808,CHEBI:36795,graph_unique,"[""CHEBI:36795""]",Drug
+MESH:D000069501,"[""abiraterone acetate""]","[""Drug""]","[""pair-091""]","[""drug""]",CHEBI:68639,CHEBI:68642,graph_unique,"[""CHEBI:68642""]",Drug
+MESH:D000073605,"[""Spotted Fever Group Rickettsiosis""]","[""Disease""]","[""pair-058""]","[""disease""]",MONDO:0001195,MONDO:0001195,graph_unique,"[""MONDO:0001195""]",Disease
+MESH:D000077266,"[""moxifloxacin""]","[""Drug""]","[""pair-017""]","[""drug""]",CHEBI:63611,CHEBI:63611,graph_unique,"[""CHEBI:63611""]",Drug
+MESH:D000079982,"[""Gemtuzumab ozogamicin""]","[""Drug""]","[""pair-082""]","[""drug""]",UMLS:C0872968,UMLS:C0872968,graph_unique,"[""UMLS:C0872968""]",Drug
+MESH:D000080084,"[""Calicheamicins""]","[""ChemicalSubstance""]","[""pair-082""]","[""intermediate""]",MESH:D000080084,,graph_unmapped,[],Chemical substance
+MESH:D000242,"[""Cyclic AMP""]","[""ChemicalSubstance""]","[""pair-096""]","[""intermediate""]",CHEBI:17489,CHEBI:17489,graph_unique,"[""CHEBI:17489""]",Chemical substance
+MESH:D000309,"[""Adrenal Insufficiency""]","[""Disease""]","[""pair-032""]","[""disease""]",MONDO:0000004,MONDO:0000004,graph_unique,"[""MONDO:0000004""]",Disease
+MESH:D000643,"[""ammonium chloride""]","[""Drug""]","[""pair-085""]","[""drug""]",CHEBI:31206,CHEBI:31206,graph_unique,"[""CHEBI:31206""]",Drug
+MESH:D000799,"[""Angioedema""]","[""Disease""]","[""pair-100""]","[""disease""]",MONDO:0010481,MONDO:0010481,graph_unique,"[""MONDO:0010481""]",Disease
+MESH:D001172,"[""Rheumatoid arthritis""]","[""Disease""]","[""pair-077""]","[""disease""]",MONDO:0008383,MONDO:0008383,graph_unique,"[""MONDO:0008383""]",Disease
+MESH:D001728,"[""dicoumarol""]","[""Drug""]","[""pair-043""]","[""drug""]",CHEBI:4513,CHEBI:4513,graph_unique,"[""CHEBI:4513""]",Drug
+MESH:D001907,"[""Boutonneuse fever""]","[""Disease""]","[""pair-079""]","[""disease""]",MONDO:0024472,MONDO:0024472,graph_unique,"[""MONDO:0024472""]",Disease
+MESH:D001943,"[""Breast Neoplasms""]","[""Disease""]","[""pair-042""]","[""disease""]",MONDO:0021100,MONDO:0021100,graph_unique,"[""MONDO:0021100""]",Disease
+MESH:D001986,"[""Bronchospasm""]","[""Disease""]","[""pair-015""]","[""disease""]",MONDO:0001358,MONDO:0001358,graph_unique,"[""MONDO:0001358""]",Disease
+MESH:D001991,"[""Bronchitis""]","[""Disease""]","[""pair-097""]","[""disease""]",MONDO:0003781,MONDO:0003781,graph_unique,"[""MONDO:0003781""]",Disease
+MESH:D002110,"[""caffeine""]","[""Drug""]","[""pair-096""]","[""drug""]",CHEBI:27732,CHEBI:27732,graph_unique,"[""CHEBI:27732""]",Drug
+MESH:D002118,"[""Calcium""]","[""ChemicalSubstance""]","[""pair-025""]","[""intermediate""]",CHEBI:22984,CHEBI:22984,graph_unique,"[""CHEBI:22984""]",Chemical substance
+MESH:D002119,"[""Calcium Carbonate""]","[""Drug""]","[""pair-025""]","[""drug""]",CHEBI:3311,CHEBI:3311,graph_unique,"[""CHEBI:3311""]",Drug
+MESH:D002228,"[""Carbenicillin""]","[""Drug""]","[""pair-052""]","[""drug""]",CHEBI:3393,CHEBI:3393,graph_unique,"[""CHEBI:3393""]",Drug
+MESH:D002442,"[""ceftazidime""]","[""Drug""]","[""pair-038""]","[""drug""]",CHEBI:3508,CHEBI:3508,graph_unique,"[""CHEBI:3508""]",Drug
+MESH:D002444,"[""cefuroxime""]","[""Drug""]","[""pair-021""]","[""drug""]",CHEBI:3515,CHEBI:3515,graph_unique,"[""CHEBI:3515""]",Drug
+MESH:D002701,"[""chloramphenicol""]","[""Drug""]","[""pair-079""]","[""drug""]",CHEBI:17698,CHEBI:17698,graph_unique,"[""CHEBI:17698""]",Drug
+MESH:D002738,"[""chloroquine""]","[""Drug""]","[""pair-051""]","[""drug""]",CHEBI:3638,CHEBI:3638,graph_unique,"[""CHEBI:3638""]",Drug
+MESH:D002752,"[""Chlortalidone""]","[""Drug""]","[""pair-010""]","[""drug""]",CHEBI:3654,CHEBI:3654,graph_unique,"[""CHEBI:3654""]",Drug
+MESH:D002769,"[""Cholelithiasis""]","[""Disease""]","[""pair-056""]","[""disease""]",MONDO:0012672,MONDO:0012672,graph_unique,"[""MONDO:0012672""]",Disease
+MESH:D002990,"[""Clobetasol""]","[""Drug""]","[""pair-027""]","[""drug""]",CHEBI:205919,CHEBI:205919,graph_unique,"[""CHEBI:205919""]",Drug
+MESH:D003027,"[""Cluster Headache"", ""Cluster headache syndrome""]","[""Disease""]","[""pair-026"", ""pair-096""]","[""disease""]",MONDO:0043537,MONDO:0043537,graph_unique,"[""MONDO:0043537""]",Disease
+MESH:D003233,"[""Conjunctivitis, Allergic""]","[""Disease""]","[""pair-035""]","[""disease""]",MONDO:0005642,MONDO:0005642,graph_unique,"[""MONDO:0005642""]",Disease
+MESH:D003248,"[""Constipation""]","[""Disease""]","[""pair-054""]","[""disease""]",MONDO:0002203,MONDO:0002203,graph_unique,"[""MONDO:0002203""]",Disease
+MESH:D003348,"[""cortisone acetate""]","[""Drug""]","[""pair-029""]","[""drug""]",CHEBI:16962,CHEBI:16962,graph_unique,"[""CHEBI:16962""]",Drug
+MESH:D003371,"[""Cough""]","[""Disease""]","[""pair-085""]","[""disease""]",HP:0012735,HP:0012735,graph_unique,"[""HP:0012735""]",Disease
+MESH:D003606,"[""Dacarbazine""]","[""Drug""]","[""pair-088""]","[""drug""]",CHEBI:177836,CHEBI:177836,graph_unique,"[""CHEBI:177836""]",Drug
+MESH:D003865,"[""Major depressive disorder""]","[""Disease""]","[""pair-013""]","[""disease""]",MONDO:0002009,MONDO:0002009,graph_unique,"[""MONDO:0002009""]",Disease
+MESH:D003876,"[""Atopic dermatitis""]","[""Disease""]","[""pair-020""]","[""disease""]",MONDO:0004980,MONDO:0004980,graph_unique,"[""MONDO:0004980""]",Disease
+MESH:D003898,"[""desonide""]","[""Drug""]","[""pair-065""]","[""drug""]",CHEBI:204734,CHEBI:204734,graph_unique,"[""CHEBI:204734""]",Drug
+MESH:D003899,"[""Desoximetasone""]","[""Drug""]","[""pair-020"", ""pair-048""]","[""drug""]",CHEBI:691037,CHEBI:691037,graph_unique,"[""CHEBI:691037""]",Drug
+MESH:D003907,"[""dexamethasone""]","[""Drug""]","[""pair-037"", ""pair-059""]","[""drug""]",CHEBI:41879,CHEBI:41879,graph_unique,"[""CHEBI:41879""]",Drug
+MESH:D003924,"[""Diabetes mellitus type 2""]","[""Disease""]","[""pair-004"", ""pair-074""]","[""disease""]",MONDO:0005148,MONDO:0005148,graph_unique,"[""MONDO:0005148""]",Disease
+MESH:D004247,"[""DNA""]","[""ChemicalSubstance""]","[""pair-047"", ""pair-088"", ""pair-094""]","[""intermediate""]",CHEBI:16991,CHEBI:16991,graph_unique,"[""CHEBI:16991""]",Chemical substance
+MESH:D004318,"[""doxycycline""]","[""Drug""]","[""pair-041""]","[""drug""]",CHEBI:50845,CHEBI:50845,graph_unique,"[""CHEBI:50845""]",Drug
+MESH:D004393,"[""Pituitary dwarfism""]","[""Disease""]","[""pair-078""]","[""disease""]",MONDO:0006909,MONDO:0006909,graph_unique,"[""MONDO:0006909""]",Disease
+MESH:D004487,"[""Edema""]","[""Disease""]","[""pair-010""]","[""disease""]",HP:0000969,HP:0000969,graph_unique,"[""HP:0000969""]",Disease
+MESH:D004716,"[""Endometritis""]","[""Disease""]","[""pair-038""]","[""disease""]",MONDO:0000918,MONDO:0000918,graph_unique,"[""MONDO:0000918""]",Disease
+MESH:D004809,"[""Ephedrine""]","[""Drug""]","[""pair-015""]","[""drug""]",CHEBI:15407,CHEBI:15407,graph_unique,"[""CHEBI:15407""]",Drug
+MESH:D004892,"[""Erythema Multiforme""]","[""Disease""]","[""pair-061""]","[""disease""]",MONDO:0006545,MONDO:0006545,graph_unique,"[""MONDO:0006545""]",Disease
+MESH:D004938,"[""Malignant tumor of esophagus""]","[""Disease""]","[""pair-003""]","[""disease""]",MONDO:0021355,MONDO:0021355,graph_unique,"[""MONDO:0021355""]",Disease
+MESH:D004997,"[""Ethinylestradiol""]","[""Drug""]","[""pair-083""]","[""drug""]",CHEBI:4903,CHEBI:4903,graph_unique,"[""CHEBI:4903""]",Drug
+MESH:D005058,"[""Male hypogonadism""]","[""Disease""]","[""pair-081""]","[""disease""]",MONDO:0005758,MONDO:0005758,graph_unique,"[""MONDO:0005758""]",Disease
+MESH:D005100,"[""Expectorants""]","[""ChemicalSubstance""]","[""pair-076""]","[""intermediate""]",CHEBI:77035,CHEBI:77035,graph_unique,"[""CHEBI:77035""]",Chemical substance
+MESH:D005279,"[""fenoprofen""]","[""Drug""]","[""pair-023""]","[""drug""]",CHEBI:5004,CHEBI:5004,graph_unique,"[""CHEBI:5004""]",Drug
+MESH:D005334,"[""Fever""]","[""Disease""]","[""pair-093""]","[""disease""]",HP:0001945,HP:0001945,graph_unique,"[""HP:0001945""]",Disease
+MESH:D005356,"[""Fibromyalgia""]","[""Disease""]","[""pair-098""]","[""disease""]",MONDO:0005546,MONDO:0005546,graph_unique,"[""MONDO:0005546""]",Disease
+MESH:D005439,"[""flufenamic acid""]","[""Drug""]","[""pair-070""]","[""drug""]",CHEBI:42638,CHEBI:42638,graph_unique,"[""CHEBI:42638""]",Drug
+MESH:D005672,"[""fusidic acid""]","[""Drug""]","[""pair-058""]","[""drug""]",CHEBI:29013,CHEBI:29013,graph_unique,"[""CHEBI:29013""]",Drug
+MESH:D005705,"[""Gallbladder Diseases (Diagnostic)""]","[""Disease""]","[""pair-036""]","[""disease""]",MONDO:0005281,MONDO:0005281,graph_unique,"[""MONDO:0005281""]",Disease
+MESH:D005776,"[""Gaucher Disease""]","[""Disease""]","[""pair-063""]","[""disease""]",MONDO:0018150,MONDO:0018150,graph_unique,"[""MONDO:0018150""]",Disease
+MESH:D005902,"[""Open-angle glaucoma""]","[""Disease""]","[""pair-006""]","[""disease""]",MONDO:0005338,MONDO:0005338,graph_unique,"[""MONDO:0005338""]",Disease
+MESH:D005963,"[""Glucosylceramides""]","[""ChemicalSubstance""]","[""pair-063""]","[""intermediate""]",CHEBI:36500,CHEBI:36500,graph_unique,"[""CHEBI:36500""]",Chemical substance
+MESH:D006003,"[""glycogen""]","[""ChemicalSubstance""]","[""pair-075""]","[""intermediate""]",CHEBI:28087,CHEBI:28087,graph_unique,"[""CHEBI:28087""]",Chemical substance
+MESH:D006009,"[""Lysosomal alpha-1,4-glucosidase deficiency - infantile onset""]","[""Disease""]","[""pair-075""]","[""disease""]",MONDO:0009290,MONDO:0009290,graph_unique,"[""MONDO:0009290""]",Disease
+MESH:D006043,"[""Simple goiter""]","[""Disease""]","[""pair-030""]","[""disease""]",MONDO:0006742,MONDO:0006742,graph_unique,"[""MONDO:0006742""]",Disease
+MESH:D006140,"[""Guaifenesin""]","[""Drug""]","[""pair-076""]","[""drug""]",CHEBI:5551,CHEBI:5551,graph_unique,"[""CHEBI:5551""]",Drug
+MESH:D006418,"[""Heme""]","[""ChemicalSubstance""]","[""pair-051"", ""pair-095""]","[""intermediate""]",CHEBI:30413,CHEBI:30413,graph_unique,"[""CHEBI:30413""]",Chemical substance
+MESH:D006632,"[""histamine""]","[""Drug""]","[""pair-033""]","[""drug""]",CHEBI:18295,CHEBI:18295,graph_unique,"[""CHEBI:18295""]",Drug
+MESH:D006689,"[""Hodgkin Disease"", ""Hodgkin's disease""]","[""Disease""]","[""pair-045"", ""pair-047"", ""pair-088""]","[""disease""]",MONDO:0004952,MONDO:0004952,graph_unique,"[""MONDO:0004952""]",Disease
+MESH:D006854,"[""hydrocortisone""]","[""Drug""]","[""pair-035"", ""pair-061"", ""pair-068""]","[""drug""]",CHEBI:17650,CHEBI:17650,graph_unique,"[""CHEBI:17650""]",Drug
+MESH:D006886,"[""hydroxychloroquine""]","[""Drug""]","[""pair-002""]","[""drug""]",CHEBI:5801,CHEBI:5801,graph_unique,"[""CHEBI:5801""]",Drug
+MESH:D006918,"[""Hydroxycarbamide""]","[""Drug""]","[""pair-014""]","[""drug""]",CHEBI:44423,CHEBI:44423,graph_unique,"[""CHEBI:44423""]",Drug
+MESH:D006973,"[""Hypertension"", ""Hypertensive disorder""]","[""Disease""]","[""pair-001"", ""pair-090"", ""pair-099""]","[""disease""]",MONDO:0005044,MONDO:0005044,graph_unique,"[""MONDO:0005044""]",Disease
+MESH:D006976,"[""Pulmonary hypertension""]","[""Disease""]","[""pair-071""]","[""disease""]",MONDO:0005149,MONDO:0005149,graph_unique,"[""MONDO:0005149""]",Disease
+MESH:D006996,"[""Hypocalcemia""]","[""Disease""]","[""pair-016"", ""pair-025""]","[""disease""]",HP:0002901,HP:0002901,graph_unique,"[""HP:0002901""]",Disease
+MESH:D007634,"[""Keratitis""]","[""Disease""]","[""pair-029""]","[""disease""]",MONDO:0003085,MONDO:0003085,graph_unique,"[""MONDO:0003085""]",Disease
+MESH:D007819,"[""Edema of larynx""]","[""Disease""]","[""pair-037""]","[""disease""]",HP:0012027,HP:0012027,graph_unique,"[""HP:0012027""]",Disease
+MESH:D008080,"[""Liposarcoma""]","[""Disease""]","[""pair-094""]","[""disease""]",MONDO:0005060,MONDO:0005060,graph_unique,"[""MONDO:0005060""]",Disease
+MESH:D008130,"[""Lomustine""]","[""Drug""]","[""pair-047""]","[""drug""]",CHEBI:6520,CHEBI:6520,graph_unique,"[""CHEBI:6520""]",Drug
+MESH:D008179,"[""Discoid lupus erythematosus""]","[""Disease""]","[""pair-009""]","[""disease""]",MONDO:0019558,MONDO:0019558,graph_unique,"[""MONDO:0019558""]",Disease
+MESH:D008180,"[""Systemic lupus erythematosus""]","[""Disease""]","[""pair-002""]","[""disease""]",MONDO:0007915,MONDO:0007915,graph_unique,"[""MONDO:0007915""]",Disease
+MESH:D008224,"[""Lymphoma, Follicular""]","[""Disease""]","[""pair-080""]","[""disease""]",MONDO:0018906,MONDO:0018906,graph_unique,"[""MONDO:0018906""]",Disease
+MESH:D008525,"[""Medroxyprogesterone""]","[""Drug""]","[""pair-066""]","[""drug""]",CHEBI:6715,CHEBI:6715,graph_unique,"[""CHEBI:6715""]",Drug
+MESH:D008712,"[""meticillin""]","[""Drug""]","[""pair-019""]","[""drug""]",CHEBI:6827,CHEBI:6827,graph_unique,"[""CHEBI:6827""]",Drug
+MESH:D008775,"[""methylprednisolone""]","[""Drug""]","[""pair-046"", ""pair-069""]","[""drug""]",CHEBI:6888,CHEBI:6888,graph_unique,"[""CHEBI:6888""]",Drug
+MESH:D008881,"[""Migraine""]","[""Disease""]","[""pair-064""]","[""disease""]",MONDO:0005277,MONDO:0005277,graph_unique,"[""MONDO:0005277""]",Disease
+MESH:D008914,"[""Minoxidil""]","[""Drug""]","[""pair-001""]","[""drug""]",CHEBI:6942,CHEBI:6942,graph_unique,"[""CHEBI:6942""]",Drug
+MESH:D009203,"[""Myocardial infarction""]","[""Disease""]","[""pair-043""]","[""disease""]",MONDO:0005068,MONDO:0005068,graph_unique,"[""MONDO:0005068""]",Disease
+MESH:D009396,"[""Nephroblastoma""]","[""Disease""]","[""pair-089""]","[""disease""]",MONDO:0006058,MONDO:0006058,graph_unique,"[""MONDO:0006058""]",Disease
+MESH:D009638,"[""Noradrenaline""]","[""ChemicalSubstance""]","[""pair-098""]","[""intermediate""]",CHEBI:18357,CHEBI:18357,graph_unique,"[""CHEBI:18357""]",Chemical substance
+MESH:D010003,"[""Osteoarthritis""]","[""Disease""]","[""pair-023"", ""pair-033""]","[""disease""]",MONDO:0005178,MONDO:0005178,graph_unique,"[""MONDO:0005178""]",Disease
+MESH:D010051,"[""Malignant tumor of ovary""]","[""Disease""]","[""pair-014""]","[""disease""]",MONDO:0008170,MONDO:0008170,graph_unique,"[""MONDO:0008170""]",Disease
+MESH:D010118,"[""oxytetracycline""]","[""Drug""]","[""pair-008""]","[""drug""]",CHEBI:133011,CHEBI:133011,graph_unique,"[""CHEBI:133011""]",Drug
+MESH:D010146,"[""Pain""]","[""Disease""]","[""pair-070""]","[""disease""]",HP:0012531,HP:0012531,graph_unique,"[""HP:0012531""]",Disease
+MESH:D010505,"[""Familial Mediterranean fever""]","[""Drug""]","[""pair-086""]","[""disease""]",MONDO:0018088,MONDO:0018088,graph_unique,"[""MONDO:0018088""]",Drug
+MESH:D010672,"[""Phenytoin""]","[""Drug""]","[""pair-040""]","[""drug""]",CHEBI:8107,CHEBI:8107,graph_unique,"[""CHEBI:8107""]",Drug
+MESH:D010878,"[""piperacillin""]","[""Drug""]","[""pair-087""]","[""drug""]",CHEBI:8232,CHEBI:8232,graph_unique,"[""CHEBI:8232""]",Drug
+MESH:D010930,"[""Plague""]","[""Disease""]","[""pair-017""]","[""disease""]",MONDO:0019095,MONDO:0019095,graph_unique,"[""MONDO:0019095""]",Disease
+MESH:D011019,"[""Pneumonia, Mycoplasma""]","[""Disease""]","[""pair-041""]","[""disease""]",MONDO:0005867,MONDO:0005867,graph_unique,"[""MONDO:0005867""]",Disease
+MESH:D011023,"[""Pneumonia, Staphylococcal"", ""Staphylococcal pneumonia""]","[""Disease""]","[""pair-019"", ""pair-034"", ""pair-044"", ""pair-050"", ""pair-072""]","[""disease""]",MONDO:0005970,MONDO:0005970,graph_unique,"[""MONDO:0005970""]",Disease
+MESH:D011224,"[""prazosin""]","[""Drug""]","[""pair-099""]","[""drug""]",CHEBI:8364,CHEBI:8364,graph_unique,"[""CHEBI:8364""]",Drug
+MESH:D011239,"[""Prednisolone""]","[""ChemicalSubstance""]","[""pair-067"", ""pair-080"", ""pair-100""]","[""intermediate""]",CHEBI:8378,CHEBI:8378,graph_unique,"[""CHEBI:8378""]",Chemical substance
+MESH:D011241,"[""prednisolone"", ""prednisone""]","[""Drug""]","[""pair-067"", ""pair-080"", ""pair-100""]","[""drug""]",CHEBI:8382,CHEBI:8382,graph_unique,"[""CHEBI:8382""]",Drug
+MESH:D011453,"[""Prostaglandins""]","[""ChemicalSubstance""]","[""pair-009"", ""pair-023"", ""pair-029"", ""pair-070"", ""pair-093""]","[""intermediate""]",CHEBI:26333,CHEBI:26333,graph_unique,"[""CHEBI:26333""]",Chemical substance
+MESH:D011471,"[""Malignant tumor of prostate""]","[""Disease""]","[""pair-091""]","[""disease""]",MONDO:0008315,MONDO:0008315,graph_unique,"[""MONDO:0008315""]",Disease
+MESH:D011472,"[""Prostatitis""]","[""Disease""]","[""pair-052""]","[""disease""]",MONDO:0005280,MONDO:0005280,graph_unique,"[""MONDO:0005280""]",Disease
+MESH:D011537,"[""Itching of skin""]","[""Disease""]","[""pair-011""]","[""disease""]",HP:0000989,HP:0000989,graph_unique,"[""HP:0000989""]",Disease
+MESH:D011538,"[""Pruritus Ani"", ""Pruritus ani""]","[""Disease""]","[""pair-048"", ""pair-060"", ""pair-065""]","[""disease""]",UMLS:C0033775,UMLS:C0033775,graph_unique,"[""UMLS:C0033775""]",Disease
+MESH:D011657,"[""Pulmonary Eosinophilia""]","[""Disease""]","[""pair-069""]","[""disease""]",MONDO:0004802,MONDO:0004802,graph_unique,"[""MONDO:0004802""]",Disease
+MESH:D011803,"[""Quinine""]","[""Drug""]","[""pair-095""]","[""drug""]",CHEBI:15854,CHEBI:15854,graph_unique,"[""CHEBI:15854""]",Drug
+MESH:D012220,"[""Rhinitis""]","[""Disease""]","[""pair-018""]","[""disease""]",MONDO:0003014,MONDO:0003014,graph_unique,"[""MONDO:0003014""]",Disease
+MESH:D012336,"[""RNA, Ribosomal, 16S""]","[""ChemicalSubstance""]","[""pair-041"", ""pair-073""]","[""intermediate""]",MESH:D012336,MESH:D012336,graph_unique,"[""MESH:D012336""]",Chemical substance
+MESH:D012338,"[""RNA, Ribosomal, 23S""]","[""ChemicalSubstance""]","[""pair-073""]","[""intermediate""]",MESH:D012338,MESH:D012338,graph_unique,"[""MESH:D012338""]",Chemical substance
+MESH:D012488,"[""Salpingitis""]","[""Disease""]","[""pair-024""]","[""disease""]",MONDO:0003619,MONDO:0003619,graph_unique,"[""MONDO:0003619""]",Disease
+MESH:D012536,"[""Scalp Dermatoses""]","[""Disease""]","[""pair-027""]","[""disease""]",MONDO:0006605,MONDO:0006605,graph_unique,"[""MONDO:0006605""]",Disease
+MESH:D012601,"[""Scopolamine""]","[""Drug""]","[""pair-084""]","[""drug""]",CHEBI:16794,CHEBI:16794,graph_unique,"[""CHEBI:16794""]",Drug
+MESH:D012628,"[""Dermatitis, Seborrheic""]","[""Disease""]","[""pair-046""]","[""disease""]",MONDO:0006608,MONDO:0006608,graph_unique,"[""MONDO:0006608""]",Disease
+MESH:D012640,"[""Seizures""]","[""Disease""]","[""pair-040""]","[""disease""]",MONDO:0001386,MONDO:0001386,graph_unique,"[""MONDO:0001386""]",Disease
+MESH:D012701,"[""Serotonin""]","[""ChemicalSubstance""]","[""pair-083"", ""pair-098""]","[""intermediate""]",CHEBI:28790,CHEBI:28790,graph_unique,"[""CHEBI:28790""]",Chemical substance
+MESH:D012844,"[""sincalide""]","[""Drug""]","[""pair-036""]","[""drug""]",UMLS:C0037167,UMLS:C0037167,graph_unique,"[""UMLS:C0037167""]",Drug
+MESH:D012871,"[""Skin Diseases""]","[""Disease""]","[""pair-067""]","[""disease""]",MONDO:0005093,MONDO:0005093,graph_unique,"[""MONDO:0005093""]",Disease
+MESH:D013203,"[""Staphylococcal Infections""]","[""Disease""]","[""pair-073""]","[""disease""]",MONDO:0024313,MONDO:0024313,graph_unique,"[""MONDO:0024313""]",Disease
+MESH:D013290,"[""Streptococcal Infections""]","[""Disease""]","[""pair-021""]","[""disease""]",MONDO:0021680,MONDO:0021680,graph_unique,"[""MONDO:0021680""]",Disease
+MESH:D013373,"[""Substance P""]","[""ChemicalSubstance""]","[""pair-018""]","[""intermediate""]",UMLS:C0038585,UMLS:C0038585,graph_unique,"[""UMLS:C0038585""]",Chemical substance
+MESH:D013717,"[""Tenosynovitis""]","[""Disease""]","[""pair-031""]","[""disease""]",MONDO:0004855,MONDO:0004855,graph_unique,"[""MONDO:0004855""]",Disease
+MESH:D013739,"[""Testosterone""]","[""Drug""]","[""pair-081""]","[""drug""]",CHEBI:17347,CHEBI:17347,graph_unique,"[""CHEBI:17347""]",Drug
+MESH:D013752,"[""tetracycline""]","[""Drug""]","[""pair-097""]","[""drug""]",CHEBI:27902,CHEBI:27902,graph_unique,"[""CHEBI:27902""]",Drug
+MESH:D013966,"[""Thyroiditis""]","[""Disease""]","[""pair-059""]","[""disease""]",MONDO:0004126,MONDO:0004126,graph_unique,"[""MONDO:0004126""]",Disease
+MESH:D013982,"[""ticarcillin""]","[""Drug""]","[""pair-024"", ""pair-044""]","[""drug""]",CHEBI:9587,CHEBI:9587,graph_unique,"[""CHEBI:9587""]",Drug
+MESH:D014008,"[""Tinea Pedis"", ""Tinea pedis""]","[""Disease""]","[""pair-062"", ""pair-068""]","[""disease""]",MONDO:0005984,MONDO:0005984,graph_unique,"[""MONDO:0005984""]",Disease
+MESH:D014031,"[""tobramycin""]","[""Drug""]","[""pair-073""]","[""drug""]",CHEBI:28864,CHEBI:28864,graph_unique,"[""CHEBI:28864""]",Drug
+MESH:D014221,"[""triamcinolone""]","[""Drug""]","[""pair-045""]","[""drug""]",CHEBI:9667,CHEBI:9667,graph_unique,"[""CHEBI:9667""]",Drug
+MESH:D014284,"[""Liothyronine""]","[""Drug""]","[""pair-030""]","[""drug""]",UMLS:C0041014,UMLS:C0041014,graph_unique,"[""UMLS:C0041014""]",Drug
+MESH:D014750,"[""Vincristine""]","[""Drug""]","[""pair-089""]","[""drug""]",CHEBI:28445,CHEBI:28445,graph_unique,"[""CHEBI:28445""]",Drug
+MESH:D014808,"[""Vitamin D deficiency""]","[""Disease""]","[""pair-049""]","[""disease""]",MONDO:0100471,MONDO:0100471,graph_unique,"[""MONDO:0100471""]",Disease
+MESH:D014812,"[""Phytomenadione"", ""vitamin k""]","[""ChemicalSubstance"", ""Drug""]","[""pair-016"", ""pair-043""]","[""drug"", ""intermediate""]",CHEBI:28384,CHEBI:28384,graph_unique,"[""CHEBI:28384""]",Chemical substance / Drug
+MESH:D015001,"[""Yaws""]","[""Disease""]","[""pair-008""]","[""disease""]",MONDO:0006019,MONDO:0006019,graph_unique,"[""MONDO:0006019""]",Disease
+MESH:D015242,"[""ofloxacin""]","[""Drug""]","[""pair-039"", ""pair-072""]","[""drug""]",CHEBI:194135,CHEBI:194135,graph_unique,"[""CHEBI:194135""]",Drug
+MESH:D015289,"[""Leukotrienes""]","[""ChemicalSubstance""]","[""pair-027""]","[""intermediate""]",CHEBI:25029,CHEBI:25029,graph_unique,"[""CHEBI:25029""]",Chemical substance
+MESH:D015470,"[""Acute myeloid leukemia, disease""]","[""Disease""]","[""pair-082""]","[""disease""]",MONDO:0018874,MONDO:0018874,graph_unique,"[""MONDO:0018874""]",Disease
+MESH:D015658,"[""Human immunodeficiency virus infection""]","[""Disease""]","[""pair-007""]","[""disease""]",MONDO:0005109,MONDO:0005109,graph_unique,"[""MONDO:0005109""]",Disease
+MESH:D015663,"[""Postmenopausal osteoporosis""]","[""Disease""]","[""pair-057""]","[""disease""]",MONDO:0008159,MONDO:0008159,graph_unique,"[""MONDO:0008159""]",Disease
+MESH:D016410,"[""Lymphoma, T-Cell, Cutaneous""]","[""Disease""]","[""pair-028""]","[""disease""]",MONDO:0000607,MONDO:0000607,graph_unique,"[""MONDO:0000607""]",Disease
+MESH:D016411,"[""Lymphoma, T-Cell, Peripheral""]","[""Disease""]","[""pair-012""]","[""disease""]",MONDO:0000430,MONDO:0000430,graph_unique,"[""MONDO:0000430""]",Disease
+MESH:D016572,"[""ciclosporin""]","[""Drug""]","[""pair-077""]","[""drug""]",UMLS:C0010592,UMLS:C0010592,graph_unique,"[""UMLS:C0010592""]",Drug
+MESH:D016753,"[""Interleukin-10""]","[""ChemicalSubstance""]","[""pair-027""]","[""intermediate""]",UMLS:C0085295,UMLS:C0085295,graph_unique,"[""UMLS:C0085295""]",Chemical substance
+MESH:D016778,"[""Falciparum malaria"", ""Malaria, Falciparum""]","[""Disease""]","[""pair-051"", ""pair-095""]","[""disease""]",MONDO:0005920,MONDO:0005920,graph_unique,"[""MONDO:0005920""]",Disease
+MESH:D017245,"[""foscarnet""]","[""Drug""]","[""pair-022""]","[""drug""]",CHEBI:127780,CHEBI:127780,graph_unique,"[""CHEBI:127780""]",Drug
+MESH:D017323,"[""Porfimer sodium""]","[""Drug""]","[""pair-003""]","[""drug""]",CHEBI:60773,CHEBI:60773,graph_unique,"[""CHEBI:60773""]",Drug
+MESH:D017726,"[""Cytomegalovirus Retinitis""]","[""Disease""]","[""pair-022""]","[""disease""]",MONDO:0000878,MONDO:0000878,graph_unique,"[""MONDO:0000878""]",Disease
+MESH:D018170,"[""sumatriptan""]","[""Drug""]","[""pair-026""]","[""drug""]",CHEBI:10650,CHEBI:10650,graph_unique,"[""CHEBI:10650""]",Drug
+MESH:D018784,"[""Abdominal abscess""]","[""Disease""]","[""pair-039"", ""pair-087""]","[""disease""]",UMLS:C0243001,UMLS:C0243001,graph_unique,"[""UMLS:C0243001""]",Disease
+MESH:D019584,"[""Menopausal flushing""]","[""Disease""]","[""pair-055"", ""pair-066""]","[""disease""]",HP:0031217,HP:0031217,graph_unique,"[""HP:0031217""]",Disease
+MESH:D019818,"[""clavulanic acid""]","[""Drug""]","[""pair-034""]","[""drug""]",CHEBI:48947,CHEBI:48947,graph_unique,"[""CHEBI:48947""]",Drug
+MESH:D019826,"[""cholic acid""]","[""Drug""]","[""pair-054"", ""pair-056""]","[""drug""]",CHEBI:16359,CHEBI:16359,graph_unique,"[""CHEBI:16359""]",Drug
+MESH:D019964,"[""Mood Disorders""]","[""Disease""]","[""pair-083""]","[""intermediate""]",MONDO:0005371,MONDO:0005371,graph_unique,"[""MONDO:0005371""]",Disease
+MESH:D029424,"[""Chronic obstructive lung disease""]","[""Disease""]","[""pair-053""]","[""disease""]",MONDO:0005002,MONDO:0005002,graph_unique,"[""MONDO:0005002""]",Disease
+MESH:D043183,"[""Irritable bowel syndrome""]","[""Disease""]","[""pair-084""]","[""disease""]",MONDO:0005052,MONDO:0005052,graph_unique,"[""MONDO:0005052""]",Disease
+MESH:D064704,"[""levofloxacin""]","[""Drug""]","[""pair-050""]","[""drug""]",CHEBI:63598,CHEBI:63598,graph_unique,"[""CHEBI:63598""]",Drug
+MESH:D065446,"[""Premenstrual dysphoric disorder""]","[""Disease""]","[""pair-083""]","[""disease""]",MONDO:1010182,MONDO:1010182,graph_unique,"[""MONDO:1010182""]",Disease
+MESH:D065631,"[""Allergic rhinitis""]","[""Disease""]","[""pair-076"", ""pair-092""]","[""disease""]",MONDO:0011786,MONDO:0011786,graph_unique,"[""MONDO:0011786""]",Disease
+Pfam:PF00905,"[""Penicillin binding protein transpeptidase domain""]","[""GeneFamily""]","[""pair-038"", ""pair-087""]","[""intermediate""]",,,normalizer_unresolved,[],Gene family
+UBERON:0000410,"[""bronchial mucosa""]","[""GrossAnatomicalStructure""]","[""pair-085""]","[""intermediate""]",UBERON:0000410,UBERON:0000410,graph_unique,"[""UBERON:0000410""]",Anatomical structure
+UBERON:0000955,"[""Brain""]","[""GrossAnatomicalStructure""]","[""pair-093""]","[""intermediate""]",UBERON:0000955,UBERON:0000955,graph_unique,"[""UBERON:0000955""]",Anatomical structure
+UBERON:0000964,"[""cornea""]","[""GrossAnatomicalStructure""]","[""pair-029""]","[""intermediate""]",UBERON:0000964,UBERON:0000964,graph_unique,"[""UBERON:0000964""]",Anatomical structure
+UBERON:0001245,"[""anus""]","[""GrossAnatomicalStructure""]","[""pair-065""]","[""intermediate""]",UBERON:0001245,UBERON:0001245,graph_unique,"[""UBERON:0001245""]",Anatomical structure
+UBERON:0001629,"[""carotid body""]","[""GrossAnatomicalStructure""]","[""pair-053""]","[""intermediate""]",UBERON:0001629,UBERON:0001629,graph_unique,"[""UBERON:0001629""]",Anatomical structure
+UBERON:0001796,"[""Aqueous humor of eyeball""]","[""GrossAnatomicalStructure""]","[""pair-006""]","[""intermediate""]",UBERON:0001796,UBERON:0001796,graph_unique,"[""UBERON:0001796""]",Anatomical structure
+UBERON:0001811,"[""conjunctiva""]","[""GrossAnatomicalStructure""]","[""pair-035""]","[""intermediate""]",UBERON:0001811,UBERON:0001811,graph_unique,"[""UBERON:0001811""]",Anatomical structure
+UBERON:0002067,"[""dermis""]","[""GrossAnatomicalStructure""]","[""pair-100""]","[""intermediate""]",UBERON:0002067,UBERON:0002067,graph_unique,"[""UBERON:0002067""]",Anatomical structure
+UBERON:0010210,"[""Blood clot""]","[""GrossAnatomicalStructure""]","[""pair-043""]","[""intermediate""]",UBERON:0010210,UBERON:0010210,graph_unique,"[""UBERON:0010210""]",Anatomical structure
+UBERON:0011233,"[""synovial membrane of synovial tendon sheath""]","[""GrossAnatomicalStructure""]","[""pair-031""]","[""intermediate""]",UBERON:0011233,UBERON:0011233,graph_unique,"[""UBERON:0011233""]",Anatomical structure
+UBERON:0016553,"[""Respiratory system mucus""]","[""GrossAnatomicalStructure""]","[""pair-076""]","[""intermediate""]",UBERON:0016553,UBERON:0016553,graph_unique,"[""UBERON:0016553""]",Anatomical structure
+UniProt:A0A0E1NU92,"[""DNA gyrase subunit A""]","[""Protein""]","[""pair-017""]","[""intermediate""]",,,normalizer_unresolved,[],Protein
+UniProt:A0A0E1NWQ7,"[""DNA topoisomerase 4 subunit A""]","[""Protein""]","[""pair-017""]","[""intermediate""]",,,normalizer_unresolved,[],Protein
+UniProt:O83328,"[""30S ribosomal protein S4""]","[""Protein""]","[""pair-008""]","[""intermediate""]",UniProtKB:O83328,,graph_unmapped,[],Protein
+UniProt:O83987,"[""30S ribosomal protein S9""]","[""Protein""]","[""pair-008""]","[""intermediate""]",UniProtKB:O83987,,graph_unmapped,[],Protein
+UniProt:P00488,"[""Coagulation factor XIII A chain""]","[""Protein""]","[""pair-005""]","[""intermediate""]",UniProtKB:P00488,NCBIGene:2162,graph_unique,"[""NCBIGene:2162""]",Protein
+UniProt:P01584,"[""Interleukin-1 beta""]","[""Protein""]","[""pair-086""]","[""intermediate""]",UniProtKB:P01584,NCBIGene:3553,graph_unique,"[""NCBIGene:3553""]",Protein
+UniProt:P02818,"[""Osteocalcin""]","[""Protein""]","[""pair-016""]","[""intermediate""]",UniProtKB:P02818,NCBIGene:632,graph_unique,"[""NCBIGene:632""]",Protein
+UniProt:P03372,"[""Estrogen receptor"", ""Estrogen receptor alpha""]","[""Protein""]","[""pair-057"", ""pair-066"", ""pair-083""]","[""intermediate""]",UniProtKB:P03372,NCBIGene:2099,graph_unique,"[""NCBIGene:2099""]",Protein
+UniProt:P04062,"[""Lysosomal acid glucosylceramidase""]","[""Protein""]","[""pair-063""]","[""intermediate""]",UniProtKB:P04062,NCBIGene:2629,graph_unique,"[""NCBIGene:2629""]",Protein
+UniProt:P04083,"[""Annexin A1"", ""lipocortin-1""]","[""Protein""]","[""pair-009"", ""pair-020"", ""pair-029"", ""pair-031"", ""pair-035"", ""pair-045"", ""pair-046"", ""pair-048"", ""pair-061"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-080"", ""pair-100""]","[""intermediate""]",UniProtKB:P04083,NCBIGene:301,graph_unique,"[""NCBIGene:301""]",Protein
+UniProt:P04150,"[""Glucocorticoid receptor""]","[""Protein""]","[""pair-009"", ""pair-020"", ""pair-027"", ""pair-028"", ""pair-029"", ""pair-031"", ""pair-035"", ""pair-037"", ""pair-045"", ""pair-046"", ""pair-048"", ""pair-059"", ""pair-061"", ""pair-065"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-080"", ""pair-100""]","[""intermediate""]",UniProtKB:P04150,NCBIGene:2908,graph_unique,"[""NCBIGene:2908""]",Protein
+UniProt:P05019,"[""Insulin-like growth factor I""]","[""Protein""]","[""pair-078""]","[""intermediate""]",UniProtKB:P05019,NCBIGene:3479,graph_unique,"[""NCBIGene:3479""]",Protein
+UniProt:P05023,"[""Sodium/potassium-transporting ATPase subunit alpha-1""]","[""Protein""]","[""pair-053""]","[""intermediate""]",UniProtKB:P05023,NCBIGene:476,graph_unique,"[""NCBIGene:476""]",Protein
+UniProt:P05093,"[""Steroid 17-alpha-hydroxylase/17,20 lyase""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P05093,NCBIGene:1586,graph_unique,"[""NCBIGene:1586""]",Protein
+UniProt:P05177,"[""Cytochrome P450 1A2""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P05177,NCBIGene:1544,graph_unique,"[""NCBIGene:1544""]",Protein
+UniProt:P06401,"[""Progesterone receptor""]","[""Protein""]","[""pair-066""]","[""intermediate""]",UniProtKB:P06401,NCBIGene:5241,graph_unique,"[""NCBIGene:5241""]",Protein
+UniProt:P07437,"[""Tubulin beta chain""]","[""Protein""]","[""pair-089""]","[""intermediate""]",UniProtKB:P07437,NCBIGene:203068,graph_unique,"[""NCBIGene:203068""]",Protein
+UniProt:P07550,"[""Beta-2 adrenergic receptor""]","[""Protein""]","[""pair-015""]","[""intermediate""]",UniProtKB:P07550,NCBIGene:154,graph_unique,"[""NCBIGene:154""]",Protein
+UniProt:P08183,"[""ATP-dependent translocase ABCB1""]","[""Protein""]","[""pair-094""]","[""intermediate""]",UniProtKB:P08183,NCBIGene:5243,graph_unique,"[""NCBIGene:5243""]",Protein
+UniProt:P08546,"[""viral DNA Polymerase""]","[""Protein""]","[""pair-022""]","[""intermediate""]",UniProtKB:P08546,UniProtKB:P08546,graph_unique,"[""UniProtKB:P08546""]",Protein
+UniProt:P08684,"[""Cytochrome P450 3A4""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P08684,NCBIGene:1576,graph_unique,"[""NCBIGene:1576""]",Protein
+UniProt:P08686,"[""Steroid 21-hydroxylase""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P08686,NCBIGene:1589,graph_unique,"[""NCBIGene:1589""]",Protein
+UniProt:P0A3M6,"[""Penicillin-binding protein 2B""]","[""Protein""]","[""pair-019""]","[""intermediate""]",UniProtKB:P0A3M6,,graph_unmapped,[],Protein
+UniProt:P10275,"[""Androgen receptor""]","[""Protein""]","[""pair-042"", ""pair-055"", ""pair-081"", ""pair-091""]","[""intermediate""]",UniProtKB:P10275,NCBIGene:367,graph_unique,"[""NCBIGene:367""]",Protein
+UniProt:P10827,"[""Thyroid hormone receptor alpha""]","[""Protein""]","[""pair-030""]","[""intermediate""]",UniProtKB:P10827,NCBIGene:7067,graph_unique,"[""NCBIGene:7067""]",Protein
+UniProt:P10828,"[""Thyroid hormone receptor beta""]","[""Protein""]","[""pair-030""]","[""intermediate""]",UniProtKB:P10828,NCBIGene:7068,graph_unique,"[""NCBIGene:7068""]",Protein
+UniProt:P10912,"[""Growth hormone receptor""]","[""Protein""]","[""pair-078""]","[""intermediate""]",UniProtKB:P10912,NCBIGene:2690,graph_unique,"[""NCBIGene:2690""]",Protein
+UniProt:P11473,"[""Vitamin D3 receptor""]","[""Protein""]","[""pair-049""]","[""intermediate""]",UniProtKB:P11473,NCBIGene:7421,graph_unique,"[""NCBIGene:7421""]",Protein
+UniProt:P11712,"[""Cytochrome P450 2C9""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P11712,NCBIGene:1559,graph_unique,"[""NCBIGene:1559""]",Protein
+UniProt:P12821,"[""Angiotensin-converting enzyme""]","[""Protein""]","[""pair-090""]","[""intermediate""]",UniProtKB:P12821,NCBIGene:1636,graph_unique,"[""NCBIGene:1636""]",Protein
+UniProt:P13866,"[""Sodium/glucose cotransporter 1""]","[""Protein""]","[""pair-004""]","[""intermediate""]",UniProtKB:P13866,NCBIGene:6523,graph_unique,"[""NCBIGene:6523""]",Protein
+UniProt:P14060,"[""3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 1""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P14060,NCBIGene:3283,graph_unique,"[""NCBIGene:3283""]",Protein
+UniProt:P15538,"[""Cytochrome P450 11B1, mitochondrial""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P15538,NCBIGene:1584,graph_unique,"[""NCBIGene:1584""]",Protein
+UniProt:P18405,"[""3-oxo-5-alpha-steroid 4-dehydrogenase 1""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P18405,NCBIGene:6715,graph_unique,"[""NCBIGene:6715""]",Protein
+UniProt:P20138,"[""Myeloid cell surface antigen CD33""]","[""Protein""]","[""pair-082""]","[""intermediate""]",UniProtKB:P20138,NCBIGene:945,graph_unique,"[""NCBIGene:945""]",Protein
+UniProt:P20309,"[""Muscarinic acetylcholine receptor M3""]","[""Protein""]","[""pair-084""]","[""intermediate""]",UniProtKB:P20309,NCBIGene:1131,graph_unique,"[""NCBIGene:1131""]",Protein
+UniProt:P20645,"[""Cation-dependent mannose-6-phosphate receptor""]","[""Protein""]","[""pair-075""]","[""intermediate""]",UniProtKB:P20645,NCBIGene:4074,graph_unique,"[""NCBIGene:4074""]",Protein
+UniProt:P23219,"[""COX Genes"", ""Prostaglandin G/H synthase 1""]","[""Protein""]","[""pair-023"", ""pair-029"", ""pair-031"", ""pair-035"", ""pair-045"", ""pair-046"", ""pair-061"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-070"", ""pair-080"", ""pair-093"", ""pair-100""]","[""intermediate""]",UniProtKB:P23219,NCBIGene:5742,graph_unique,"[""NCBIGene:5742""]",Protein
+UniProt:P23921,"[""Ribonucleoside-diphosphate reductase large subunit""]","[""Protein""]","[""pair-014""]","[""intermediate""]",UniProtKB:P23921,NCBIGene:6240,graph_unique,"[""NCBIGene:6240""]",Protein
+UniProt:P23975,"[""Sodium-dependent noradrenaline transporter""]","[""Protein""]","[""pair-013"", ""pair-098""]","[""intermediate""]",UniProtKB:P23975,NCBIGene:6530,graph_unique,"[""NCBIGene:6530""]",Protein
+UniProt:P24530,"[""Endothelin receptor type B""]","[""Protein""]","[""pair-071""]","[""intermediate""]",UniProtKB:P24530,NCBIGene:1910,graph_unique,"[""NCBIGene:1910""]",Protein
+UniProt:P25100,"[""Alpha-1D adrenergic receptor""]","[""Protein""]","[""pair-099""]","[""intermediate""]",UniProtKB:P25100,NCBIGene:146,graph_unique,"[""NCBIGene:146""]",Protein
+UniProt:P25101,"[""Endothelin-1 receptor""]","[""Protein""]","[""pair-071""]","[""intermediate""]",UniProtKB:P25101,NCBIGene:1909,graph_unique,"[""NCBIGene:1909""]",Protein
+UniProt:P26439,"[""3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 2""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P26439,NCBIGene:3284,graph_unique,"[""NCBIGene:3284""]",Protein
+UniProt:P28221,"[""5-hydroxytryptamine receptor 1D""]","[""Protein""]","[""pair-026"", ""pair-064""]","[""intermediate""]",UniProtKB:P28221,NCBIGene:3352,graph_unique,"[""NCBIGene:3352""]",Protein
+UniProt:P28222,"[""5-hydroxytryptamine receptor 1B""]","[""Protein""]","[""pair-026"", ""pair-064""]","[""intermediate""]",UniProtKB:P28222,NCBIGene:3351,graph_unique,"[""NCBIGene:3351""]",Protein
+UniProt:P29274,"[""Adenosine receptor A2a""]","[""Protein""]","[""pair-096""]","[""intermediate""]",UniProtKB:P29274,NCBIGene:135,graph_unique,"[""NCBIGene:135""]",Protein
+UniProt:P29275,"[""Adenosine receptor A2b""]","[""Protein""]","[""pair-096""]","[""intermediate""]",UniProtKB:P29275,NCBIGene:136,graph_unique,"[""NCBIGene:136""]",Protein
+UniProt:P30939,"[""5-hydroxytryptamine receptor 1F""]","[""Protein""]","[""pair-064""]","[""intermediate""]",UniProtKB:P30939,NCBIGene:3355,graph_unique,"[""NCBIGene:3355""]",Protein
+UniProt:P31213,"[""3-oxo-5-alpha-steroid 4-dehydrogenase 2""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:P31213,NCBIGene:6716,graph_unique,"[""NCBIGene:6716""]",Protein
+UniProt:P31645,"[""Sodium-dependent serotonin transporter""]","[""Protein""]","[""pair-013"", ""pair-098""]","[""intermediate""]",UniProtKB:P31645,NCBIGene:6532,graph_unique,"[""NCBIGene:6532""]",Protein
+UniProt:P35348,"[""Alpha-1A adrenergic receptor""]","[""Protein""]","[""pair-099""]","[""intermediate""]",UniProtKB:P35348,NCBIGene:148,graph_unique,"[""NCBIGene:148""]",Protein
+UniProt:P35354,"[""Prostaglandin G/H synthase 2""]","[""Protein""]","[""pair-009"", ""pair-023"", ""pair-029"", ""pair-031"", ""pair-035"", ""pair-045"", ""pair-046"", ""pair-061"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-070"", ""pair-080"", ""pair-093"", ""pair-100""]","[""intermediate""]",UniProtKB:P35354,NCBIGene:5743,graph_unique,"[""NCBIGene:5743""]",Protein
+UniProt:P35367,"[""Histamine H1 receptor""]","[""Protein""]","[""pair-092""]","[""intermediate""]",UniProtKB:P35367,NCBIGene:3269,graph_unique,"[""NCBIGene:3269""]",Protein
+UniProt:P35368,"[""Alpha-1B adrenergic receptor""]","[""Protein""]","[""pair-099""]","[""intermediate""]",UniProtKB:P35368,NCBIGene:147,graph_unique,"[""NCBIGene:147""]",Protein
+UniProt:P35372,"[""Mu opioid receptor""]","[""Protein""]","[""pair-018""]","[""intermediate""]",UniProtKB:P35372,NCBIGene:4988,graph_unique,"[""NCBIGene:4988""]",Protein
+UniProt:P43088,"[""Prostaglandin F2-alpha receptor""]","[""Protein""]","[""pair-006""]","[""intermediate""]",UniProtKB:P43088,NCBIGene:5737,graph_unique,"[""NCBIGene:5737""]",Protein
+UniProt:P43220,"[""Glucagon-like peptide 1 receptor""]","[""Protein""]","[""pair-074""]","[""intermediate""]",UniProtKB:P43220,NCBIGene:2740,graph_unique,"[""NCBIGene:2740""]",Protein
+UniProt:P47712,"[""Cytosolic phospholipase A2""]","[""Protein""]","[""pair-009"", ""pair-027"", ""pair-029"", ""pair-031"", ""pair-035"", ""pair-045"", ""pair-046"", ""pair-061"", ""pair-065"", ""pair-067"", ""pair-068"", ""pair-069"", ""pair-080"", ""pair-100""]","[""intermediate""]",UniProtKB:P47712,NCBIGene:5321,graph_unique,"[""NCBIGene:5321""]",Protein
+UniProt:P48048,"[""ATP-sensitive inward rectifier potassium channel 1""]","[""Protein""]","[""pair-001""]","[""intermediate""]",UniProtKB:P48048,NCBIGene:3758,graph_unique,"[""NCBIGene:3758""]",Protein
+UniProt:P62937,"[""Peptidyl-prolyl cis-trans isomerase A""]","[""Protein""]","[""pair-077""]","[""intermediate""]",UniProtKB:P62937,NCBIGene:5478,graph_unique,"[""NCBIGene:5478""]",Protein
+UniProt:Q13621,"[""Solute carrier family 12 member 1""]","[""Protein""]","[""pair-010""]","[""intermediate""]",UniProtKB:Q13621,NCBIGene:6557,graph_unique,"[""NCBIGene:6557""]",Protein
+UniProt:Q8DR59,"[""Penicillin-binding protein 1A""]","[""Protein""]","[""pair-019""]","[""intermediate""]",UniProtKB:Q8DR59,,graph_unmapped,[],Protein
+UniProt:Q8IL04,"[""Heme ligase""]","[""Protein""]","[""pair-095""]","[""intermediate""]",UniProtKB:Q8IL04,NCBIGene:812028,graph_unique,"[""NCBIGene:812028""]",Protein
+UniProt:Q8KTC1,"[""Elongation factor G""]","[""Protein""]","[""pair-058""]","[""intermediate""]",UniProtKB:Q8KTC1,,graph_unmapped,[],Protein
+UniProt:Q8WWX8,"[""Sodium/myo-inositol cotransporter 2""]","[""Protein""]","[""pair-004""]","[""intermediate""]",UniProtKB:Q8WWX8,NCBIGene:115584,graph_unique,"[""NCBIGene:115584""]",Protein
+UniProt:Q92731,"[""Estrogen receptor beta""]","[""Protein""]","[""pair-057""]","[""intermediate""]",UniProtKB:Q92731,NCBIGene:2100,graph_unique,"[""NCBIGene:2100""]",Protein
+UniProt:Q9BQB6,"[""Vitamin K epoxide reductase complex subunit 1""]","[""Protein""]","[""pair-043""]","[""intermediate""]",UniProtKB:Q9BQB6,NCBIGene:79001,graph_unique,"[""NCBIGene:79001""]",Protein
+UniProt:Q9H8P0,"[""Polyprenol reductase""]","[""Protein""]","[""pair-091""]","[""intermediate""]",UniProtKB:Q9H8P0,NCBIGene:79644,graph_unique,"[""NCBIGene:79644""]",Protein
+UniProt:Q9HBA0,"[""Transient receptor potential cation channel subfamily V member 4""]","[""Protein""]","[""pair-011""]","[""intermediate""]",UniProtKB:Q9HBA0,NCBIGene:59341,graph_unique,"[""NCBIGene:59341""]",Protein
+reactome:R-HSA-2162123,"[""Prostaglandin Synthesis"", ""Synthesis of Prostaglandins (PG) and Thromboxanes (TX)""]","[""BiologicalProcess"", ""Pathway""]","[""pair-020"", ""pair-023"", ""pair-029"", ""pair-048""]","[""intermediate""]",REACT:R-HSA-2162123,REACT:R-HSA-2162123,graph_unique,"[""REACT:R-HSA-2162123""]",Biological process / Pathway
+reactome:R-HSA-416476,"[""G alpha (q) signalling events""]","[""Pathway""]","[""pair-099""]","[""intermediate""]",REACT:R-HSA-416476,REACT:R-HSA-416476,graph_unique,"[""REACT:R-HSA-416476""]",Pathway
+reactome:R-HSA-418594,"[""G alpha (i) signalling events""]","[""Pathway""]","[""pair-018""]","[""intermediate""]",REACT:R-HSA-418594,REACT:R-HSA-418594,graph_unique,"[""REACT:R-HSA-418594""]",Pathway
+reactome:R-HSA-70171,"[""Glycolysis""]","[""Pathway""]","[""pair-095""]","[""intermediate""]",REACT:R-HSA-70171,REACT:R-HSA-70171,graph_unique,"[""REACT:R-HSA-70171""]",Pathway
+taxonomy:10358,"[""Cytomegalovirus""]","[""OrganismTaxon""]","[""pair-022""]","[""intermediate""]",NCBITaxon:10358,NCBITaxon:10358,graph_unique,"[""NCBITaxon:10358""]",Organism/taxon
+taxonomy:12721,"[""Human immunodeficiency virus""]","[""OrganismTaxon""]","[""pair-007""]","[""intermediate""]",NCBITaxon:12721,NCBITaxon:12721,graph_unique,"[""NCBITaxon:12721""]",Organism/taxon
+taxonomy:1279,"[""Staphylococcus""]","[""OrganismTaxon""]","[""pair-073""]","[""intermediate""]",NCBITaxon:1279,NCBITaxon:1279,graph_unique,"[""NCBITaxon:1279""]",Organism/taxon
+taxonomy:1280,"[""Staphylococcus aureus""]","[""OrganismTaxon""]","[""pair-034"", ""pair-044"", ""pair-050"", ""pair-072""]","[""intermediate""]",NCBITaxon:1280,NCBITaxon:1280,graph_unique,"[""NCBITaxon:1280""]",Organism/taxon
+taxonomy:1301,"[""Streptococcus""]","[""OrganismTaxon""]","[""pair-021""]","[""intermediate""]",NCBITaxon:1301,NCBITaxon:1301,graph_unique,"[""NCBITaxon:1301""]",Organism/taxon
+taxonomy:1313,"[""Streptococcus pneumoniae""]","[""OrganismTaxon""]","[""pair-019""]","[""intermediate""]",NCBITaxon:1313,NCBITaxon:1313,graph_unique,"[""NCBITaxon:1313""]",Organism/taxon
+taxonomy:160,"[""Treponema pallidum""]","[""OrganismTaxon""]","[""pair-008""]","[""intermediate""]",NCBITaxon:160,NCBITaxon:160,graph_unique,"[""NCBITaxon:160""]",Organism/taxon
+taxonomy:2,"[""Bacteria""]","[""OrganismTaxon""]","[""pair-052""]","[""intermediate""]",NCBITaxon:2,NCBITaxon:2,graph_unique,"[""NCBITaxon:2""]",Organism/taxon
+taxonomy:2104,"[""Mycoplasma pneumoniae""]","[""OrganismTaxon""]","[""pair-041"", ""pair-097""]","[""intermediate""]",NCBITaxon:2104,NCBITaxon:2104,graph_unique,"[""NCBITaxon:2104""]",Organism/taxon
+taxonomy:485,"[""Neisseria gonorrhoeae""]","[""OrganismTaxon""]","[""pair-024""]","[""intermediate""]",NCBITaxon:485,NCBITaxon:485,graph_unique,"[""NCBITaxon:485""]",Organism/taxon
+taxonomy:562,"[""Escherichia coli""]","[""OrganismTaxon""]","[""pair-039"", ""pair-087""]","[""intermediate""]",NCBITaxon:562,NCBITaxon:562,graph_unique,"[""NCBITaxon:562""]",Organism/taxon
+taxonomy:5833,"[""Plasmodium falciparum""]","[""OrganismTaxon""]","[""pair-051"", ""pair-095""]","[""intermediate""]",NCBITaxon:5833,NCBITaxon:5833,graph_unique,"[""NCBITaxon:5833""]",Organism/taxon
+taxonomy:632,"[""Yersinia pestis""]","[""OrganismTaxon""]","[""pair-017""]","[""intermediate""]",NCBITaxon:632,NCBITaxon:632,graph_unique,"[""NCBITaxon:632""]",Organism/taxon
+taxonomy:780,"[""Rickettsia""]","[""OrganismTaxon""]","[""pair-058""]","[""intermediate""]",NCBITaxon:780,NCBITaxon:780,graph_unique,"[""NCBITaxon:780""]",Organism/taxon
+taxonomy:781,"[""Rickettsia conorii""]","[""OrganismTaxon""]","[""pair-079""]","[""intermediate""]",NCBITaxon:781,NCBITaxon:781,graph_unique,"[""NCBITaxon:781""]",Organism/taxon
+taxonomy:813,"[""Chlamydia trachomatis""]","[""OrganismTaxon""]","[""pair-038""]","[""intermediate""]",NCBITaxon:813,NCBITaxon:813,graph_unique,"[""NCBITaxon:813""]",Organism/taxon

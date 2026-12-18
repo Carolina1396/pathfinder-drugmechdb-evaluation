@@ -1,0 +1,11 @@
+{
+  "graph_directory": "/Users/carolinagonzalez/shepherd/.local/baseline/graph/gandalf_mmap_v1.0.2_v2.2.1",
+  "release": "1.0.2",
+  "build": "388d8fe696cb",
+  "babel_version": "2026jul22",
+  "node_count_scanned": 1766267,
+  "complete_scan": true,
+  "metadata_sha256": "99bfd4e4b152ea7e8b0016f8bf0b53ac67452125e4fb7feb4da411e293c8cf54",
+  "elapsed_seconds": 9.193780916997639,
+  "captured_at_utc": "2026-12-16T01:56:09.545841+00:00"
+}

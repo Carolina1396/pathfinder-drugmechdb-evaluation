@@ -1,0 +1,107 @@
+# Pathfinder evaluation using 100 DrugMechDB pairs
+
+> Historical report. Use the [current generated report](../../shareable/pathfinder-drugmechdb/README.md) and [consolidated notebook](../../shareable/pathfinder-drugmechdb/analysis.ipynb) for the maintained analysis.
+
+This report summarizes the saved **ARAGORN Pathfinder CI** evaluation of 100 randomly selected DrugMechDB drug–disease pairs. It distinguishes identifier mapping, partial node recovery, and exact reference-path recovery.
+
+**Main findings:** normalization-first mapping gives 412 uniquely mapped source IDs out of 440. In the earlier reference-path evaluation, 132/159 multihop references had at least one intermediate node observed, but no complete multihop reference sequence was recovered. Across all 440 distinct source IDs using normalization-first mappings, 249 of 412 mapped IDs appear in at least one associated top-500 response (**60.4% observed recovery**, including endpoints).
+
+## 1. Cohort and units of evaluation
+
+| Unit | Count | Meaning |
+|---|---:|---|
+| Selected drug–disease pairs | 100 | Fixed random sample, seed `20261216`; no replacements after mapping |
+| Reference paths | 212 | Drug-to-disease branches extracted from those records |
+| Distinct source node IDs | 440 | Each original DrugMechDB ID counted once, including endpoints |
+| Intermediate-node occurrences | 833 | Nodes inside the 212 paths; shared nodes count again in each path |
+| Returned Pathfinder paths | 48,536 | Saved candidate paths, up to 500 per query |
+
+A **reference path** comes from DrugMechDB. A **returned path** is a Pathfinder answer. A **test asset** is a check applied to those answers; generating multiple assets does not create additional queries.
+
+The saved query run is `20261216T015815Z`, against `https://shepherd.ci.transltr.io/aragorn/query`. The graph release is `1.0.2`. This report uses saved responses; no new Pathfinder queries were submitted for the later analyses. See the [original run report](../../runs/ci/20261216T015815Z/README.md).
+
+## 2. Node Normalizer → graph mapping
+
+For every source ID, we used the saved strict Node Normalizer result: **the preferred identifier and all returned equivalent identifiers**. We searched those identifiers against all graph node IDs and their recorded equivalents. All candidates were retained; multiple candidates were flagged rather than silently selecting one.
+
+
+| Normalization-first result | Distinct source IDs |
+|---|---:|
+| Normalized and matched exactly one graph node | **412** |
+| Normalized but no graph match | **9** |
+| Unresolved by Node Normalizer | **18** |
+| **Total** | **440** |
+
+The 18 unresolved IDs comprise **14 InterPro IDs, 1 PFAM ID, 2 UniProtKB IDs, and 1 GO ID**. Their saved normalization responses were `null`; this does not establish that the identifiers are invalid.
+
+
+
+## 3. Any expected intermediate node per reference
+
+This test asks:
+
+> Does at least one of Pathfinder's top 500 returned paths contain any intermediate node from this DrugMechDB reference?
+
+| Evaluation | Matched references | Rate |
+|---|---:|---:|
+| Any expected intermediate node observed | **132/162** | **83.0%** |
+
+The first node (queried drug) and last node (queried disease) are **excluded from this test**. A positive result is partial node recovery, not recovery of the complete sequence.
+
+
+## 4. Specific expected intermediate-node assets
+
+These tests ask about specified nodes rather than accepting any intermediate from a reference. For example:
+
+```text
+Reference: Drug → A → B → C → Disease
+```
+
+| Asset type | Tests generated |
+|---|---|
+| One-node | Find A; find B; find C — **3 tests** |
+| Two-node | Find A+B; find A+C; find B+C together — **3 tests** |
+
+A two-node asset requires both specified nodes on **the same returned path**. Order is not required, extra nodes are allowed, and the nodes need not be adjacent. Query endpoints are excluded. Assets are generated from nodes belonging to the same reference branch, then duplicate expected-node sets within the same query pair are removed.
+
+| Asset type | Requirement | Passed | Mean NDCG@500 |
+|---|---|---:|---:|
+| One-node | One specific intermediate node appears in a returned path | **114/355 (32.1%)** | 0.0894 |
+| Two-node | Two specified intermediate nodes appear together on one returned path | **9/737 (1.2%)** | 0.0021 |
+
+The 355 and 737 counts are **assets, not reference paths or queries**. They use the original fully assessable reference branches. Longer references generate more node combinations, so report the two asset types separately rather than combining their pass rates.
+
+The original TestHarness suite has 68 singleton-node assets and 11 assets requiring two expected nodes. Most of those two-node assets permit any two nodes from a larger list; our specified-pair assets are not identical in difficulty. Both use the same configurable node-presence metric. TestHarness NDCG@500 scores the first qualifying path as `1 / log2(rank + 1)`, or zero if no path qualifies in the top 500.
+
+Sources: [asset definitions and evaluation notebook](../../archive/notebooks-before-consolidation/testharness_node_assets.ipynb), [asset summary](../../archive/notebooks-before-consolidation/outputs/random100-node-assets/summary.csv), and [original TestHarness asset audit](../../archive/notebooks-before-consolidation/outputs/random100-partial-nodes/testharness-assets.csv).
+
+## 5. Recovery by node type: all 440 distinct source IDs
+
+This table uses the **normalization-first unique-graph-match policy** and counts each original DrugMechDB source ID once across the entire cohort.
+
+- **Distinct expected:** number of unique source IDs of that type.
+- **Mapped:** normalized and matched exactly one graph node.
+- **Found:** the mapped graph ID appears in a top-500 returned path for at least one associated successful query whose endpoints agree with the mapping. 
+- **Recovery = Found / Mapped.** All mapped nodes remain in the denominato
+
+**This table includes drug and disease endpoints as well as intermediate nodes.** It therefore has a different scope from Sections 3–4 and from the earlier 650-intermediate-occurrence table. Endpoint presence increases the overall recovery rate; it does not demonstrate recovery of intermediate mechanisms.
+
+| DrugMechDB node type | Distinct expected | Mapped | Found in associated top-500 paths | Recovery |
+|---|---:|---:|---:|---:|
+| Protein | 70 | 63 | 45 | 71.4% |
+| Chemical substance | 24 | 23 | 11 | 47.8% |
+| Biological process | 92 | 90 | 11 | 12.2% |
+| Phenotypic feature | 20 | 20 | 8 | 40.0% |
+| Anatomical structure | 11 | 11 | 1 | 9.1% |
+| Organism/taxon | 16 | 16 | 5 | 31.3% |
+| Gene family | 15 | 0 | — | — |
+| Pathway | 3 | 3 | 0 | 0% |
+| Cellular component | 6 | 6 | 0 | 0% |
+| Cell | 4 | 4 | 1 | 25.0% |
+| Molecular activity | 6 | 6 | 0 | 0% |
+| Drug | 90 | 87 | 87 | 100% |
+| Disease | 81 | 81 | 79 | 97.5% |
+| Chemical substance / Drug | 1 | 1 | 1 | 100% |
+| Biological process / Pathway | 1 | 1 | 0 | 0% |
+| **Total** | **440** | **412** | **249** | **60.4%** |
+

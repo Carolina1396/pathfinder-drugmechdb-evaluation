@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/SuLab/DrugMechDB",
+  "commit": "aef224217071216748740c10faeb6db8e3f15901",
+  "commit_date": "2026-06-03T01:25:55Z",
+  "source_url": "https://raw.githubusercontent.com/SuLab/DrugMechDB/aef224217071216748740c10faeb6db8e3f15901/indication_paths.json",
+  "retrieved_at_utc": "2026-12-14T15:31:22.126799+00:00",
+  "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+  "records": 4846
+}

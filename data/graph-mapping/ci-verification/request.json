@@ -1,0 +1,14 @@
+{
+  "message": {
+    "knowledge_graph": {
+      "nodes": {
+        "MONDO:0000837": {},
+        "GO:0045453": {}
+      },
+      "edges": {}
+    }
+  },
+  "parameters": {
+    "rehydrate": true
+  }
+}

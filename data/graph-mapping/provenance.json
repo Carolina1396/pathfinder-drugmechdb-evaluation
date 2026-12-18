@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-12-17T16:21:55.623372+00:00",
+  "graph_directory": "/Users/carolinagonzalez/shepherd/.local/baseline/graph/gandalf_mmap_v1.0.2_v2.2.1",
+  "graph_release": "1.0.2",
+  "graph_build": "388d8fe696cb",
+  "babel_version": "2026jul22",
+  "normalization": "Saved strict responses; conflate=false, drug_chemical_conflate=false. No new network calls.",
+  "search_policy": "All preferred/equivalent IDs returned for each source; exact match against graph primary IDs and graph equivalent_identifiers. All graph candidates retained; no fallback to source ID for unresolved normalization.",
+  "graph_nodes_scanned": 1766267,
+  "complete_graph_scan": true,
+  "elapsed_seconds": 9.124887749989284,
+  "graph_metadata_sha256": "99bfd4e4b152ea7e8b0016f8bf0b53ac67452125e4fb7feb4da411e293c8cf54",
+  "graph_file_size": 4294967296,
+  "graph_file_mtime_ns": 1795217946221268374,
+  "source_sha256": {
+    "runs/ci/20261216T015815Z/snapshots/prepared/mappings.json": "e46289d6db5b811043fe40cfe111cea90ef7f4c8330d72ed05807f98959b6855",
+    "runs/ci/20261216T015815Z/snapshots/prepared/mapping-evidence/strict-normalization.json": "19056ce1e1b03cdb8360855a31d80ff139c00fb63c70ca91895729889b1e10fb",
+    "runs/ci/20261216T015815Z/snapshots/prepared/mapping-evidence/local-provenance.json": "8f7f8ccdd5983a4ca996f8baef899e4a0fc2d5fa8f2e2fee576c7ed11558826a",
+    "runs/ci/20261216T015815Z/snapshots/prepared/mapping-evidence/ci-nodes.json": "0f639491f7e981f69fa5c1164c84508bca4a26c209807024a7d203ef8eb7e437",
+    "runs/ci/20261216T015815Z/snapshots/prepared/references.json": "5b77db955ac12de9059bed17e9922e09f63ca016d18929b9d35dbbce6f3f0197",
+    "runs/ci/20261216T015815Z/per-reference.json": "3123e8ab61412426e2777cc3a299404b6fcc18c0cd636daf7a7dfd348e676371",
+    "runs/ci/20261216T015815Z/per-pair.json": "1afa23f1ff2cb8362e593ef251a65379ab312ad88ca72a13bd8c00406b46d55c",
+    "runs/ci/20261216T015815Z/returned-paths.jsonl": "1bf296ae6e7bd0577e2582d4a92d269a12bbf2df027d120082f1d869af6a88df",
+    "runs/ci/20261216T015815Z/snapshots/prepared/mapping-evidence/strict-000.request.json": "363c3b0c842470c178c12049de9265ea5726254d9ccc4dde170490243a8ae6ce",
+    "runs/ci/20261216T015815Z/snapshots/prepared/mapping-evidence/strict-001.request.json": "4c34cecbbbe79291b852c238a41dcbc81e9e51b7e9e3fbb9b6598841ee563850",
+    "runs/ci/20261216T015815Z/snapshots/prepared/mapping-evidence/strict-002.request.json": "85c09c7e9f18bb238f801b332f4d70f0d071174b3171008e7401db5e9ec1d8ea"
+  },
+  "script_sha256": "9f513f58d9c525bc08611af48793013219fc5557042dbeec5ff61485cbefba73",
+  "dependencies": {
+    "lmdb": "3.0.0",
+    "msgpack": "1.2.4"
+  }
+}

@@ -1,0 +1,6790 @@
+[
+  {
+    "source_id": "MESH:D008914",
+    "normalizer_lookup_id": "MESH:D008914",
+    "preferred_id": "CHEBI:6942",
+    "search_identifiers": [
+      "CHEBI:49774",
+      "CHEBI:6942",
+      "CHEMBL.COMPOUND:CHEMBL802",
+      "DRUGBANK:DB00350",
+      "DrugCentral:1814",
+      "GTOPDB:4254",
+      "HMDB:HMDB0014494",
+      "INCHIKEY:ZFMITUMMTDLWHR-UHFFFAOYSA-N",
+      "MESH:D008914",
+      "RXCUI:6984",
+      "UMLS:C0026196",
+      "UNII:5965120SH1"
+    ]
+  },
+  {
+    "source_id": "UniProt:P48048",
+    "normalizer_lookup_id": "UniProtKB:P48048",
+    "preferred_id": "UniProtKB:P48048",
+    "search_identifiers": [
+      "PR:P48048",
+      "UniProtKB:P48048"
+    ]
+  },
+  {
+    "source_id": "GO:0060081",
+    "normalizer_lookup_id": "GO:0060081",
+    "preferred_id": "GO:0060081",
+    "search_identifiers": [
+      "GO:0060081",
+      "UMLS:C2262820"
+    ]
+  },
+  {
+    "source_id": "GO:0070509",
+    "normalizer_lookup_id": "GO:0070509",
+    "preferred_id": "GO:0070509",
+    "search_identifiers": [
+      "GO:0070509"
+    ]
+  },
+  {
+    "source_id": "GO:0006939",
+    "normalizer_lookup_id": "GO:0006939",
+    "preferred_id": "GO:0006939",
+    "search_identifiers": [
+      "GO:0006939",
+      "UMLS:C1155937"
+    ]
+  },
+  {
+    "source_id": "GO:0045907",
+    "normalizer_lookup_id": "GO:0045907",
+    "preferred_id": "GO:0045907",
+    "search_identifiers": [
+      "GO:0045907"
+    ]
+  },
+  {
+    "source_id": "MESH:D006973",
+    "normalizer_lookup_id": "MESH:D006973",
+    "preferred_id": "MONDO:0005044",
+    "search_identifiers": [
+      "DOID:10763",
+      "EFO:0000537",
+      "HP:0000822",
+      "ICD10:I10",
+      "ICD9:401-405.99",
+      "MEDDRA:10005747",
+      "MEDDRA:10020772",
+      "MEDDRA:10020775",
+      "MEDDRA:10020782",
+      "MEDDRA:10057166",
+      "MEDDRA:10081425",
+      "MEDDRA:10088636",
+      "MESH:D006973",
+      "MONDO:0005044",
+      "NCIT:C3117",
+      "SNOMEDCT:24184005",
+      "SNOMEDCT:38341003",
+      "UMLS:C0020538",
+      "UMLS:C0497247",
+      "medgen:6969"
+    ]
+  },
+  {
+    "source_id": "MESH:D006886",
+    "normalizer_lookup_id": "MESH:D006886",
+    "preferred_id": "CHEBI:5801",
+    "search_identifiers": [
+      "CAS:118-42-3",
+      "CAS:204-249-8",
+      "CHEBI:5801",
+      "CHEMBL.COMPOUND:CHEMBL1535",
+      "DRUGBANK:DB01611",
+      "DrugCentral:1395",
+      "GTOPDB:7198",
+      "HMDB:HMDB0015549",
+      "INCHIKEY:XXSMGPRMXLTPCZ-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07043",
+      "MESH:D006886",
+      "PUBCHEM.COMPOUND:3652",
+      "RXCUI:5521",
+      "UMLS:C0020336",
+      "UNII:4QWG6N8QKH"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR035897",
+    "normalizer_lookup_id": "InterPro:IPR035897",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0006954",
+    "normalizer_lookup_id": "GO:0006954",
+    "preferred_id": "GO:0006954",
+    "search_identifiers": [
+      "GO:0006954"
+    ]
+  },
+  {
+    "source_id": "HP:0002960",
+    "normalizer_lookup_id": "HP:0002960",
+    "preferred_id": "MONDO:0007179",
+    "search_identifiers": [
+      "DOID:417",
+      "EFO:0005809",
+      "HP:0002960",
+      "ICD9:720",
+      "MEDDRA:10003815",
+      "MEDDRA:10003816",
+      "MEDDRA:10061664",
+      "MEDDRA:10087821",
+      "MESH:D001327",
+      "MESH:D015551",
+      "MONDO:0007179",
+      "NCIT:C2889",
+      "OMIM:109100",
+      "SNOMEDCT:4301008",
+      "SNOMEDCT:85828009",
+      "UMLS:C0003089",
+      "UMLS:C0004364",
+      "UMLS:C0004368",
+      "medgen:2135"
+    ]
+  },
+  {
+    "source_id": "MESH:D008180",
+    "normalizer_lookup_id": "MESH:D008180",
+    "preferred_id": "MONDO:0007915",
+    "search_identifiers": [
+      "DOID:9074",
+      "HP:0002725",
+      "ICD10:M32.9",
+      "ICD9:710.0",
+      "KEGG.DISEASE:05322",
+      "MEDDRA:10013446",
+      "MEDDRA:10024065",
+      "MEDDRA:10024067",
+      "MEDDRA:10025133",
+      "MEDDRA:10025139",
+      "MEDDRA:10025142",
+      "MEDDRA:10040967",
+      "MEDDRA:10042800",
+      "MEDDRA:10042820",
+      "MEDDRA:10042944",
+      "MEDDRA:10042945",
+      "MEDDRA:10042947",
+      "MESH:D008180",
+      "MONDO:0007915",
+      "NCIT:C3201",
+      "OMIM.PS:601744",
+      "OMIM:152700",
+      "SNOMEDCT:55464009",
+      "UMLS:C0024141",
+      "medgen:6146",
+      "orphanet:536"
+    ]
+  },
+  {
+    "source_id": "MESH:D017323",
+    "normalizer_lookup_id": "MESH:D017323",
+    "preferred_id": "CHEBI:60773",
+    "search_identifiers": [
+      "CAS:97067-70-4",
+      "CHEBI:60773",
+      "CHEMBL.COMPOUND:CHEMBL1201481",
+      "DRUGBANK:DB00707",
+      "DrugCentral:4021",
+      "INCHIKEY:UZFPOOOQHWICKY-STKOUIOXSA-N",
+      "MESH:D017323",
+      "PUBCHEM.COMPOUND:57166",
+      "RXCUI:23066",
+      "RXCUI:333848",
+      "UMLS:C0058031",
+      "UMLS:C1130428",
+      "UNII:M15H03K69B"
+    ]
+  },
+  {
+    "source_id": "GO:0006979",
+    "normalizer_lookup_id": "GO:0006979",
+    "preferred_id": "GO:0006979",
+    "search_identifiers": [
+      "GO:0006979",
+      "UMLS:C1155312"
+    ]
+  },
+  {
+    "source_id": "GO:0008219",
+    "normalizer_lookup_id": "GO:0008219",
+    "preferred_id": "GO:0008219",
+    "search_identifiers": [
+      "GO:0008219"
+    ]
+  },
+  {
+    "source_id": "MESH:D004938",
+    "normalizer_lookup_id": "MESH:D004938",
+    "preferred_id": "MONDO:0021355",
+    "search_identifiers": [
+      "HP:0100751",
+      "MEDDRA:10015386",
+      "MEDDRA:10030175",
+      "MEDDRA:10061882",
+      "MEDDRA:10072780",
+      "MESH:D004938",
+      "MONDO:0021355",
+      "NCIT:C3028",
+      "SNOMEDCT:126817006",
+      "UMLS:C0014859",
+      "medgen:4547"
+    ]
+  },
+  {
+    "source_id": "MESH:C549343",
+    "normalizer_lookup_id": "MESH:C549343",
+    "preferred_id": "CHEBI:134725",
+    "search_identifiers": [
+      "CAS:898537-18-3",
+      "CHEBI:134725",
+      "CHEMBL.COMPOUND:CHEMBL1093423",
+      "DRUGBANK:DB12214",
+      "DrugCentral:4891",
+      "INCHIKEY:WHSOLWOTCHFFBK-ZQGJOIPISA-N",
+      "MESH:C549343",
+      "PUBCHEM.COMPOUND:11988953",
+      "UMLS:C2933904",
+      "UNII:C596HWF74Z"
+    ]
+  },
+  {
+    "source_id": "UniProt:P13866",
+    "normalizer_lookup_id": "UniProtKB:P13866",
+    "preferred_id": "UniProtKB:P13866",
+    "search_identifiers": [
+      "MESH:C495674",
+      "NCIT:C77168",
+      "PR:P13866",
+      "UMLS:C1564997",
+      "UniProtKB:P13866"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q8WWX8",
+    "normalizer_lookup_id": "UniProtKB:Q8WWX8",
+    "preferred_id": "UniProtKB:Q8WWX8",
+    "search_identifiers": [
+      "PR:Q8WWX8",
+      "UniProtKB:Q8WWX8"
+    ]
+  },
+  {
+    "source_id": "GO:0098708",
+    "normalizer_lookup_id": "GO:0098708",
+    "preferred_id": "GO:0098708",
+    "search_identifiers": [
+      "GO:0098708"
+    ]
+  },
+  {
+    "source_id": "GO:1904659",
+    "normalizer_lookup_id": "GO:1904659",
+    "preferred_id": "GO:1904659",
+    "search_identifiers": [
+      "GO:1904659"
+    ]
+  },
+  {
+    "source_id": "GO:0035623",
+    "normalizer_lookup_id": "GO:0035623",
+    "preferred_id": "GO:0035623",
+    "search_identifiers": [
+      "GO:0035623",
+      "UMLS:C3158808"
+    ]
+  },
+  {
+    "source_id": "HP:0003074",
+    "normalizer_lookup_id": "HP:0003074",
+    "preferred_id": "MONDO:0002909",
+    "search_identifiers": [
+      "DOID:4195",
+      "HP:0003074",
+      "ICD10:R73.9",
+      "MEDDRA:10020635",
+      "MEDDRA:10020637",
+      "MEDDRA:10020639",
+      "MESH:D006943",
+      "MONDO:0002909",
+      "NCIT:C26797",
+      "SNOMEDCT:237598005",
+      "SNOMEDCT:80394007",
+      "UMLS:C0020456",
+      "medgen:5689"
+    ]
+  },
+  {
+    "source_id": "MESH:D003924",
+    "normalizer_lookup_id": "MESH:D003924",
+    "preferred_id": "MONDO:0005148",
+    "search_identifiers": [
+      "DOID:9352",
+      "HP:0005978",
+      "ICD10:E11",
+      "KEGG.DISEASE:04930",
+      "MEDDRA:10012611",
+      "MEDDRA:10012613",
+      "MEDDRA:10026947",
+      "MEDDRA:10029402",
+      "MEDDRA:10029505",
+      "MEDDRA:10045242",
+      "MEDDRA:10067585",
+      "MESH:D003924",
+      "MONDO:0005148",
+      "NCIT:C26747",
+      "OMIM:125853",
+      "SNOMEDCT:44054006",
+      "UMLS:C0011847",
+      "UMLS:C0011860",
+      "medgen:41523"
+    ]
+  },
+  {
+    "source_id": "DB:DB09310",
+    "normalizer_lookup_id": "DRUGBANK:DB09310",
+    "preferred_id": "UMLS:C3709760",
+    "search_identifiers": [
+      "DRUGBANK:DB09310",
+      "NCIT:C174766",
+      "UMLS:C3709760"
+    ]
+  },
+  {
+    "source_id": "GO:0072378",
+    "normalizer_lookup_id": "GO:0072378",
+    "preferred_id": "GO:0072378",
+    "search_identifiers": [
+      "GO:0072378",
+      "UMLS:C3156338"
+    ]
+  },
+  {
+    "source_id": "UniProt:P00488",
+    "normalizer_lookup_id": "UniProtKB:P00488",
+    "preferred_id": "UniProtKB:P00488",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000264870",
+      "ENSEMBL:ENSP00000264870.3",
+      "ENSEMBL:ENSP00000621006",
+      "ENSEMBL:ENSP00000621006.1",
+      "PR:P00488",
+      "UniProtKB:P00488"
+    ]
+  },
+  {
+    "source_id": "MESH:C567691",
+    "normalizer_lookup_id": "MESH:C567691",
+    "preferred_id": "MONDO:0013187",
+    "search_identifiers": [
+      "HP:0040233",
+      "MESH:C567691",
+      "MONDO:0013187",
+      "OMIM:613225",
+      "SNOMEDCT:439455002",
+      "UMLS:C2750514",
+      "medgen:442497"
+    ]
+  },
+  {
+    "source_id": "MESH:C485333",
+    "normalizer_lookup_id": "MESH:C485333",
+    "preferred_id": "CHEBI:66899",
+    "search_identifiers": [
+      "CAS:209860-87-7",
+      "CHEBI:66899",
+      "CHEMBL.COMPOUND:CHEMBL1963683",
+      "DRUGBANK:DB08819",
+      "DrugCentral:4229",
+      "HMDB:HMDB0015704",
+      "INCHIKEY:WSNODXPBBALQOF-VEJSHDCNSA-N",
+      "MESH:C485333",
+      "PUBCHEM.COMPOUND:9868491",
+      "RXCUI:1244607",
+      "UMLS:C1451502",
+      "UNII:1O6WQ6T7G3"
+    ]
+  },
+  {
+    "source_id": "UniProt:P43088",
+    "normalizer_lookup_id": "UniProtKB:P43088",
+    "preferred_id": "UniProtKB:P43088",
+    "search_identifiers": [
+      "PR:P43088",
+      "UMLS:C3661417",
+      "UniProtKB:P43088"
+    ]
+  },
+  {
+    "source_id": "GO:0008237",
+    "normalizer_lookup_id": "GO:0008237",
+    "preferred_id": "GO:0008237",
+    "search_identifiers": [
+      "GO:0008237",
+      "UMLS:C1150224"
+    ]
+  },
+  {
+    "source_id": "GO:0031012",
+    "normalizer_lookup_id": "GO:0031012",
+    "preferred_id": "GO:0031012",
+    "search_identifiers": [
+      "GO:0031012"
+    ]
+  },
+  {
+    "source_id": "UBERON:0001796",
+    "normalizer_lookup_id": "UBERON:0001796",
+    "preferred_id": "UBERON:0001796",
+    "search_identifiers": [
+      "EMAPA:18232",
+      "MESH:D001082",
+      "NCIT:C13190",
+      "UBERON:0001796",
+      "UMLS:C0003662",
+      "ZFA:0005564"
+    ]
+  },
+  {
+    "source_id": "HP:0007906",
+    "normalizer_lookup_id": "HP:0007906",
+    "preferred_id": "HP:0007906",
+    "search_identifiers": [
+      "HP:0007906",
+      "SNOMEDCT:112222000",
+      "UMLS:C0234708"
+    ]
+  },
+  {
+    "source_id": "MESH:D005902",
+    "normalizer_lookup_id": "MESH:D005902",
+    "preferred_id": "MONDO:0005338",
+    "search_identifiers": [
+      "DOID:1067",
+      "DOID:1070",
+      "EFO:0004190",
+      "ICD10:H40.1",
+      "ICD10:H40.11",
+      "ICD9:365.1",
+      "ICD9:365.11",
+      "MEDDRA:10030348",
+      "MEDDRA:10030349",
+      "MEDDRA:10030856",
+      "MEDDRA:10030857",
+      "MEDDRA:10035015",
+      "MEDDRA:10071290",
+      "MESH:D005902",
+      "MONDO:0005338",
+      "NCIT:C34641",
+      "SNOMEDCT:111513000",
+      "SNOMEDCT:46168003",
+      "SNOMEDCT:84494001",
+      "UMLS:C0017612",
+      "UMLS:C0311339",
+      "UMLS:C1411998",
+      "medgen:6611"
+    ]
+  },
+  {
+    "source_id": "MESH:C451734",
+    "normalizer_lookup_id": "MESH:C451734",
+    "preferred_id": "CHEBI:63589",
+    "search_identifiers": [
+      "CAS:269055-15-4",
+      "CAS:394729-17-0",
+      "CAS:682-331-6",
+      "CHEBI:63589",
+      "CHEMBL.COMPOUND:CHEMBL308954",
+      "DRUGBANK:DB06414",
+      "DrugCentral:1115",
+      "GTOPDB:12675",
+      "INCHIKEY:PYGWGZALEOIKDF-UHFFFAOYSA-N",
+      "MESH:C451734",
+      "PUBCHEM.COMPOUND:193962",
+      "RXCUI:475969",
+      "UMLS:C1456409",
+      "UNII:0C50HW4FO1"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR000477",
+    "normalizer_lookup_id": "InterPro:IPR000477",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0019079",
+    "normalizer_lookup_id": "GO:0019079",
+    "preferred_id": "GO:0019079",
+    "search_identifiers": [
+      "GO:0019079"
+    ]
+  },
+  {
+    "source_id": "taxonomy:12721",
+    "normalizer_lookup_id": "NCBITaxon:12721",
+    "preferred_id": "NCBITaxon:12721",
+    "search_identifiers": [
+      "MESH:D006678",
+      "NCBITaxon:12721",
+      "UMLS:C0019682"
+    ]
+  },
+  {
+    "source_id": "MESH:D015658",
+    "normalizer_lookup_id": "MESH:D015658",
+    "preferred_id": "MONDO:0005109",
+    "search_identifiers": [
+      "DOID:526",
+      "EFO:0000764",
+      "ICD10:B20",
+      "ICD9:042-042.99",
+      "MEDDRA:10020160",
+      "MEDDRA:10020161",
+      "MEDDRA:10020172",
+      "MEDDRA:10020443",
+      "MESH:D015658",
+      "MONDO:0005109",
+      "NCIT:C3108",
+      "SNOMEDCT:86406008",
+      "UMLS:C0019693",
+      "medgen:5583"
+    ]
+  },
+  {
+    "source_id": "MESH:D010118",
+    "normalizer_lookup_id": "MESH:D010118",
+    "preferred_id": "CHEBI:133011",
+    "search_identifiers": [
+      "CHEBI:133011",
+      "CHEBI:25811",
+      "CHEBI:27701",
+      "CHEBI:521157",
+      "CHEBI:596903",
+      "CHEBI:7871",
+      "CHEMBL.COMPOUND:CHEMBL1517",
+      "DRUGBANK:DB00595",
+      "DrugCentral:2041",
+      "INCHIKEY:IWVCMVBTMGNXQD-PXOLEDIWSA-N",
+      "KEGG.COMPOUND:C06624",
+      "MESH:D010118",
+      "RXCUI:7821",
+      "UMLS:C0030092",
+      "UNII:SLF0D9077S"
+    ]
+  },
+  {
+    "source_id": "UniProt:O83328",
+    "normalizer_lookup_id": "UniProtKB:O83328",
+    "preferred_id": "UniProtKB:O83328",
+    "search_identifiers": [
+      "UniProtKB:O83328"
+    ]
+  },
+  {
+    "source_id": "UniProt:O83987",
+    "normalizer_lookup_id": "UniProtKB:O83987",
+    "preferred_id": "UniProtKB:O83987",
+    "search_identifiers": [
+      "UniProtKB:O83987"
+    ]
+  },
+  {
+    "source_id": "GO:0006412",
+    "normalizer_lookup_id": "GO:0006412",
+    "preferred_id": "GO:0006412",
+    "search_identifiers": [
+      "GO:0006412",
+      "UMLS:C0597295"
+    ]
+  },
+  {
+    "source_id": "taxonomy:160",
+    "normalizer_lookup_id": "NCBITaxon:160",
+    "preferred_id": "NCBITaxon:160",
+    "search_identifiers": [
+      "MESH:D014210",
+      "NCBITaxon:160",
+      "UMLS:C0040840"
+    ]
+  },
+  {
+    "source_id": "MESH:D015001",
+    "normalizer_lookup_id": "MESH:D015001",
+    "preferred_id": "MONDO:0006019",
+    "search_identifiers": [
+      "DOID:10371",
+      "ICD10:A66",
+      "ICD9:102",
+      "MEDDRA:10048234",
+      "MEDDRA:10048237",
+      "MESH:D015001",
+      "MONDO:0006019",
+      "NCIT:C41353",
+      "SNOMEDCT:70647001",
+      "UMLS:C0043388",
+      "medgen:12186"
+    ]
+  },
+  {
+    "source_id": "MESH:C007088",
+    "normalizer_lookup_id": "MESH:C007088",
+    "preferred_id": "CHEBI:59583",
+    "search_identifiers": [
+      "CAS:251-826-5",
+      "CAS:34097-16-0",
+      "CHEBI:59583",
+      "CHEMBL.COMPOUND:CHEMBL1200975",
+      "DrugCentral:4606",
+      "INCHIKEY:SXYZQZLHAIHKKY-GSTUPEFVSA-N",
+      "MESH:C007088",
+      "PUBCHEM.COMPOUND:5282493",
+      "RXCUI:21250",
+      "UMLS:C0055900",
+      "UNII:QBL8IZH14X"
+    ]
+  },
+  {
+    "source_id": "UniProt:P04150",
+    "normalizer_lookup_id": "UniProtKB:P04150",
+    "preferred_id": "UniProtKB:P04150",
+    "search_identifiers": [
+      "MESH:C497713",
+      "NCIT:C17071",
+      "PR:P04150",
+      "UMLS:C1370369",
+      "UniProtKB:P04150"
+    ]
+  },
+  {
+    "source_id": "UniProt:P04083",
+    "normalizer_lookup_id": "UniProtKB:P04083",
+    "preferred_id": "UniProtKB:P04083",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000257497",
+      "ENSEMBL:ENSP00000257497.6",
+      "ENSEMBL:ENSP00000366109",
+      "ENSEMBL:ENSP00000366109.1",
+      "ENSEMBL:ENSP00000527848",
+      "ENSEMBL:ENSP00000527848.1",
+      "ENSEMBL:ENSP00000527849",
+      "ENSEMBL:ENSP00000527849.1",
+      "ENSEMBL:ENSP00000527850",
+      "ENSEMBL:ENSP00000527850.1",
+      "ENSEMBL:ENSP00000527851",
+      "ENSEMBL:ENSP00000527851.1",
+      "ENSEMBL:ENSP00000527853",
+      "ENSEMBL:ENSP00000527853.1",
+      "ENSEMBL:ENSP00000527855",
+      "ENSEMBL:ENSP00000527855.1",
+      "ENSEMBL:ENSP00000527856",
+      "ENSEMBL:ENSP00000527856.1",
+      "ENSEMBL:ENSP00000624854",
+      "ENSEMBL:ENSP00000624854.1",
+      "ENSEMBL:ENSP00000624855",
+      "ENSEMBL:ENSP00000624855.1",
+      "ENSEMBL:ENSP00000624857",
+      "ENSEMBL:ENSP00000624857.1",
+      "ENSEMBL:ENSP00000624860",
+      "ENSEMBL:ENSP00000624860.1",
+      "ENSEMBL:ENSP00000624861",
+      "ENSEMBL:ENSP00000624861.1",
+      "ENSEMBL:ENSP00000624862",
+      "ENSEMBL:ENSP00000624862.1",
+      "ENSEMBL:ENSP00000624864",
+      "ENSEMBL:ENSP00000624864.1",
+      "ENSEMBL:ENSP00000624865",
+      "ENSEMBL:ENSP00000624865.1",
+      "MESH:C000631986",
+      "PR:P04083",
+      "UMLS:C5197324",
+      "UniProtKB:P04083"
+    ]
+  },
+  {
+    "source_id": "UniProt:P47712",
+    "normalizer_lookup_id": "UniProtKB:P47712",
+    "preferred_id": "UniProtKB:P47712",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000356436",
+      "ENSEMBL:ENSP00000356436.3",
+      "ENSEMBL:ENSP00000521173",
+      "ENSEMBL:ENSP00000521173.1",
+      "ENSEMBL:ENSP00000521174",
+      "ENSEMBL:ENSP00000521174.1",
+      "ENSEMBL:ENSP00000614362",
+      "ENSEMBL:ENSP00000614362.1",
+      "MESH:C516389",
+      "NCIT:C38589",
+      "PR:P47712",
+      "UMLS:C0912034",
+      "UniProtKB:P47712"
+    ]
+  },
+  {
+    "source_id": "UniProt:P35354",
+    "normalizer_lookup_id": "UniProtKB:P35354",
+    "preferred_id": "UniProtKB:P35354",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000356438",
+      "ENSEMBL:ENSP00000356438.5",
+      "ENSEMBL:ENSP00000506242",
+      "ENSEMBL:ENSP00000506242.1",
+      "MESH:C496540",
+      "NCIT:C17984",
+      "PR:P35354",
+      "UMLS:C1565860",
+      "UniProtKB:P35354"
+    ]
+  },
+  {
+    "source_id": "MESH:D011453",
+    "normalizer_lookup_id": "MESH:D011453",
+    "preferred_id": "CHEBI:26333",
+    "search_identifiers": [
+      "CAS:234-237-8",
+      "CAS:25488-91-9",
+      "CAS:634-333-3",
+      "CHEBI:26333",
+      "INCHIKEY:KURMKPDMINCWHJ-GQPVYMKNSA-N",
+      "MESH:D011453",
+      "PUBCHEM.COMPOUND:6145931",
+      "UMLS:C0033554"
+    ]
+  },
+  {
+    "source_id": "MESH:D008179",
+    "normalizer_lookup_id": "MESH:D008179",
+    "preferred_id": "MONDO:0019558",
+    "search_identifiers": [
+      "HP:0007417",
+      "MEDDRA:10013071",
+      "MEDDRA:10013072",
+      "MEDDRA:10025132",
+      "MEDDRA:10025137",
+      "MEDDRA:10025138",
+      "MESH:D008179",
+      "MONDO:0019558",
+      "NCIT:C26820",
+      "SNOMEDCT:200938002",
+      "SNOMEDCT:238927000",
+      "UMLS:C0024138",
+      "UMLS:C5574816",
+      "medgen:1811126",
+      "orphanet:90281"
+    ]
+  },
+  {
+    "source_id": "MESH:D002752",
+    "normalizer_lookup_id": "MESH:D002752",
+    "preferred_id": "CHEBI:3654",
+    "search_identifiers": [
+      "CAS:201-022-5",
+      "CAS:74658-80-3",
+      "CAS:77-36-1",
+      "CHEBI:3654",
+      "CHEMBL.COMPOUND:CHEMBL1055",
+      "DRUGBANK:DB00310",
+      "DrugCentral:625",
+      "GTOPDB:7147",
+      "HMDB:HMDB0014455",
+      "INCHIKEY:JIVPVXMEBJLZRO-UHFFFAOYSA-N",
+      "MESH:D002752",
+      "PUBCHEM.COMPOUND:2732",
+      "RXCUI:2409",
+      "UMLS:C0008294",
+      "UNII:Q0MQD1073Q"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q13621",
+    "normalizer_lookup_id": "UniProtKB:Q13621",
+    "preferred_id": "UniProtKB:Q13621",
+    "search_identifiers": [
+      "MESH:C578714",
+      "NCIT:C207889",
+      "PR:Q13621",
+      "UMLS:C3711649",
+      "UniProtKB:Q13621"
+    ]
+  },
+  {
+    "source_id": "GO:0070294",
+    "normalizer_lookup_id": "GO:0070294",
+    "preferred_id": "GO:0070294",
+    "search_identifiers": [
+      "GO:0070294",
+      "UMLS:C2610987"
+    ]
+  },
+  {
+    "source_id": "GO:0003092",
+    "normalizer_lookup_id": "GO:0003092",
+    "preferred_id": "GO:0003092",
+    "search_identifiers": [
+      "GO:0003092"
+    ]
+  },
+  {
+    "source_id": "HP:0011104",
+    "normalizer_lookup_id": "HP:0011104",
+    "preferred_id": "HP:0011104",
+    "search_identifiers": [
+      "HP:0011104",
+      "UMLS:C4023537"
+    ]
+  },
+  {
+    "source_id": "MESH:D004487",
+    "normalizer_lookup_id": "MESH:D004487",
+    "preferred_id": "HP:0000969",
+    "search_identifiers": [
+      "HP:0000969",
+      "MEDDRA:10005890",
+      "MEDDRA:10014210",
+      "MEDDRA:10014234",
+      "MEDDRA:10016807",
+      "MEDDRA:10030095",
+      "MEDDRA:10030114",
+      "MEDDRA:10076991",
+      "MESH:D004487",
+      "NCIT:C3002",
+      "SNOMEDCT:20741006",
+      "SNOMEDCT:267038008",
+      "SNOMEDCT:298349001",
+      "SNOMEDCT:423666004",
+      "SNOMEDCT:43498006",
+      "SNOMEDCT:79654002",
+      "UMLS:C0013604",
+      "UMLS:C0037580",
+      "UMLS:C0268000"
+    ]
+  },
+  {
+    "source_id": "MESH:C005553",
+    "normalizer_lookup_id": "MESH:C005553",
+    "preferred_id": "CHEBI:31439",
+    "search_identifiers": [
+      "CAS:207-596-3",
+      "CAS:483-63-6",
+      "CHEBI:31439",
+      "CHEMBL.COMPOUND:CHEMBL1200709",
+      "CHEMBL.COMPOUND:CHEMBL3183440",
+      "DRUGBANK:DB00265",
+      "DrugCentral:744",
+      "GTOPDB:11165",
+      "HMDB:HMDB0014410",
+      "INCHIKEY:DNTGGZPQPQTDQF-UHFFFAOYSA-N",
+      "MESH:C005553",
+      "PUBCHEM.COMPOUND:2883",
+      "RXCUI:21766",
+      "UMLS:C0056519",
+      "UNII:D6S4O4XD0H"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q9HBA0",
+    "normalizer_lookup_id": "UniProtKB:Q9HBA0",
+    "preferred_id": "UniProtKB:Q9HBA0",
+    "search_identifiers": [
+      "MESH:C416986",
+      "NCIT:C138115",
+      "PR:Q9HBA0",
+      "UMLS:C0962567",
+      "UniProtKB:Q9HBA0"
+    ]
+  },
+  {
+    "source_id": "CL:0000101",
+    "normalizer_lookup_id": "CL:0000101",
+    "preferred_id": "CL:0000101",
+    "search_identifiers": [
+      "CL:0000101",
+      "MESH:D009475",
+      "NCIT:C12628",
+      "UMLS:C0027883"
+    ]
+  },
+  {
+    "source_id": "MESH:D011537",
+    "normalizer_lookup_id": "MESH:D011537",
+    "preferred_id": "HP:0000989",
+    "search_identifiers": [
+      "HP:0000989",
+      "MEDDRA:10023082",
+      "MEDDRA:10023084",
+      "MEDDRA:10023089",
+      "MEDDRA:10023094",
+      "MEDDRA:10037087",
+      "MEDDRA:10037090",
+      "MEDDRA:10037096",
+      "MEDDRA:10046119",
+      "MESH:D011537",
+      "NCIT:C3344",
+      "NCIT:C35101",
+      "SNOMEDCT:1240423001",
+      "SNOMEDCT:279333002",
+      "SNOMEDCT:418290006",
+      "SNOMEDCT:418363000",
+      "SNOMEDCT:424492005",
+      "UMLS:C0033774",
+      "UMLS:C5700180"
+    ]
+  },
+  {
+    "source_id": "MESH:C487081",
+    "normalizer_lookup_id": "MESH:C487081",
+    "preferred_id": "CHEBI:61076",
+    "search_identifiers": [
+      "CAS:112-468-4",
+      "CAS:414864-00-9",
+      "CAS:866323-14-0",
+      "CHEBI:61076",
+      "CHEMBL.COMPOUND:CHEMBL408513",
+      "DRUGBANK:DB05015",
+      "INCHIKEY:NCNRHFGMJRPRSK-MDZDMXLPSA-N",
+      "MESH:C487081",
+      "PUBCHEM.COMPOUND:6918638",
+      "RXCUI:1543543",
+      "UMLS:C1948068",
+      "UNII:F4H96P17NZ"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR017320",
+    "normalizer_lookup_id": "InterPro:IPR017320",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0016575",
+    "normalizer_lookup_id": "GO:0016575",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "HP:0031377",
+    "normalizer_lookup_id": "HP:0031377",
+    "preferred_id": "HP:0031377",
+    "search_identifiers": [
+      "HP:0031377",
+      "UMLS:C4531170"
+    ]
+  },
+  {
+    "source_id": "MESH:D016411",
+    "normalizer_lookup_id": "MESH:D016411",
+    "preferred_id": "MONDO:0000430",
+    "search_identifiers": [
+      "DOID:0050743",
+      "DOID:0050749",
+      "MESH:D016411",
+      "MONDO:0000430",
+      "NCIT:C3468",
+      "SNOMEDCT:109977009",
+      "UMLS:C5551485",
+      "medgen:1790498"
+    ]
+  },
+  {
+    "source_id": "DB:DB08918",
+    "normalizer_lookup_id": "DRUGBANK:DB08918",
+    "preferred_id": "CHEBI:136040",
+    "search_identifiers": [
+      "CAS:96847-54-0",
+      "CHEBI:136040",
+      "CHEMBL.COMPOUND:CHEMBL99946",
+      "DRUGBANK:DB08918",
+      "DrugCentral:4864",
+      "INCHIKEY:GJJFMKBJSRMPLA-DZGCQCFKSA-N",
+      "MESH:D000078862",
+      "PUBCHEM.COMPOUND:6917779",
+      "RXCUI:1433212",
+      "UMLS:C3541367",
+      "UNII:UGM0326TXX"
+    ]
+  },
+  {
+    "source_id": "UniProt:P23975",
+    "normalizer_lookup_id": "UniProtKB:P23975",
+    "preferred_id": "UniProtKB:P23975",
+    "search_identifiers": [
+      "MESH:C493227",
+      "NCIT:C117244",
+      "PR:P23975",
+      "UMLS:C1456447",
+      "UniProtKB:P23975"
+    ]
+  },
+  {
+    "source_id": "UniProt:P31645",
+    "normalizer_lookup_id": "UniProtKB:P31645",
+    "preferred_id": "UniProtKB:P31645",
+    "search_identifiers": [
+      "MESH:C493230",
+      "NCIT:C105876",
+      "PR:P31645",
+      "UMLS:C1456457",
+      "UniProtKB:P31645"
+    ]
+  },
+  {
+    "source_id": "GO:0051620",
+    "normalizer_lookup_id": "GO:0051620",
+    "preferred_id": "GO:0051620",
+    "search_identifiers": [
+      "GO:0051620",
+      "UMLS:C1659436"
+    ]
+  },
+  {
+    "source_id": "GO:0051610",
+    "normalizer_lookup_id": "GO:0051610",
+    "preferred_id": "GO:0051610",
+    "search_identifiers": [
+      "GO:0051610",
+      "UMLS:C1621749"
+    ]
+  },
+  {
+    "source_id": "GO:0061533",
+    "normalizer_lookup_id": "GO:0061533",
+    "preferred_id": "GO:0061533",
+    "search_identifiers": [
+      "GO:0061533",
+      "UMLS:C3820873"
+    ]
+  },
+  {
+    "source_id": "GO:0060096",
+    "normalizer_lookup_id": "GO:0060096",
+    "preferred_id": "GO:0060096",
+    "search_identifiers": [
+      "GO:0060096"
+    ]
+  },
+  {
+    "source_id": "MESH:D003865",
+    "normalizer_lookup_id": "MESH:D003865",
+    "preferred_id": "MONDO:0002009",
+    "search_identifiers": [
+      "DOID:1470",
+      "EFO:0003761",
+      "ICD10:F32",
+      "ICD10:F33.9",
+      "ICD9:296.2",
+      "ICD9:296.3",
+      "MEDDRA:10025453",
+      "MEDDRA:10025454",
+      "MEDDRA:10025463",
+      "MEDDRA:10025471",
+      "MEDDRA:10045543",
+      "MEDDRA:10045544",
+      "MEDDRA:10057840",
+      "MEDDRA:10081270",
+      "MESH:D003865",
+      "MONDO:0002009",
+      "NCIT:C195908",
+      "NCIT:C34796",
+      "NCIT:C35094",
+      "OMIM:608516",
+      "SNOMEDCT:268621008",
+      "SNOMEDCT:36923009",
+      "SNOMEDCT:370143000",
+      "SNOMEDCT:66344007",
+      "UMLS:C0024517",
+      "UMLS:C0154409",
+      "UMLS:C1269683",
+      "medgen:266123"
+    ]
+  },
+  {
+    "source_id": "MESH:D006918",
+    "normalizer_lookup_id": "MESH:D006918",
+    "preferred_id": "CHEBI:44423",
+    "search_identifiers": [
+      "CAS:127-07-1",
+      "CAS:204-821-7",
+      "CAS:8029-68-3",
+      "CHEBI:44420",
+      "CHEBI:44423",
+      "CHEBI:5816",
+      "CHEMBL.COMPOUND:CHEMBL467",
+      "DRUGBANK:DB01005",
+      "DrugCentral:1399",
+      "GTOPDB:6822",
+      "HMDB:HMDB0015140",
+      "INCHIKEY:VSNHCAURESNICA-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07044",
+      "MESH:D006918",
+      "PUBCHEM.COMPOUND:3657",
+      "RXCUI:5552",
+      "UMLS:C0020402",
+      "UNII:X6Q56QN5QC"
+    ]
+  },
+  {
+    "source_id": "UniProt:P23921",
+    "normalizer_lookup_id": "UniProtKB:P23921",
+    "preferred_id": "UniProtKB:P23921",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000300738",
+      "ENSEMBL:ENSP00000300738.5",
+      "MESH:C475286",
+      "NCIT:C21213",
+      "PR:P23921",
+      "UMLS:C1259395",
+      "UniProtKB:P23921"
+    ]
+  },
+  {
+    "source_id": "GO:0090592",
+    "normalizer_lookup_id": "GO:0090592",
+    "preferred_id": "GO:0090592",
+    "search_identifiers": [
+      "GO:0090592",
+      "UMLS:C3893497"
+    ]
+  },
+  {
+    "source_id": "MESH:D010051",
+    "normalizer_lookup_id": "MESH:D010051",
+    "preferred_id": "MONDO:0008170",
+    "search_identifiers": [
+      "DOID:2394",
+      "ICD10:C56",
+      "ICD9:183.0",
+      "MEDDRA:10007107",
+      "MEDDRA:10026310",
+      "MEDDRA:10033128",
+      "MEDDRA:10033130",
+      "MESH:D010051",
+      "MONDO:0008170",
+      "NCIT:C7431",
+      "OMIM:167000",
+      "SNOMEDCT:363443007",
+      "UMLS:C1140680",
+      "UMLS:C1299247",
+      "medgen:216027",
+      "orphanet:213500"
+    ]
+  },
+  {
+    "source_id": "MESH:D004809",
+    "normalizer_lookup_id": "MESH:D004809",
+    "preferred_id": "CHEBI:15407",
+    "search_identifiers": [
+      "CAS:206-080-5",
+      "CAS:299-42-3",
+      "CHEBI:10776",
+      "CHEBI:132176",
+      "CHEBI:15407",
+      "CHEBI:18483",
+      "CHEBI:4801",
+      "CHEMBL.COMPOUND:CHEMBL211456",
+      "DRUGBANK:DB01364",
+      "DrugCentral:1024",
+      "HMDB:HMDB0015451",
+      "INCHIKEY:KWGRBVOPPLSCSI-WPRPVWTQSA-N",
+      "KEGG.COMPOUND:C01575",
+      "MESH:D004809",
+      "PUBCHEM.COMPOUND:9294",
+      "RXCUI:3966",
+      "UMLS:C0014479",
+      "UNII:GN83C131XS"
+    ]
+  },
+  {
+    "source_id": "UniProt:P07550",
+    "normalizer_lookup_id": "UniProtKB:P07550",
+    "preferred_id": "UniProtKB:P07550",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000305372",
+      "ENSEMBL:ENSP00000305372.4",
+      "MESH:C553443",
+      "NCIT:C21297",
+      "PR:P07550",
+      "UMLS:C2976741",
+      "UniProtKB:P07550"
+    ]
+  },
+  {
+    "source_id": "HP:4000007",
+    "normalizer_lookup_id": "HP:4000007",
+    "preferred_id": "HP:4000007",
+    "search_identifiers": [
+      "HP:4000007"
+    ]
+  },
+  {
+    "source_id": "MESH:D001986",
+    "normalizer_lookup_id": "MESH:D001986",
+    "preferred_id": "MONDO:0001358",
+    "search_identifiers": [
+      "DOID:1176",
+      "EFO:1002018",
+      "MEDDRA:10006443",
+      "MEDDRA:10006482",
+      "MEDDRA:10006485",
+      "MEDDRA:10041378",
+      "MEDDRA:10064913",
+      "MESH:D001982",
+      "MESH:D001986",
+      "MONDO:0001358",
+      "NCIT:C34439",
+      "SNOMEDCT:41427001",
+      "SNOMEDCT:4386001",
+      "UMLS:C0006261",
+      "UMLS:C0006266",
+      "medgen:14233"
+    ]
+  },
+  {
+    "source_id": "MESH:D014812",
+    "normalizer_lookup_id": "MESH:D014812",
+    "preferred_id": "CHEBI:28384",
+    "search_identifiers": [
+      "CAS:12001-79-5",
+      "CAS:234-408-7",
+      "CAS:2581046-19-5",
+      "CAS:27696-10-2",
+      "CHEBI:10009",
+      "CHEBI:27301",
+      "CHEBI:27307",
+      "CHEBI:28384",
+      "CHEMBL.COMPOUND:CHEMBL520156",
+      "INCHIKEY:MBWXNTAXLNYFJB-LKUDQCMESA-N",
+      "KEGG.COMPOUND:C01628",
+      "MESH:C041103",
+      "MESH:D014812",
+      "PUBCHEM.COMPOUND:5280483",
+      "RXCUI:11258",
+      "UMLS:C0042878",
+      "UMLS:C0621058"
+    ]
+  },
+  {
+    "source_id": "UniProt:P02818",
+    "normalizer_lookup_id": "UniProtKB:P02818",
+    "preferred_id": "UniProtKB:P02818",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000357255",
+      "ENSEMBL:ENSP00000357255.4",
+      "MESH:C000628935",
+      "NCIT:C104592",
+      "PR:P02818",
+      "UMLS:C4743022",
+      "UniProtKB:P02818"
+    ]
+  },
+  {
+    "source_id": "GO:0030282",
+    "normalizer_lookup_id": "GO:0030282",
+    "preferred_id": "GO:0030282",
+    "search_identifiers": [
+      "GO:0030282",
+      "UMLS:C2350989"
+    ]
+  },
+  {
+    "source_id": "MESH:D006996",
+    "normalizer_lookup_id": "MESH:D006996",
+    "preferred_id": "HP:0002901",
+    "search_identifiers": [
+      "HP:0002901",
+      "MEDDRA:10020947",
+      "MEDDRA:10020949",
+      "MESH:D006996",
+      "NCIT:C37973",
+      "SNOMEDCT:5291005",
+      "UMLS:C0020598"
+    ]
+  },
+  {
+    "source_id": "MESH:D000077266",
+    "normalizer_lookup_id": "MESH:D000077266",
+    "preferred_id": "CHEBI:63611",
+    "search_identifiers": [
+      "CAS:151096-09-2",
+      "CAS:604-773-0",
+      "CHEBI:63611",
+      "CHEBI:7007",
+      "CHEMBL.COMPOUND:CHEMBL32",
+      "DRUGBANK:DB00218",
+      "DrugCentral:1854",
+      "HMDB:HMDB0014363",
+      "INCHIKEY:FABPRXSRWADJSP-MEDUHNTESA-N",
+      "KEGG.COMPOUND:C07663",
+      "MESH:D000077266",
+      "PUBCHEM.COMPOUND:152946",
+      "PUBCHEM.COMPOUND:40467042",
+      "RXCUI:139462",
+      "UMLS:C0536495",
+      "UNII:U188XYD42P"
+    ]
+  },
+  {
+    "source_id": "UniProt:A0A0E1NU92",
+    "normalizer_lookup_id": "UniProtKB:A0A0E1NU92",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "UniProt:A0A0E1NWQ7",
+    "normalizer_lookup_id": "UniProtKB:A0A0E1NWQ7",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0006260",
+    "normalizer_lookup_id": "GO:0006260",
+    "preferred_id": "GO:0006260",
+    "search_identifiers": [
+      "GO:0006260",
+      "UMLS:C0598312"
+    ]
+  },
+  {
+    "source_id": "taxonomy:632",
+    "normalizer_lookup_id": "NCBITaxon:632",
+    "preferred_id": "NCBITaxon:632",
+    "search_identifiers": [
+      "MESH:D015010",
+      "NCBITaxon:632",
+      "UMLS:C0043408"
+    ]
+  },
+  {
+    "source_id": "MESH:D010930",
+    "normalizer_lookup_id": "MESH:D010930",
+    "preferred_id": "MONDO:0019095",
+    "search_identifiers": [
+      "DOID:3482",
+      "EFO:0009425",
+      "ICD10:A20",
+      "ICD9:020",
+      "MEDDRA:10035148",
+      "MEDDRA:10035149",
+      "MEDDRA:10046098",
+      "MEDDRA:10048250",
+      "MESH:D010930",
+      "MONDO:0019095",
+      "NCIT:C85015",
+      "SNOMEDCT:58750007",
+      "UMLS:C0032064",
+      "medgen:10785",
+      "orphanet:707"
+    ]
+  },
+  {
+    "source_id": "MESH:C014481",
+    "normalizer_lookup_id": "MESH:C014481",
+    "preferred_id": "CHEBI:135276",
+    "search_identifiers": [
+      "CAS:125-28-0",
+      "CAS:204-732-3",
+      "CHEBI:135276",
+      "CHEMBL.COMPOUND:CHEMBL1595",
+      "DRUGBANK:DB01551",
+      "DrugCentral:886",
+      "INCHIKEY:RBOXVHNMENFORY-DNJOTXNNSA-N",
+      "MESH:C014481",
+      "PUBCHEM.COMPOUND:5284543",
+      "RXCUI:23088",
+      "UMLS:C0058056",
+      "UNII:N9I9HDB855"
+    ]
+  },
+  {
+    "source_id": "CHEBI:4575",
+    "normalizer_lookup_id": "CHEBI:4575",
+    "preferred_id": "CHEBI:4575",
+    "search_identifiers": [
+      "CAS:208-100-8",
+      "CAS:509-60-4",
+      "CHEBI:4575",
+      "CHEMBL.COMPOUND:CHEMBL1500",
+      "DRUGBANK:DB01565",
+      "HMDB:HMDB0060548",
+      "INCHIKEY:IJVCSMSMFSCRME-KBQPJGBKSA-N",
+      "KEGG.COMPOUND:C11782",
+      "MESH:D004090",
+      "PUBCHEM.COMPOUND:5359421",
+      "UMLS:C0012305",
+      "UNII:C3S5FRP6JW"
+    ]
+  },
+  {
+    "source_id": "UniProt:P35372",
+    "normalizer_lookup_id": "UniProtKB:P35372",
+    "preferred_id": "UniProtKB:P35372",
+    "search_identifiers": [
+      "MESH:C485764",
+      "NCIT:C118985",
+      "PR:P35372",
+      "UMLS:C1436808",
+      "UniProtKB:P35372"
+    ]
+  },
+  {
+    "source_id": "reactome:R-HSA-418594",
+    "normalizer_lookup_id": "REACT:R-HSA-418594",
+    "preferred_id": "REACT:R-HSA-418594",
+    "search_identifiers": [
+      "REACT:R-HSA-418594"
+    ]
+  },
+  {
+    "source_id": "MESH:D013373",
+    "normalizer_lookup_id": "MESH:D013373",
+    "preferred_id": "UMLS:C0038585",
+    "search_identifiers": [
+      "DRUGBANK:DB19198",
+      "MESH:D013373",
+      "UMLS:C0038585"
+    ]
+  },
+  {
+    "source_id": "MESH:D012220",
+    "normalizer_lookup_id": "MESH:D012220",
+    "preferred_id": "MONDO:0003014",
+    "search_identifiers": [
+      "DOID:4483",
+      "EFO:0008521",
+      "HP:0012384",
+      "MEDDRA:10028741",
+      "MEDDRA:10028742",
+      "MEDDRA:10039083",
+      "MEDDRA:10039092",
+      "MESH:D012220",
+      "MONDO:0003014",
+      "NCIT:C34986",
+      "SNOMEDCT:70076002",
+      "UMLS:C0035455",
+      "UMLS:C0240557",
+      "UMLS:C2718128",
+      "medgen:19782"
+    ]
+  },
+  {
+    "source_id": "MESH:D008712",
+    "normalizer_lookup_id": "MESH:D008712",
+    "preferred_id": "CHEBI:6827",
+    "search_identifiers": [
+      "CAS:200-505-8",
+      "CAS:61-32-5",
+      "CHEBI:6827",
+      "CHEMBL.COMPOUND:CHEMBL575",
+      "DRUGBANK:DB01603",
+      "DrugCentral:1744",
+      "HMDB:HMDB0015541",
+      "INCHIKEY:RJQXTJLFIWVMTO-TYNCELHUSA-N",
+      "KEGG.COMPOUND:C07177",
+      "MESH:D008712",
+      "PUBCHEM.COMPOUND:6087",
+      "RXCUI:2181306",
+      "UMLS:C0025643",
+      "UNII:Q91FH1328A"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q8DR59",
+    "normalizer_lookup_id": "UniProtKB:Q8DR59",
+    "preferred_id": "UniProtKB:Q8DR59",
+    "search_identifiers": [
+      "UniProtKB:Q8DR59"
+    ]
+  },
+  {
+    "source_id": "UniProt:P0A3M6",
+    "normalizer_lookup_id": "UniProtKB:P0A3M6",
+    "preferred_id": "UniProtKB:P0A3M6",
+    "search_identifiers": [
+      "UniProtKB:P0A3M6"
+    ]
+  },
+  {
+    "source_id": "GO:0071972",
+    "normalizer_lookup_id": "GO:0071972",
+    "preferred_id": "GO:0071972",
+    "search_identifiers": [
+      "GO:0071972",
+      "UMLS:C3156184"
+    ]
+  },
+  {
+    "source_id": "GO:0008955",
+    "normalizer_lookup_id": "GO:0008955",
+    "preferred_id": "GO:0008955",
+    "search_identifiers": [
+      "GO:0008955"
+    ]
+  },
+  {
+    "source_id": "GO:0018104",
+    "normalizer_lookup_id": "GO:0018104",
+    "preferred_id": "GO:0018104",
+    "search_identifiers": [
+      "GO:0018104",
+      "UMLS:C1156163"
+    ]
+  },
+  {
+    "source_id": "GO:0031504",
+    "normalizer_lookup_id": "GO:0031504",
+    "preferred_id": "GO:0031504",
+    "search_identifiers": [
+      "GO:0031504",
+      "UMLS:C1623187"
+    ]
+  },
+  {
+    "source_id": "taxonomy:1313",
+    "normalizer_lookup_id": "NCBITaxon:1313",
+    "preferred_id": "NCBITaxon:1313",
+    "search_identifiers": [
+      "MESH:D013296",
+      "NCBITaxon:1313",
+      "UMLS:C0038410"
+    ]
+  },
+  {
+    "source_id": "MESH:D011023",
+    "normalizer_lookup_id": "MESH:D011023",
+    "preferred_id": "MONDO:0005970",
+    "search_identifiers": [
+      "EFO:0007496",
+      "MEDDRA:10035693",
+      "MEDDRA:10035734",
+      "MEDDRA:10041928",
+      "MESH:D011023",
+      "MONDO:0005970",
+      "SNOMEDCT:22754005",
+      "UMLS:C0032308",
+      "medgen:18532"
+    ]
+  },
+  {
+    "source_id": "MESH:D003899",
+    "normalizer_lookup_id": "MESH:D003899",
+    "preferred_id": "CHEBI:691037",
+    "search_identifiers": [
+      "CAS:140218-14-0",
+      "CAS:206-845-3",
+      "CAS:382-67-2",
+      "CHEBI:691037",
+      "CHEMBL.COMPOUND:CHEMBL1766",
+      "DRUGBANK:DB00547",
+      "DrugCentral:819",
+      "HMDB:HMDB0014687",
+      "INCHIKEY:VWVSBHGCDBMOOT-IIEHVVJPSA-N",
+      "MESH:D003899",
+      "PUBCHEM.COMPOUND:5311067",
+      "RXCUI:3255",
+      "UMLS:C0011707",
+      "UNII:4E07GXB7AU"
+    ]
+  },
+  {
+    "source_id": "reactome:R-HSA-2162123",
+    "normalizer_lookup_id": "REACT:R-HSA-2162123",
+    "preferred_id": "REACT:R-HSA-2162123",
+    "search_identifiers": [
+      "REACT:R-HSA-2162123"
+    ]
+  },
+  {
+    "source_id": "MESH:D003876",
+    "normalizer_lookup_id": "MESH:D003876",
+    "preferred_id": "MONDO:0004980",
+    "search_identifiers": [
+      "DOID:3310",
+      "EFO:0000274",
+      "HP:0001047",
+      "ICD10:L20",
+      "MEDDRA:10001711",
+      "MEDDRA:10001712",
+      "MEDDRA:10003639",
+      "MEDDRA:10003641",
+      "MEDDRA:10012434",
+      "MEDDRA:10012438",
+      "MEDDRA:10014188",
+      "MEDDRA:10014191",
+      "MEDDRA:10014198",
+      "MEDDRA:10021747",
+      "MEDDRA:10089069",
+      "MEDDRA:10089311",
+      "MESH:C566404",
+      "MESH:D003876",
+      "MONDO:0004980",
+      "NCIT:C211594",
+      "NCIT:C3001",
+      "OMIM:603165",
+      "SNOMEDCT:200773006",
+      "SNOMEDCT:200775004",
+      "SNOMEDCT:24079001",
+      "SNOMEDCT:90823000",
+      "UMLS:C0011615",
+      "UMLS:C0086196",
+      "UMLS:C1864155",
+      "UMLS:C2242769",
+      "UMLS:C4280605",
+      "medgen:41502"
+    ]
+  },
+  {
+    "source_id": "MESH:D002444",
+    "normalizer_lookup_id": "MESH:D002444",
+    "preferred_id": "CHEBI:3515",
+    "search_identifiers": [
+      "CAS:259-560-1",
+      "CAS:55268-75-2",
+      "CHEBI:3515",
+      "CHEMBL.COMPOUND:CHEMBL1436",
+      "DRUGBANK:DB01112",
+      "DrugCentral:565",
+      "HMDB:HMDB0015244",
+      "INCHIKEY:JFPVXVDWJQMJEE-IZRZKJBUSA-N",
+      "KEGG.COMPOUND:C06894",
+      "MESH:D002444",
+      "PUBCHEM.COMPOUND:5479529",
+      "RXCUI:2194",
+      "UMLS:C0007562",
+      "UNII:O1R9FJ93ED"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR001460",
+    "normalizer_lookup_id": "InterPro:IPR001460",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0009252",
+    "normalizer_lookup_id": "GO:0009252",
+    "preferred_id": "GO:0009252",
+    "search_identifiers": [
+      "GO:0009252",
+      "UMLS:C1156162"
+    ]
+  },
+  {
+    "source_id": "GO:0009273",
+    "normalizer_lookup_id": "GO:0009273",
+    "preferred_id": "GO:0009273",
+    "search_identifiers": [
+      "GO:0009273"
+    ]
+  },
+  {
+    "source_id": "taxonomy:1301",
+    "normalizer_lookup_id": "NCBITaxon:1301",
+    "preferred_id": "NCBITaxon:1301",
+    "search_identifiers": [
+      "MESH:D013291",
+      "NCBITaxon:1301",
+      "UMLS:C0038402"
+    ]
+  },
+  {
+    "source_id": "MESH:D013290",
+    "normalizer_lookup_id": "MESH:D013290",
+    "preferred_id": "MONDO:0021680",
+    "search_identifiers": [
+      "EFO:1001476",
+      "MEDDRA:10004042",
+      "MEDDRA:10042179",
+      "MEDDRA:10042180",
+      "MEDDRA:10061372",
+      "MESH:D013290",
+      "MONDO:0021680",
+      "NCIT:C87062",
+      "SNOMEDCT:85769006",
+      "UMLS:C0038395",
+      "medgen:20963"
+    ]
+  },
+  {
+    "source_id": "MESH:D017245",
+    "normalizer_lookup_id": "MESH:D017245",
+    "preferred_id": "CHEBI:127780",
+    "search_identifiers": [
+      "CAS:112-287-0",
+      "CAS:4428-95-9",
+      "CHEBI:127780",
+      "CHEBI:45085",
+      "CHEBI:8158",
+      "CHEMBL.COMPOUND:CHEMBL666",
+      "DRUGBANK:DB00529",
+      "DrugCentral:1241",
+      "GTOPDB:5497",
+      "HMDB:HMDB0014670",
+      "INCHIKEY:ZJAOAACCNHFJAH-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C06456",
+      "MESH:D017245",
+      "PUBCHEM.COMPOUND:3415",
+      "RXCUI:33562",
+      "UMLS:C0070895",
+      "UNII:364P9RVW4X"
+    ]
+  },
+  {
+    "source_id": "UniProt:P08546",
+    "normalizer_lookup_id": "UniProtKB:P08546",
+    "preferred_id": "UniProtKB:P08546",
+    "search_identifiers": [
+      "UniProtKB:P08546"
+    ]
+  },
+  {
+    "source_id": "GO:0039693",
+    "normalizer_lookup_id": "GO:0039693",
+    "preferred_id": "GO:0039693",
+    "search_identifiers": [
+      "GO:0039693",
+      "UMLS:C3820724"
+    ]
+  },
+  {
+    "source_id": "taxonomy:10358",
+    "normalizer_lookup_id": "NCBITaxon:10358",
+    "preferred_id": "NCBITaxon:10358",
+    "search_identifiers": [
+      "MESH:D003587",
+      "NCBITaxon:10358",
+      "UMLS:C0010825"
+    ]
+  },
+  {
+    "source_id": "MESH:D017726",
+    "normalizer_lookup_id": "MESH:D017726",
+    "preferred_id": "MONDO:0000878",
+    "search_identifiers": [
+      "DOID:0080160",
+      "EFO:1001302",
+      "MEDDRA:10009704",
+      "MEDDRA:10011835",
+      "MESH:D017726",
+      "MONDO:0000878",
+      "NCIT:C50521",
+      "SNOMEDCT:22455005",
+      "UMLS:C0206178",
+      "medgen:61532"
+    ]
+  },
+  {
+    "source_id": "MESH:D005279",
+    "normalizer_lookup_id": "MESH:D005279",
+    "preferred_id": "CHEBI:5004",
+    "search_identifiers": [
+      "CAS:250-850-3",
+      "CAS:29679-58-1",
+      "CAS:31879-05-7",
+      "CHEBI:355534",
+      "CHEBI:5004",
+      "CHEMBL.COMPOUND:CHEMBL1297",
+      "DRUGBANK:DB00573",
+      "DrugCentral:1154",
+      "GTOPDB:4820",
+      "HMDB:HMDB0014713",
+      "INCHIKEY:RDJGLLICXDHJDY-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C06997",
+      "MESH:D005279",
+      "PUBCHEM.COMPOUND:3342",
+      "RXCUI:4331",
+      "UMLS:C0015837",
+      "UNII:RA33EAC7KY"
+    ]
+  },
+  {
+    "source_id": "UniProt:P23219",
+    "normalizer_lookup_id": "UniProtKB:P23219",
+    "preferred_id": "UniProtKB:P23219",
+    "search_identifiers": [
+      "MESH:C496511",
+      "NCIT:C19705",
+      "PR:P23219",
+      "UMLS:C1565830",
+      "UMLS:C5574837",
+      "UniProtKB:P23219"
+    ]
+  },
+  {
+    "source_id": "HP:0002829",
+    "normalizer_lookup_id": "HP:0002829",
+    "preferred_id": "HP:0002829",
+    "search_identifiers": [
+      "HP:0002829",
+      "MEDDRA:10000449",
+      "MEDDRA:10003239",
+      "MEDDRA:10003244",
+      "MEDDRA:10003245",
+      "MEDDRA:10013088",
+      "MEDDRA:10023197",
+      "MEDDRA:10023222",
+      "MEDDRA:10033434",
+      "MEDDRA:10033444",
+      "MEDDRA:10033456",
+      "MEDDRA:10033511",
+      "MESH:D018771",
+      "NCIT:C50464",
+      "SNOMEDCT:57676002",
+      "UMLS:C0003862",
+      "UMLS:C0857177"
+    ]
+  },
+  {
+    "source_id": "HP:0001386",
+    "normalizer_lookup_id": "HP:0001386",
+    "preferred_id": "HP:0001386",
+    "search_identifiers": [
+      "HP:0001386",
+      "SNOMEDCT:271771009",
+      "UMLS:C0152031"
+    ]
+  },
+  {
+    "source_id": "MESH:D010003",
+    "normalizer_lookup_id": "MESH:D010003",
+    "preferred_id": "MONDO:0005178",
+    "search_identifiers": [
+      "DOID:8398",
+      "HP:0002758",
+      "ICD9:715.3",
+      "MEDDRA:10031161",
+      "MEDDRA:10031167",
+      "MEDDRA:10031174",
+      "MEDDRA:10031186",
+      "MEDDRA:10031216",
+      "MEDDRA:10049491",
+      "MESH:D010003",
+      "MONDO:0005178",
+      "NCIT:C3293",
+      "SNOMEDCT:225655006",
+      "SNOMEDCT:396275006",
+      "UMLS:C0029408",
+      "UMLS:C0157946",
+      "medgen:45244"
+    ]
+  },
+  {
+    "source_id": "MESH:D013982",
+    "normalizer_lookup_id": "MESH:D013982",
+    "preferred_id": "CHEBI:9587",
+    "search_identifiers": [
+      "CAS:252-213-5",
+      "CAS:34787-01-4",
+      "CHEBI:9587",
+      "CHEMBL.COMPOUND:CHEMBL1449",
+      "DRUGBANK:DB01607",
+      "DrugCentral:2656",
+      "HMDB:HMDB0015545",
+      "INCHIKEY:OHKOGUYZJXTSFX-KZFFXBSXSA-N",
+      "KEGG.COMPOUND:C07139",
+      "MESH:D013982",
+      "PUBCHEM.COMPOUND:36921",
+      "RXCUI:10591",
+      "UMLS:C0040193",
+      "UNII:F93UJX4SWT"
+    ]
+  },
+  {
+    "source_id": "taxonomy:485",
+    "normalizer_lookup_id": "NCBITaxon:485",
+    "preferred_id": "NCBITaxon:485",
+    "search_identifiers": [
+      "MESH:D009344",
+      "NCBITaxon:485",
+      "UMLS:C0027573"
+    ]
+  },
+  {
+    "source_id": "MESH:D012488",
+    "normalizer_lookup_id": "MESH:D012488",
+    "preferred_id": "MONDO:0003619",
+    "search_identifiers": [
+      "DOID:5733",
+      "HP:0034492",
+      "ICD10:N70.91",
+      "MEDDRA:10039453",
+      "MEDDRA:10039462",
+      "MESH:D012488",
+      "MONDO:0003619",
+      "NCIT:C26880",
+      "SNOMEDCT:88157006",
+      "UMLS:C0036130",
+      "medgen:20646"
+    ]
+  },
+  {
+    "source_id": "MESH:D002119",
+    "normalizer_lookup_id": "MESH:D002119",
+    "preferred_id": "CHEBI:3311",
+    "search_identifiers": [
+      "CAS:13701-58-1",
+      "CAS:207-439-9",
+      "CAS:471-34-1",
+      "CAS:615-782-4",
+      "CAS:72608-12-9",
+      "CHEBI:3311",
+      "CHEMBL.COMPOUND:CHEMBL1200539",
+      "DRUGBANK:DB06724",
+      "DrugCentral:4239",
+      "HMDB:HMDB0303230",
+      "INCHIKEY:VTYYLEPIZMXCLO-UHFFFAOYSA-L",
+      "KEGG.COMPOUND:C08129",
+      "MESH:D002119",
+      "PUBCHEM.COMPOUND:10112",
+      "PUBCHEM.COMPOUND:516889",
+      "RXCUI:1897",
+      "UMLS:C0006681",
+      "UNII:H0G9379FGK"
+    ]
+  },
+  {
+    "source_id": "MESH:D002118",
+    "normalizer_lookup_id": "MESH:D002118",
+    "preferred_id": "CHEBI:22984",
+    "search_identifiers": [
+      "CAS:231-179-5",
+      "CAS:7440-70-2",
+      "CHEBI:22984",
+      "CHEBI:29320",
+      "CHEMBL.COMPOUND:CHEMBL1200496",
+      "DRUGBANK:DB01373",
+      "INCHIKEY:OYPRJOBELJOOCE-UHFFFAOYSA-N",
+      "MESH:D002118",
+      "PUBCHEM.COMPOUND:5460341",
+      "RXCUI:1895",
+      "UMLS:C0006675",
+      "UNII:SY7Q814VUP"
+    ]
+  },
+  {
+    "source_id": "MESH:D018170",
+    "normalizer_lookup_id": "MESH:D018170",
+    "preferred_id": "CHEBI:10650",
+    "search_identifiers": [
+      "CAS:103628-46-2",
+      "CAS:600-462-9",
+      "CHEBI:10650",
+      "CHEMBL.COMPOUND:CHEMBL128",
+      "DRUGBANK:DB00669",
+      "DrugCentral:2543",
+      "GTOPDB:54",
+      "HMDB:HMDB0005037",
+      "INCHIKEY:KQKPFRSPSRPDEB-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07319",
+      "MESH:D018170",
+      "PUBCHEM.COMPOUND:5358",
+      "RXCUI:37418",
+      "UMLS:C0075632",
+      "UNII:8R78F6L9VO"
+    ]
+  },
+  {
+    "source_id": "UniProt:P28221",
+    "normalizer_lookup_id": "UniProtKB:P28221",
+    "preferred_id": "UniProtKB:P28221",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000363748",
+      "ENSEMBL:ENSP00000363748.1",
+      "ENSEMBL:ENSP00000588634",
+      "ENSEMBL:ENSP00000588634.1",
+      "ENSEMBL:ENSP00000588635",
+      "ENSEMBL:ENSP00000588635.1",
+      "ENSEMBL:ENSP00000588636",
+      "ENSEMBL:ENSP00000588636.1",
+      "ENSEMBL:ENSP00000588637",
+      "ENSEMBL:ENSP00000588637.1",
+      "ENSEMBL:ENSP00000588638",
+      "ENSEMBL:ENSP00000588638.1",
+      "ENSEMBL:ENSP00000588639",
+      "ENSEMBL:ENSP00000588639.1",
+      "ENSEMBL:ENSP00000588640",
+      "ENSEMBL:ENSP00000588640.1",
+      "ENSEMBL:ENSP00000588641",
+      "ENSEMBL:ENSP00000588641.1",
+      "ENSEMBL:ENSP00000588642",
+      "ENSEMBL:ENSP00000588642.1",
+      "ENSEMBL:ENSP00000588643",
+      "ENSEMBL:ENSP00000588643.1",
+      "ENSEMBL:ENSP00000588644",
+      "ENSEMBL:ENSP00000588644.1",
+      "ENSEMBL:ENSP00000588645",
+      "ENSEMBL:ENSP00000588645.1",
+      "PR:P28221",
+      "UniProtKB:P28221"
+    ]
+  },
+  {
+    "source_id": "UniProt:P28222",
+    "normalizer_lookup_id": "UniProtKB:P28222",
+    "preferred_id": "UniProtKB:P28222",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000358963",
+      "ENSEMBL:ENSP00000358963.3",
+      "MESH:C470302",
+      "NCIT:C182142",
+      "PR:P28222",
+      "UMLS:C0248161",
+      "UniProtKB:P28222"
+    ]
+  },
+  {
+    "source_id": "GO:0042310",
+    "normalizer_lookup_id": "GO:0042310",
+    "preferred_id": "GO:0042310",
+    "search_identifiers": [
+      "GO:0042310"
+    ]
+  },
+  {
+    "source_id": "MESH:D003027",
+    "normalizer_lookup_id": "MESH:D003027",
+    "preferred_id": "MONDO:0043537",
+    "search_identifiers": [
+      "HP:0012199",
+      "ICD10:G44.0",
+      "MEDDRA:10009698",
+      "MEDDRA:10019217",
+      "MEDDRA:10019229",
+      "MEDDRA:10019232",
+      "MEDDRA:10020397",
+      "MEDDRA:10027612",
+      "MEDDRA:10059133",
+      "MEDDRA:10086874",
+      "MESH:D003027",
+      "MONDO:0043537",
+      "NCIT:C117077",
+      "SNOMEDCT:193031009",
+      "SNOMEDCT:193947008",
+      "SNOMEDCT:230473009",
+      "UMLS:C0009088",
+      "medgen:3503"
+    ]
+  },
+  {
+    "source_id": "MESH:D002990",
+    "normalizer_lookup_id": "MESH:D002990",
+    "preferred_id": "CHEBI:205919",
+    "search_identifiers": [
+      "CAS:246-633-8",
+      "CAS:25122-41-2",
+      "CHEBI:205919",
+      "CHEBI:282071",
+      "CHEMBL.COMPOUND:CHEMBL1201362",
+      "DRUGBANK:DB11750",
+      "HMDB:HMDB0015148",
+      "INCHIKEY:FCSHDIVRCWTZOX-DVTGEIKXSA-N",
+      "MESH:D002990",
+      "PUBCHEM.COMPOUND:5311051",
+      "RXCUI:2590",
+      "UMLS:C0008992",
+      "UNII:ADN79D536H"
+    ]
+  },
+  {
+    "source_id": "GO:0019370",
+    "normalizer_lookup_id": "GO:0019370",
+    "preferred_id": "GO:0019370",
+    "search_identifiers": [
+      "GO:0019370",
+      "UMLS:C1157321"
+    ]
+  },
+  {
+    "source_id": "MESH:D015289",
+    "normalizer_lookup_id": "MESH:D015289",
+    "preferred_id": "CHEBI:25029",
+    "search_identifiers": [
+      "CHEBI:25029",
+      "MESH:D015289",
+      "UMLS:C0023545"
+    ]
+  },
+  {
+    "source_id": "HP:0011123",
+    "normalizer_lookup_id": "HP:0011123",
+    "preferred_id": "MONDO:0002406",
+    "search_identifiers": [
+      "DOID:2723",
+      "HP:0011123",
+      "ICD10:L30.9",
+      "MEDDRA:10012431",
+      "MEDDRA:10012478",
+      "MEDDRA:10040876",
+      "MEDDRA:10062249",
+      "MEDDRA:10087777",
+      "MESH:D003872",
+      "MONDO:0002406",
+      "NCIT:C2983",
+      "SNOMEDCT:703938007",
+      "UMLS:C0011603",
+      "UMLS:C3875321",
+      "medgen:849741"
+    ]
+  },
+  {
+    "source_id": "MESH:D012536",
+    "normalizer_lookup_id": "MESH:D012536",
+    "preferred_id": "MONDO:0006605",
+    "search_identifiers": [
+      "DOID:3136",
+      "MESH:D012536",
+      "MONDO:0006605",
+      "SNOMEDCT:402694007",
+      "UMLS:C0036271",
+      "medgen:19882"
+    ]
+  },
+  {
+    "source_id": "MESH:D016753",
+    "normalizer_lookup_id": "MESH:D016753",
+    "preferred_id": "UMLS:C0085295",
+    "search_identifiers": [
+      "DRUGBANK:DB12880",
+      "MESH:D016753",
+      "UMLS:C0085295"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR000451",
+    "normalizer_lookup_id": "InterPro:IPR000451",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "MESH:D000068656",
+    "normalizer_lookup_id": "MESH:D000068656",
+    "preferred_id": "CHEBI:47564",
+    "search_identifiers": [
+      "CAS:83919-23-7",
+      "CHEBI:47564",
+      "CHEBI:6971",
+      "CHEMBL.COMPOUND:CHEMBL1161",
+      "DRUGBANK:DB14512",
+      "DrugCentral:1832",
+      "INCHIKEY:WOFMFGQZHJDGCX-ZULDAHANSA-N",
+      "MESH:D000068656",
+      "PUBCHEM.COMPOUND:441336",
+      "RXCUI:30145",
+      "UMLS:C0066700",
+      "UNII:04201GDN4R"
+    ]
+  },
+  {
+    "source_id": "GO:0071385",
+    "normalizer_lookup_id": "GO:0071385",
+    "preferred_id": "GO:0071385",
+    "search_identifiers": [
+      "GO:0071385",
+      "UMLS:C2754587"
+    ]
+  },
+  {
+    "source_id": "HP:0002665",
+    "normalizer_lookup_id": "HP:0002665",
+    "preferred_id": "MONDO:0005062",
+    "search_identifiers": [
+      "DOID:0060058",
+      "EFO:0000574",
+      "HP:0002665",
+      "ICD10:C85.9",
+      "MEDDRA:10025310",
+      "MEDDRA:10025315",
+      "MEDDRA:10025316",
+      "MEDDRA:10025632",
+      "MEDDRA:10025633",
+      "MESH:D008223",
+      "MONDO:0005062",
+      "NCIT:C3208",
+      "NCIT:C7065",
+      "SNOMEDCT:115244002",
+      "SNOMEDCT:1163043007",
+      "SNOMEDCT:118600007",
+      "SNOMEDCT:188676008",
+      "UMLS:C0024299",
+      "UMLS:C0334621",
+      "UMLS:C1536843",
+      "medgen:44223",
+      "orphanet:223735"
+    ]
+  },
+  {
+    "source_id": "MESH:D016410",
+    "normalizer_lookup_id": "MESH:D016410",
+    "preferred_id": "MONDO:0000607",
+    "search_identifiers": [
+      "DOID:0060061",
+      "EFO:0002913",
+      "MESH:D016410",
+      "MONDO:0000607",
+      "NCIT:C3467"
+    ]
+  },
+  {
+    "source_id": "MESH:D003348",
+    "normalizer_lookup_id": "MESH:D003348",
+    "preferred_id": "CHEBI:16962",
+    "search_identifiers": [
+      "CAS:200-162-4",
+      "CAS:53-06-5",
+      "CHEBI:14026",
+      "CHEBI:16962",
+      "CHEBI:23397",
+      "CHEBI:3896",
+      "CHEMBL.COMPOUND:CHEMBL1499",
+      "DRUGBANK:DB14681",
+      "HMDB:HMDB0002802",
+      "INCHIKEY:MFYSYFVPBJMHGN-ZPOLXVRWSA-N",
+      "KEGG.COMPOUND:C00762",
+      "MESH:D003348",
+      "PUBCHEM.COMPOUND:222786",
+      "RXCUI:2878",
+      "UMLS:C0010137",
+      "UNII:V27W9254FZ"
+    ]
+  },
+  {
+    "source_id": "GO:0050900",
+    "normalizer_lookup_id": "GO:0050900",
+    "preferred_id": "GO:0050900",
+    "search_identifiers": [
+      "GO:0050900",
+      "REACT:R-HSA-202733",
+      "UMLS:C1326500"
+    ]
+  },
+  {
+    "source_id": "MESH:D007634",
+    "normalizer_lookup_id": "MESH:D007634",
+    "preferred_id": "MONDO:0003085",
+    "search_identifiers": [
+      "DOID:4677",
+      "EFO:0009449",
+      "HP:0000491",
+      "ICD10:H16",
+      "ICD9:370",
+      "MEDDRA:10011023",
+      "MEDDRA:10021953",
+      "MEDDRA:10023332",
+      "MEDDRA:10023336",
+      "MEDDRA:10023346",
+      "MEDDRA:10045988",
+      "MESH:D007634",
+      "MONDO:0003085",
+      "NCIT:C26805",
+      "SNOMEDCT:5888003",
+      "UMLS:C0022568",
+      "medgen:44013"
+    ]
+  },
+  {
+    "source_id": "GO:0001516",
+    "normalizer_lookup_id": "GO:0001516",
+    "preferred_id": "GO:0001516",
+    "search_identifiers": [
+      "GO:0001516",
+      "UMLS:C1157324"
+    ]
+  },
+  {
+    "source_id": "UBERON:0000964",
+    "normalizer_lookup_id": "UBERON:0000964",
+    "preferred_id": "UBERON:0000964",
+    "search_identifiers": [
+      "EMAPA:17161",
+      "MA:0000266",
+      "MESH:D003315",
+      "NCIT:C12342",
+      "UBERON:0000964",
+      "UMLS:C0010031",
+      "XAO:0000180",
+      "ZFA:0000640"
+    ]
+  },
+  {
+    "source_id": "MESH:D014284",
+    "normalizer_lookup_id": "MESH:D014284",
+    "preferred_id": "UMLS:C0041014",
+    "search_identifiers": [
+      "DRUGBANK:DB00279",
+      "MESH:D014284",
+      "NCIT:C2303",
+      "NCIT:C907",
+      "UMLS:C0041014"
+    ]
+  },
+  {
+    "source_id": "UniProt:P10827",
+    "normalizer_lookup_id": "UniProtKB:P10827",
+    "preferred_id": "UniProtKB:P10827",
+    "search_identifiers": [
+      "NCIT:C19920",
+      "PR:P10827",
+      "UMLS:C5441862",
+      "UniProtKB:P10827"
+    ]
+  },
+  {
+    "source_id": "UniProt:P10828",
+    "normalizer_lookup_id": "UniProtKB:P10828",
+    "preferred_id": "UniProtKB:P10828",
+    "search_identifiers": [
+      "NCIT:C17736",
+      "PR:P10828",
+      "UMLS:C5441595",
+      "UniProtKB:P10828"
+    ]
+  },
+  {
+    "source_id": "GO:0002154",
+    "normalizer_lookup_id": "GO:0002154",
+    "preferred_id": "GO:0002154",
+    "search_identifiers": [
+      "GO:0002154"
+    ]
+  },
+  {
+    "source_id": "GO:0070460",
+    "normalizer_lookup_id": "GO:0070460",
+    "preferred_id": "GO:0070460",
+    "search_identifiers": [
+      "GO:0070460",
+      "UMLS:C2611225"
+    ]
+  },
+  {
+    "source_id": "HP:0008249",
+    "normalizer_lookup_id": "HP:0008249",
+    "preferred_id": "HP:0008249",
+    "search_identifiers": [
+      "HP:0008249",
+      "UMLS:C1112776"
+    ]
+  },
+  {
+    "source_id": "MESH:D006043",
+    "normalizer_lookup_id": "MESH:D006043",
+    "preferred_id": "MONDO:0006742",
+    "search_identifiers": [
+      "DOID:13198",
+      "EFO:1000916",
+      "ICD10:E01.2",
+      "ICD9:240.0",
+      "MEDDRA:10018496",
+      "MEDDRA:10018501",
+      "MEDDRA:10040699",
+      "MEDDRA:10068848",
+      "MEDDRA:10068849",
+      "MEDDRA:10074036",
+      "MESH:D006043",
+      "MONDO:0006742",
+      "NCIT:C35023",
+      "SNOMEDCT:267369002",
+      "SNOMEDCT:56805008",
+      "UMLS:C0018022",
+      "medgen:5357"
+    ]
+  },
+  {
+    "source_id": "MESH:C580789",
+    "normalizer_lookup_id": "MESH:C580789",
+    "preferred_id": "CHEBI:31275",
+    "search_identifiers": [
+      "CAS:987-24-6",
+      "CHEBI:31275",
+      "CHEMBL.COMPOUND:CHEMBL1200538",
+      "DrugCentral:349",
+      "INCHIKEY:AKUJBENLRBOFTD-QZIXMDIESA-N",
+      "MESH:C580789",
+      "PUBCHEM.COMPOUND:443967",
+      "RXCUI:1516",
+      "UMLS:C0005310",
+      "UNII:TI05AO53L7"
+    ]
+  },
+  {
+    "source_id": "UBERON:0011233",
+    "normalizer_lookup_id": "UBERON:0011233",
+    "preferred_id": "UBERON:0011233",
+    "search_identifiers": [
+      "UBERON:0011233"
+    ]
+  },
+  {
+    "source_id": "MESH:D013717",
+    "normalizer_lookup_id": "MESH:D013717",
+    "preferred_id": "MONDO:0004855",
+    "search_identifiers": [
+      "DOID:970",
+      "EFO:1001435",
+      "MEDDRA:10043261",
+      "MEDDRA:10063127",
+      "MEDDRA:10067216",
+      "MEDDRA:10078642",
+      "MESH:D013717",
+      "MONDO:0004855",
+      "SNOMEDCT:67801009",
+      "UMLS:C0039520",
+      "medgen:52670"
+    ]
+  },
+  {
+    "source_id": "MESH:D000309",
+    "normalizer_lookup_id": "MESH:D000309",
+    "preferred_id": "MONDO:0000004",
+    "search_identifiers": [
+      "DOID:10493",
+      "EFO:0009491",
+      "HP:0000846",
+      "ICD9:255.4",
+      "MEDDRA:10001334",
+      "MEDDRA:10001335",
+      "MEDDRA:10001342",
+      "MEDDRA:10001343",
+      "MEDDRA:10001344",
+      "MEDDRA:10001366",
+      "MEDDRA:10001367",
+      "MEDDRA:10001369",
+      "MEDDRA:10011172",
+      "MEDDRA:10020936",
+      "MEDDRA:10020979",
+      "MEDDRA:10022460",
+      "MEDDRA:10022461",
+      "MEDDRA:10056485",
+      "MEDDRA:10082130",
+      "MESH:D000309",
+      "MONDO:0000004",
+      "NCIT:C26691",
+      "SNOMEDCT:111563005",
+      "SNOMEDCT:237785004",
+      "SNOMEDCT:386584007",
+      "UMLS:C0001623",
+      "UMLS:C0405580",
+      "medgen:589758"
+    ]
+  },
+  {
+    "source_id": "MESH:D006632",
+    "normalizer_lookup_id": "MESH:D006632",
+    "preferred_id": "CHEBI:18295",
+    "search_identifiers": [
+      "CAS:117932-92-0",
+      "CAS:200-100-6",
+      "CAS:51-45-6",
+      "CHEBI:14401",
+      "CHEBI:18295",
+      "CHEBI:24596",
+      "CHEBI:43187",
+      "CHEBI:817",
+      "CHEMBL.COMPOUND:CHEMBL90",
+      "DRUGBANK:DB05381",
+      "DrugCentral:1375",
+      "GTOPDB:1204",
+      "GTOPDB:1247",
+      "HMDB:HMDB0000870",
+      "INCHIKEY:NTYJJOPFIAHURM-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C00388",
+      "MESH:D006632",
+      "PUBCHEM.COMPOUND:774",
+      "RXCUI:5333",
+      "UMLS:C0019588",
+      "UNII:820484N8I3"
+    ]
+  },
+  {
+    "source_id": "MESH:D019818",
+    "normalizer_lookup_id": "MESH:D019818",
+    "preferred_id": "CHEBI:48947",
+    "search_identifiers": [
+      "CAS:1365254-41-6",
+      "CAS:261-069-2",
+      "CAS:58001-44-8",
+      "CHEBI:3736",
+      "CHEBI:43442",
+      "CHEBI:48947",
+      "CHEMBL.COMPOUND:CHEMBL777",
+      "DRUGBANK:DB00766",
+      "DrugCentral:669",
+      "HMDB:HMDB0014904",
+      "INCHIKEY:HZZVJAQRINQKSD-PBFISZAISA-N",
+      "KEGG.COMPOUND:C06662",
+      "MESH:D019818",
+      "PUBCHEM.COMPOUND:5280980",
+      "RXCUI:21216",
+      "UMLS:C0055860",
+      "UNII:23521W1S24"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR012338",
+    "normalizer_lookup_id": "InterPro:IPR012338",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0008800",
+    "normalizer_lookup_id": "GO:0008800",
+    "preferred_id": "GO:0008800",
+    "search_identifiers": [
+      "GO:0008800"
+    ]
+  },
+  {
+    "source_id": "taxonomy:1280",
+    "normalizer_lookup_id": "NCBITaxon:1280",
+    "preferred_id": "NCBITaxon:1280",
+    "search_identifiers": [
+      "MESH:D013211",
+      "NCBITaxon:1280",
+      "UMLS:C0038172"
+    ]
+  },
+  {
+    "source_id": "MESH:D006854",
+    "normalizer_lookup_id": "MESH:D006854",
+    "preferred_id": "CHEBI:17650",
+    "search_identifiers": [
+      "CAS:200-020-1",
+      "CAS:50-23-7",
+      "CHEBI:14023",
+      "CHEBI:17650",
+      "CHEBI:24633",
+      "CHEBI:3893",
+      "CHEBI:58221",
+      "CHEMBL.COMPOUND:CHEMBL389621",
+      "DRUGBANK:DB00741",
+      "DrugCentral:1388",
+      "HMDB:HMDB0000063",
+      "INCHIKEY:JYGXADMDTFJGBT-VWUMJDOOSA-N",
+      "MESH:D006854",
+      "PUBCHEM.COMPOUND:5754",
+      "RXCUI:5492",
+      "UMLS:C0020268",
+      "UNII:WI4X0X7BPJ"
+    ]
+  },
+  {
+    "source_id": "UBERON:0001811",
+    "normalizer_lookup_id": "UBERON:0001811",
+    "preferred_id": "UBERON:0001811",
+    "search_identifiers": [
+      "MA:0000265",
+      "MESH:D003228",
+      "NCIT:C12341",
+      "UBERON:0001811",
+      "UMLS:C0009758",
+      "XAO:0000182"
+    ]
+  },
+  {
+    "source_id": "MESH:D003233",
+    "normalizer_lookup_id": "MESH:D003233",
+    "preferred_id": "MONDO:0005642",
+    "search_identifiers": [
+      "DOID:11204",
+      "EFO:0007141",
+      "HP:0007879",
+      "MEDDRA:10001709",
+      "MEDDRA:10010744",
+      "MEDDRA:10080573",
+      "MESH:D003233",
+      "MONDO:0005642",
+      "NCIT:C34506",
+      "SNOMEDCT:231854006",
+      "SNOMEDCT:473460002",
+      "UMLS:C0009766",
+      "medgen:3590"
+    ]
+  },
+  {
+    "source_id": "MESH:D012844",
+    "normalizer_lookup_id": "MESH:D012844",
+    "preferred_id": "UMLS:C0037167",
+    "search_identifiers": [
+      "DRUGBANK:DB09142",
+      "MESH:D012844",
+      "NCIT:C47719",
+      "UMLS:C0037167",
+      "UMLS:C0733458"
+    ]
+  },
+  {
+    "source_id": "GO:0032782",
+    "normalizer_lookup_id": "GO:0032782",
+    "preferred_id": "GO:0032782",
+    "search_identifiers": [
+      "GO:0032782",
+      "UMLS:C0232757"
+    ]
+  },
+  {
+    "source_id": "MESH:D005705",
+    "normalizer_lookup_id": "MESH:D005705",
+    "preferred_id": "MONDO:0005281",
+    "search_identifiers": [
+      "DOID:0060262",
+      "EFO:0003832",
+      "ICD10:K82.9",
+      "ICD9:575.9",
+      "MEDDRA:10013103",
+      "MEDDRA:10017625",
+      "MEDDRA:10017626",
+      "MEDDRA:10017627",
+      "MEDDRA:10017628",
+      "MEDDRA:10017641",
+      "MEDDRA:10045789",
+      "MEDDRA:10087483",
+      "MESH:D005705",
+      "MONDO:0005281",
+      "NCIT:C34631",
+      "SNOMEDCT:39621005",
+      "UMLS:C0016977",
+      "medgen:8947"
+    ]
+  },
+  {
+    "source_id": "MESH:D003907",
+    "normalizer_lookup_id": "MESH:D003907",
+    "preferred_id": "CHEBI:41879",
+    "search_identifiers": [
+      "CAS:1050677-47-8",
+      "CAS:200-003-9",
+      "CAS:23495-06-9",
+      "CAS:50-02-2",
+      "CHEBI:41873",
+      "CHEBI:41879",
+      "CHEBI:4461",
+      "CHEMBL.COMPOUND:CHEMBL384467",
+      "DRUGBANK:DB01234",
+      "DrugCentral:824",
+      "HMDB:HMDB0015364",
+      "INCHIKEY:UREBDLICKHMUKA-CXSFZGCWSA-N",
+      "KEGG.COMPOUND:C15643",
+      "MESH:D003907",
+      "PUBCHEM.COMPOUND:5743",
+      "RXCUI:3264",
+      "UMLS:C0011777",
+      "UNII:7S5I7G3JQL"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR001464",
+    "normalizer_lookup_id": "InterPro:IPR001464",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "InterPro:IPR001211",
+    "normalizer_lookup_id": "InterPro:IPR001211",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "MESH:D007819",
+    "normalizer_lookup_id": "MESH:D007819",
+    "preferred_id": "HP:0012027",
+    "search_identifiers": [
+      "HP:0012027",
+      "MEDDRA:10014229",
+      "MEDDRA:10014238",
+      "MEDDRA:10023838",
+      "MEDDRA:10023845",
+      "MEDDRA:10023912",
+      "MEDDRA:10023921",
+      "MEDDRA:10030116",
+      "MEDDRA:10055927",
+      "MESH:D007819",
+      "NCIT:C79607",
+      "SNOMEDCT:51599000",
+      "UMLS:C0023052"
+    ]
+  },
+  {
+    "source_id": "MESH:D002442",
+    "normalizer_lookup_id": "MESH:D002442",
+    "preferred_id": "CHEBI:3508",
+    "search_identifiers": [
+      "CAS:276-715-9",
+      "CAS:72558-82-8",
+      "CHEBI:3508",
+      "CHEMBL.COMPOUND:CHEMBL44354",
+      "DRUGBANK:DB00438",
+      "HMDB:HMDB0014582",
+      "INCHIKEY:ORFOPKXBNMVMKC-DWVKKRMSSA-N",
+      "KEGG.COMPOUND:C06889",
+      "MESH:D002442",
+      "PUBCHEM.COMPOUND:5481173",
+      "PUBCHEM.COMPOUND:57514439",
+      "RXCUI:2191",
+      "UMLS:C0007559",
+      "UNII:DZR1ENT301"
+    ]
+  },
+  {
+    "source_id": "Pfam:PF00905",
+    "normalizer_lookup_id": "PFAM:PF00905",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "taxonomy:813",
+    "normalizer_lookup_id": "NCBITaxon:813",
+    "preferred_id": "NCBITaxon:813",
+    "search_identifiers": [
+      "MESH:D002692",
+      "NCBITaxon:813",
+      "UMLS:C0008151"
+    ]
+  },
+  {
+    "source_id": "MESH:D004716",
+    "normalizer_lookup_id": "MESH:D004716",
+    "preferred_id": "MONDO:0000918",
+    "search_identifiers": [
+      "DOID:1002",
+      "EFO:1001312",
+      "HP:0025636",
+      "MEDDRA:10014791",
+      "MEDDRA:10014795",
+      "MESH:D004716",
+      "MONDO:0000918",
+      "NCIT:C26764",
+      "SNOMEDCT:78623009",
+      "UMLS:C0014179",
+      "medgen:41789"
+    ]
+  },
+  {
+    "source_id": "MESH:D015242",
+    "normalizer_lookup_id": "MESH:D015242",
+    "preferred_id": "CHEBI:194135",
+    "search_identifiers": [
+      "CAS:82419-36-1",
+      "CAS:83380-47-6",
+      "CHEBI:194135",
+      "CHEBI:7731",
+      "CHEMBL.COMPOUND:CHEMBL4",
+      "DRUGBANK:DB01165",
+      "DrugCentral:1981",
+      "GTOPDB:10911",
+      "GTOPDB:10918",
+      "HMDB:HMDB0015296",
+      "INCHIKEY:GSDSWSVVBLHKDQ-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07321",
+      "MESH:D015242",
+      "PUBCHEM.COMPOUND:3288597",
+      "PUBCHEM.COMPOUND:4583",
+      "RXCUI:7623",
+      "UMLS:C0028902",
+      "UNII:A4P49JAZ9H"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR013759",
+    "normalizer_lookup_id": "InterPro:IPR013759",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0006265",
+    "normalizer_lookup_id": "GO:0006265",
+    "preferred_id": "GO:0006265",
+    "search_identifiers": [
+      "GO:0006265"
+    ]
+  },
+  {
+    "source_id": "taxonomy:562",
+    "normalizer_lookup_id": "NCBITaxon:562",
+    "preferred_id": "NCBITaxon:562",
+    "search_identifiers": [
+      "MESH:D004926",
+      "NCBITaxon:562",
+      "UMLS:C0014834"
+    ]
+  },
+  {
+    "source_id": "MESH:D018784",
+    "normalizer_lookup_id": "MESH:D018784",
+    "preferred_id": "UMLS:C0243001",
+    "search_identifiers": [
+      "MEDDRA:10000048",
+      "MEDDRA:10059621",
+      "MEDDRA:10060921",
+      "MESH:D018784",
+      "NCIT:C128326",
+      "SNOMEDCT:75100008",
+      "UMLS:C0243001"
+    ]
+  },
+  {
+    "source_id": "MESH:D010672",
+    "normalizer_lookup_id": "MESH:D010672",
+    "preferred_id": "CHEBI:8107",
+    "search_identifiers": [
+      "CAS:200-328-6",
+      "CAS:57-41-0",
+      "CHEBI:100921",
+      "CHEBI:8107",
+      "CHEMBL.COMPOUND:CHEMBL16",
+      "DRUGBANK:DB00252",
+      "DrugCentral:2152",
+      "GTOPDB:2624",
+      "HMDB:HMDB0014397",
+      "INCHIKEY:CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07443",
+      "MESH:D010672",
+      "PUBCHEM.COMPOUND:146015336",
+      "PUBCHEM.COMPOUND:1775",
+      "RXCUI:8183",
+      "UMLS:C0031507",
+      "UNII:6158TKW0C5"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR001696",
+    "normalizer_lookup_id": "InterPro:IPR001696",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0098870",
+    "normalizer_lookup_id": "GO:0098870",
+    "preferred_id": "GO:0098870",
+    "search_identifiers": [
+      "GO:0098870",
+      "UMLS:C4236672"
+    ]
+  },
+  {
+    "source_id": "MESH:D012640",
+    "normalizer_lookup_id": "MESH:D012640",
+    "preferred_id": "MONDO:0001386",
+    "search_identifiers": [
+      "DOID:11832",
+      "MESH:D012640",
+      "MONDO:0001386",
+      "NCIT:C3980",
+      "SNOMEDCT:39194005",
+      "UMLS:C0270824",
+      "medgen:75723"
+    ]
+  },
+  {
+    "source_id": "MESH:D004318",
+    "normalizer_lookup_id": "MESH:D004318",
+    "preferred_id": "CHEBI:50845",
+    "search_identifiers": [
+      "CHEBI:42135",
+      "CHEBI:4713",
+      "CHEBI:50845",
+      "CHEMBL.COMPOUND:CHEMBL1433",
+      "DRUGBANK:DB00254",
+      "DrugCentral:961",
+      "HMDB:HMDB0014399",
+      "INCHIKEY:JBIWCJUYHHGXTC-AKNGSSGZSA-N",
+      "KEGG.COMPOUND:C06973",
+      "MESH:D004318",
+      "RXCUI:3640",
+      "UMLS:C0013090",
+      "UNII:334895S862"
+    ]
+  },
+  {
+    "source_id": "MESH:D012336",
+    "normalizer_lookup_id": "MESH:D012336",
+    "preferred_id": "MESH:D012336",
+    "search_identifiers": [
+      "MESH:D012336",
+      "UMLS:C0035702"
+    ]
+  },
+  {
+    "source_id": "GO:0015935",
+    "normalizer_lookup_id": "GO:0015935",
+    "preferred_id": "GO:0015935",
+    "search_identifiers": [
+      "GO:0015935",
+      "MESH:D054679",
+      "UMLS:C1167012"
+    ]
+  },
+  {
+    "source_id": "taxonomy:2104",
+    "normalizer_lookup_id": "NCBITaxon:2104",
+    "preferred_id": "NCBITaxon:2104",
+    "search_identifiers": [
+      "MESH:D009177",
+      "NCBITaxon:2104",
+      "UMLS:C0026941"
+    ]
+  },
+  {
+    "source_id": "MESH:D011019",
+    "normalizer_lookup_id": "MESH:D011019",
+    "preferred_id": "MONDO:0005867",
+    "search_identifiers": [
+      "DOID:13276",
+      "EFO:0007387",
+      "ICD10:J15.7",
+      "ICD9:483.0",
+      "MEDDRA:10028472",
+      "MEDDRA:10028478",
+      "MEDDRA:10035683",
+      "MEDDRA:10035724",
+      "MEDDRA:10035730",
+      "MEDDRA:10036679",
+      "MESH:D011019",
+      "MONDO:0005867",
+      "NCIT:C122526",
+      "SNOMEDCT:46970008",
+      "UMLS:C0032302",
+      "medgen:19363"
+    ]
+  },
+  {
+    "source_id": "MESH:C007561",
+    "normalizer_lookup_id": "MESH:C007561",
+    "preferred_id": "CHEBI:31523",
+    "search_identifiers": [
+      "CAS:208-303-1",
+      "CAS:521-12-0",
+      "CHEBI:31523",
+      "CHEMBL.COMPOUND:CHEMBL1201048",
+      "DRUGBANK:DB14655",
+      "DrugCentral:965",
+      "INCHIKEY:NOTIQUSPUUHHEH-UXOVVSIBSA-N",
+      "MESH:C007561",
+      "PUBCHEM.COMPOUND:224004",
+      "RXCUI:23683",
+      "UMLS:C0058758",
+      "UNII:X20UZ57G4O"
+    ]
+  },
+  {
+    "source_id": "UniProt:P10275",
+    "normalizer_lookup_id": "UniProtKB:P10275",
+    "preferred_id": "UniProtKB:P10275",
+    "search_identifiers": [
+      "MESH:C410798",
+      "NCIT:C128291",
+      "NCIT:C128292",
+      "NCIT:C17063",
+      "PR:P10275",
+      "UMLS:C1447749",
+      "UMLS:C4283898",
+      "UMLS:C4283899",
+      "UniProtKB:P10275"
+    ]
+  },
+  {
+    "source_id": "GO:0030520",
+    "normalizer_lookup_id": "GO:0030520",
+    "preferred_id": "GO:0030520",
+    "search_identifiers": [
+      "GO:0030520"
+    ]
+  },
+  {
+    "source_id": "GO:0008283",
+    "normalizer_lookup_id": "GO:0008283",
+    "preferred_id": "GO:0008283",
+    "search_identifiers": [
+      "GO:0008283"
+    ]
+  },
+  {
+    "source_id": "MESH:D001943",
+    "normalizer_lookup_id": "MESH:D001943",
+    "preferred_id": "MONDO:0021100",
+    "search_identifiers": [
+      "EFO:0003869",
+      "HP:0100013",
+      "MEDDRA:10006279",
+      "MEDDRA:10006285",
+      "MEDDRA:10028985",
+      "MESH:D001943",
+      "MONDO:0021100",
+      "NCIT:C2910",
+      "SNOMEDCT:126926005",
+      "UMLS:C1458155",
+      "medgen:264172"
+    ]
+  },
+  {
+    "source_id": "MESH:D001728",
+    "normalizer_lookup_id": "MESH:D001728",
+    "preferred_id": "CHEBI:4513",
+    "search_identifiers": [
+      "CAS:200-632-9",
+      "CAS:66-76-2",
+      "CHEBI:4513",
+      "CHEBI:469386",
+      "CHEMBL.COMPOUND:CHEMBL1466",
+      "DRUGBANK:DB00266",
+      "DrugCentral:867",
+      "GTOPDB:6808",
+      "HMDB:HMDB0014411",
+      "INCHIKEY:DOBMPNYZJYQDGZ-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C00796",
+      "MESH:D001728",
+      "PUBCHEM.COMPOUND:54676038",
+      "RXCUI:1598",
+      "UMLS:C0005640",
+      "UNII:7QID3E7BG7"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q9BQB6",
+    "normalizer_lookup_id": "UniProtKB:Q9BQB6",
+    "preferred_id": "UniProtKB:Q9BQB6",
+    "search_identifiers": [
+      "MESH:C578523",
+      "NCIT:C48681",
+      "PR:Q9BQB6",
+      "UMLS:C3711357",
+      "UniProtKB:Q9BQB6"
+    ]
+  },
+  {
+    "source_id": "GO:0042373",
+    "normalizer_lookup_id": "GO:0042373",
+    "preferred_id": "GO:0042373",
+    "search_identifiers": [
+      "GO:0042373",
+      "REACT:R-HSA-6806664"
+    ]
+  },
+  {
+    "source_id": "UBERON:0010210",
+    "normalizer_lookup_id": "UBERON:0010210",
+    "preferred_id": "UBERON:0010210",
+    "search_identifiers": [
+      "UBERON:0010210"
+    ]
+  },
+  {
+    "source_id": "MESH:D009203",
+    "normalizer_lookup_id": "MESH:D009203",
+    "preferred_id": "MONDO:0005068",
+    "search_identifiers": [
+      "DOID:5844",
+      "EFO:0000612",
+      "HP:0001658",
+      "ICD10:I21",
+      "MEDDRA:10003723",
+      "MEDDRA:10003724",
+      "MEDDRA:10019250",
+      "MEDDRA:10021758",
+      "MEDDRA:10028595",
+      "MEDDRA:10028596",
+      "MEDDRA:10087618",
+      "MESH:D009203",
+      "MONDO:0005068",
+      "NCIT:C27996",
+      "SNOMEDCT:22298006",
+      "UMLS:C0027051",
+      "medgen:10150"
+    ]
+  },
+  {
+    "source_id": "MESH:D014221",
+    "normalizer_lookup_id": "MESH:D014221",
+    "preferred_id": "CHEBI:9667",
+    "search_identifiers": [
+      "CAS:124-94-7",
+      "CAS:204-718-7",
+      "CAS:51855-44-8",
+      "CHEBI:9667",
+      "CHEMBL.COMPOUND:CHEMBL1451",
+      "DRUGBANK:DB00620",
+      "DrugCentral:2725",
+      "HMDB:HMDB0014758",
+      "INCHIKEY:GFNANZIMVAIWHM-OBYCQNJPSA-N",
+      "MESH:C005909",
+      "MESH:D014221",
+      "PUBCHEM.COMPOUND:31307",
+      "RXCUI:10759",
+      "UMLS:C0040864",
+      "UMLS:C0076285",
+      "UNII:1ZK20VI6TY"
+    ]
+  },
+  {
+    "source_id": "MESH:D006689",
+    "normalizer_lookup_id": "MESH:D006689",
+    "preferred_id": "MONDO:0004952",
+    "search_identifiers": [
+      "DOID:8567",
+      "DOID:8642",
+      "EFO:0000183",
+      "ICD10:C81",
+      "ICD9:201",
+      "MESH:D006689",
+      "MONDO:0004952",
+      "NCIT:C9357",
+      "orphanet:98293"
+    ]
+  },
+  {
+    "source_id": "MESH:D008775",
+    "normalizer_lookup_id": "MESH:D008775",
+    "preferred_id": "CHEBI:6888",
+    "search_identifiers": [
+      "CAS:201-476-4",
+      "CAS:83-43-2",
+      "CHEBI:6888",
+      "CHEMBL.COMPOUND:CHEMBL650",
+      "DRUGBANK:DB00959",
+      "DrugCentral:1768",
+      "HMDB:HMDB0015094",
+      "INCHIKEY:VHRSUDSXCMQTMA-PJHHCJLFSA-N",
+      "MESH:D008775",
+      "PUBCHEM.COMPOUND:6741",
+      "RXCUI:6902",
+      "UMLS:C0025815",
+      "UNII:X4W7ZR7023"
+    ]
+  },
+  {
+    "source_id": "MESH:D012628",
+    "normalizer_lookup_id": "MESH:D012628",
+    "preferred_id": "MONDO:0006608",
+    "search_identifiers": [
+      "DOID:8741",
+      "EFO:1000764",
+      "HP:0001051",
+      "ICD10:L21",
+      "ICD9:690.1",
+      "MEDDRA:10012488",
+      "MEDDRA:10012489",
+      "MEDDRA:10014204",
+      "MEDDRA:10039788",
+      "MEDDRA:10039789",
+      "MEDDRA:10039793",
+      "MEDDRA:10039795",
+      "MEDDRA:10062813",
+      "MEDDRA:10062814",
+      "MESH:D012628",
+      "MONDO:0006608",
+      "NCIT:C111888",
+      "SNOMEDCT:50563003",
+      "SNOMEDCT:86708008",
+      "UMLS:C0036508",
+      "UMLS:C3806554",
+      "medgen:19912"
+    ]
+  },
+  {
+    "source_id": "MESH:D008130",
+    "normalizer_lookup_id": "MESH:D008130",
+    "preferred_id": "CHEBI:6520",
+    "search_identifiers": [
+      "CAS:13010-47-4",
+      "CAS:235-859-2",
+      "CHEBI:6520",
+      "CHEMBL.COMPOUND:CHEMBL514",
+      "DRUGBANK:DB01206",
+      "DrugCentral:1596",
+      "GTOPDB:7214",
+      "HMDB:HMDB0015337",
+      "INCHIKEY:GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07079",
+      "MESH:D008130",
+      "PUBCHEM.COMPOUND:3950",
+      "RXCUI:6466",
+      "UMLS:C0023972",
+      "UNII:7BRF0Z81KG"
+    ]
+  },
+  {
+    "source_id": "MESH:D004247",
+    "normalizer_lookup_id": "MESH:D004247",
+    "preferred_id": "CHEBI:16991",
+    "search_identifiers": [
+      "CAS:9007-49-2",
+      "CHEBI:16991",
+      "HMDB:HMDB0247632",
+      "INCHIKEY:AWBASQCACWFTGD-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C00039",
+      "MESH:D004247",
+      "PUBCHEM.COMPOUND:44135672",
+      "UMLS:C0012854"
+    ]
+  },
+  {
+    "source_id": "HP:0000989",
+    "normalizer_lookup_id": "HP:0000989",
+    "preferred_id": "HP:0000989",
+    "search_identifiers": [
+      "HP:0000989",
+      "MEDDRA:10023082",
+      "MEDDRA:10023084",
+      "MEDDRA:10023089",
+      "MEDDRA:10023094",
+      "MEDDRA:10037087",
+      "MEDDRA:10037090",
+      "MEDDRA:10037096",
+      "MEDDRA:10046119",
+      "MESH:D011537",
+      "NCIT:C3344",
+      "NCIT:C35101",
+      "SNOMEDCT:1240423001",
+      "SNOMEDCT:279333002",
+      "SNOMEDCT:418290006",
+      "SNOMEDCT:418363000",
+      "SNOMEDCT:424492005",
+      "UMLS:C0033774",
+      "UMLS:C5700180"
+    ]
+  },
+  {
+    "source_id": "MESH:D011538",
+    "normalizer_lookup_id": "MESH:D011538",
+    "preferred_id": "UMLS:C0033775",
+    "search_identifiers": [
+      "MEDDRA:10034452",
+      "MEDDRA:10034453",
+      "MEDDRA:10037089",
+      "MEDDRA:10037099",
+      "MEDDRA:10068172",
+      "MEDDRA:10081717",
+      "MESH:D011538",
+      "SNOMEDCT:90446007",
+      "UMLS:C0033775"
+    ]
+  },
+  {
+    "source_id": "DB:DB00153",
+    "normalizer_lookup_id": "DRUGBANK:DB00153",
+    "preferred_id": "CHEBI:27300",
+    "search_identifiers": [
+      "CAS:1406-16-2",
+      "CAS:50-14-6",
+      "CHEBI:10007",
+      "CHEBI:23937",
+      "CHEBI:27300",
+      "CHEBI:28934",
+      "CHEMBL.COMPOUND:CHEMBL1536",
+      "DRUGBANK:DB00153",
+      "DRUGBANK:DB11094",
+      "DrugCentral:2838",
+      "HMDB:HMDB0000900",
+      "INCHIKEY:MECHNRXZTMCUDQ-RKHKHRCZSA-N",
+      "KEGG.COMPOUND:C05441",
+      "MESH:D004872",
+      "MESH:D014807",
+      "PUBCHEM.COMPOUND:5280793",
+      "RXCUI:11253",
+      "RXCUI:4018",
+      "UMLS:C0014695",
+      "UMLS:C0014696",
+      "UMLS:C0042866",
+      "UNII:VS041H42XC"
+    ]
+  },
+  {
+    "source_id": "CHEBI:86320",
+    "normalizer_lookup_id": "CHEBI:86320",
+    "preferred_id": "CHEBI:86320",
+    "search_identifiers": [
+      "CAS:60133-18-8",
+      "CHEBI:86320",
+      "CHEMBL.COMPOUND:CHEMBL4303615",
+      "HMDB:HMDB0006225",
+      "INCHIKEY:ZGLHBRQAEXKACO-XJRQOBMKSA-N",
+      "PUBCHEM.COMPOUND:9547243",
+      "UNII:5RWP08OQ36"
+    ]
+  },
+  {
+    "source_id": "UniProt:P11473",
+    "normalizer_lookup_id": "UniProtKB:P11473",
+    "preferred_id": "UniProtKB:P11473",
+    "search_identifiers": [
+      "MESH:C579457",
+      "NCIT:C17485",
+      "PR:P11473",
+      "UMLS:C3657722",
+      "UniProtKB:P11473"
+    ]
+  },
+  {
+    "source_id": "GO:0070561",
+    "normalizer_lookup_id": "GO:0070561",
+    "preferred_id": "GO:0070561",
+    "search_identifiers": [
+      "GO:0070561"
+    ]
+  },
+  {
+    "source_id": "MESH:D014808",
+    "normalizer_lookup_id": "MESH:D014808",
+    "preferred_id": "MONDO:0100471",
+    "search_identifiers": [
+      "EFO:0003762",
+      "HP:0100512",
+      "ICD10:E55",
+      "ICD9:268",
+      "MEDDRA:10046242",
+      "MEDDRA:10047626",
+      "MEDDRA:10074543",
+      "MESH:D014808",
+      "MONDO:0100471",
+      "NCIT:C114830",
+      "SNOMEDCT:34713006",
+      "UMLS:C0042870",
+      "medgen:12114"
+    ]
+  },
+  {
+    "source_id": "MESH:D064704",
+    "normalizer_lookup_id": "MESH:D064704",
+    "preferred_id": "CHEBI:63598",
+    "search_identifiers": [
+      "CAS:100986-85-4",
+      "CAS:600-146-0",
+      "CHEBI:63598",
+      "CHEBI:6440",
+      "CHEMBL.COMPOUND:CHEMBL33",
+      "DRUGBANK:DB01137",
+      "DrugCentral:1569",
+      "HMDB:HMDB0001929",
+      "INCHIKEY:GSDSWSVVBLHKDQ-JTQLQIEISA-N",
+      "KEGG.COMPOUND:C07660",
+      "MESH:D064704",
+      "PUBCHEM.COMPOUND:149096",
+      "PUBCHEM.COMPOUND:6956357",
+      "RXCUI:82122",
+      "UMLS:C0282386",
+      "UNII:RIX4E89Y14"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR035516",
+    "normalizer_lookup_id": "InterPro:IPR035516",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "InterPro:IPR013760",
+    "normalizer_lookup_id": "InterPro:IPR013760",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "MESH:D002738",
+    "normalizer_lookup_id": "MESH:D002738",
+    "preferred_id": "CHEBI:3638",
+    "search_identifiers": [
+      "CAS:117399-83-4",
+      "CAS:200-191-2",
+      "CAS:54-05-7",
+      "CHEBI:3638",
+      "CHEMBL.COMPOUND:CHEMBL1326",
+      "CHEMBL.COMPOUND:CHEMBL76",
+      "DRUGBANK:DB00608",
+      "DrugCentral:607",
+      "GTOPDB:5535",
+      "HMDB:HMDB0014746",
+      "INCHIKEY:WHTVZRBIWZFKQO-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07625",
+      "MESH:D002738",
+      "PUBCHEM.COMPOUND:2719",
+      "RXCUI:2393",
+      "UMLS:C0008269",
+      "UNII:886U3H6UFF"
+    ]
+  },
+  {
+    "source_id": "MESH:D006418",
+    "normalizer_lookup_id": "MESH:D006418",
+    "preferred_id": "CHEBI:30413",
+    "search_identifiers": [
+      "CHEBI:30413",
+      "GTOPDB:4349",
+      "INCHIKEY:KABFMIBPWCXCRK-UHFFFAOYSA-L",
+      "MESH:D006418",
+      "UMLS:C0018966",
+      "UNII:42VZT0U6YR"
+    ]
+  },
+  {
+    "source_id": "CHEBI:36161",
+    "normalizer_lookup_id": "CHEBI:36161",
+    "preferred_id": "CHEBI:36161",
+    "search_identifiers": [
+      "CHEBI:36161",
+      "DRUGBANK:DB13387",
+      "DrugCentral:4565",
+      "INCHIKEY:BMUDPLZKKRQECS-HXFTUNQESA-K",
+      "PUBCHEM.COMPOUND:131675211",
+      "PUBCHEM.COMPOUND:138114158",
+      "PUBCHEM.COMPOUND:169441173",
+      "PUBCHEM.COMPOUND:76964397",
+      "UMLS:C0018927"
+    ]
+  },
+  {
+    "source_id": "taxonomy:5833",
+    "normalizer_lookup_id": "NCBITaxon:5833",
+    "preferred_id": "NCBITaxon:5833",
+    "search_identifiers": [
+      "MESH:D010963",
+      "NCBITaxon:5833",
+      "UMLS:C0032150"
+    ]
+  },
+  {
+    "source_id": "MESH:D016778",
+    "normalizer_lookup_id": "MESH:D016778",
+    "preferred_id": "MONDO:0005920",
+    "search_identifiers": [
+      "DOID:14067",
+      "EFO:0007444",
+      "ICD10:B50",
+      "ICD9:084.0",
+      "MEDDRA:10016171",
+      "MEDDRA:10016172",
+      "MESH:D016778",
+      "MONDO:0005920",
+      "NCIT:C34798",
+      "SNOMEDCT:248441000",
+      "SNOMEDCT:62676009",
+      "UMLS:C0024535",
+      "medgen:6185"
+    ]
+  },
+  {
+    "source_id": "MESH:D002228",
+    "normalizer_lookup_id": "MESH:D002228",
+    "preferred_id": "CHEBI:3393",
+    "search_identifiers": [
+      "CAS:225-171-0",
+      "CAS:434-340-1",
+      "CAS:4697-36-3",
+      "CHEBI:3393",
+      "CHEMBL.COMPOUND:CHEMBL1214",
+      "DRUGBANK:DB00578",
+      "DrugCentral:492",
+      "HMDB:HMDB0014717",
+      "INCHIKEY:FPPNZSSZRUTDAP-UWFZAAFLSA-N",
+      "KEGG.COMPOUND:C06869",
+      "MESH:D002228",
+      "PUBCHEM.COMPOUND:20824",
+      "RXCUI:2015",
+      "UMLS:C0006976",
+      "UNII:G42ZU72N5G"
+    ]
+  },
+  {
+    "source_id": "taxonomy:2",
+    "normalizer_lookup_id": "NCBITaxon:2",
+    "preferred_id": "NCBITaxon:2",
+    "search_identifiers": [
+      "MESH:D001419",
+      "NCBITaxon:2",
+      "UMLS:C0004611"
+    ]
+  },
+  {
+    "source_id": "MESH:D011472",
+    "normalizer_lookup_id": "MESH:D011472",
+    "preferred_id": "MONDO:0005280",
+    "search_identifiers": [
+      "DOID:14654",
+      "EFO:0003830",
+      "HP:0000024",
+      "ICD10:N41.9",
+      "ICD9:601.9",
+      "MEDDRA:10036978",
+      "MEDDRA:10036982",
+      "MEDDRA:10087880",
+      "MESH:D011472",
+      "MONDO:0005280",
+      "NCIT:C26866",
+      "SNOMEDCT:9713002",
+      "UMLS:C0033581",
+      "medgen:10965"
+    ]
+  },
+  {
+    "source_id": "DB:DB01430",
+    "normalizer_lookup_id": "DRUGBANK:DB01430",
+    "preferred_id": "CHEBI:53778",
+    "search_identifiers": [
+      "CAS:248-475-5",
+      "CAS:27469-53-0",
+      "CHEBI:53778",
+      "CHEMBL.COMPOUND:CHEMBL1183717",
+      "DRUGBANK:DB01430",
+      "DrugCentral:127",
+      "HMDB:HMDB0015499",
+      "INCHIKEY:OBDOVFRMEYHSQB-UHFFFAOYSA-N",
+      "MESH:D015765",
+      "PUBCHEM.COMPOUND:33887",
+      "RXCUI:528",
+      "UMLS:C0002164",
+      "UNII:9A1222NBG4"
+    ]
+  },
+  {
+    "source_id": "UniProt:P05023",
+    "normalizer_lookup_id": "UniProtKB:P05023",
+    "preferred_id": "UniProtKB:P05023",
+    "search_identifiers": [
+      "MESH:C499076",
+      "NCIT:C113764",
+      "PR:P05023",
+      "UMLS:C1454202",
+      "UMLS:C3813215",
+      "UniProtKB:P05023"
+    ]
+  },
+  {
+    "source_id": "UBERON:0001629",
+    "normalizer_lookup_id": "UBERON:0001629",
+    "preferred_id": "UBERON:0001629",
+    "search_identifiers": [
+      "EMAPA:19211",
+      "MA:0002463",
+      "MESH:D002344",
+      "NCIT:C66852",
+      "UBERON:0001629",
+      "UMLS:C0007277"
+    ]
+  },
+  {
+    "source_id": "GO:0003039",
+    "normalizer_lookup_id": "GO:0003039",
+    "preferred_id": "GO:0003039",
+    "search_identifiers": [
+      "GO:0003039",
+      "UMLS:C2611741"
+    ]
+  },
+  {
+    "source_id": "GO:0003035",
+    "normalizer_lookup_id": "GO:0003035",
+    "preferred_id": "GO:0003035",
+    "search_identifiers": [
+      "GO:0003035",
+      "UMLS:C2611737"
+    ]
+  },
+  {
+    "source_id": "GO:0007585",
+    "normalizer_lookup_id": "GO:0007585",
+    "preferred_id": "GO:0007585",
+    "search_identifiers": [
+      "GO:0007585",
+      "UMLS:C5137322"
+    ]
+  },
+  {
+    "source_id": "MESH:D029424",
+    "normalizer_lookup_id": "MESH:D029424",
+    "preferred_id": "MONDO:0005002",
+    "search_identifiers": [
+      "DOID:3083",
+      "EFO:0000341",
+      "HP:0006510",
+      "ICD10:J44.9",
+      "MEDDRA:10008828",
+      "MEDDRA:10009025",
+      "MEDDRA:10009026",
+      "MEDDRA:10009032",
+      "MEDDRA:10009033",
+      "MEDDRA:10010952",
+      "MEDDRA:10029972",
+      "MEDDRA:10064611",
+      "MEDDRA:10070975",
+      "MESH:D029424",
+      "MONDO:0005002",
+      "NCIT:C3199",
+      "OMIM:606963",
+      "SNOMEDCT:13645005",
+      "UMLS:C0024117",
+      "UMLS:C1527303",
+      "UMLS:C2751329",
+      "medgen:9818"
+    ]
+  },
+  {
+    "source_id": "MESH:D019826",
+    "normalizer_lookup_id": "MESH:D019826",
+    "preferred_id": "CHEBI:16359",
+    "search_identifiers": [
+      "CAS:10321-98-9",
+      "CAS:129874-08-4",
+      "CAS:201-337-8",
+      "CAS:81-25-4",
+      "CHEBI:16359",
+      "CHEBI:1694",
+      "CHEBI:20223",
+      "CHEBI:23210",
+      "CHEBI:29077",
+      "CHEBI:41494",
+      "CHEMBL.COMPOUND:CHEMBL205596",
+      "DRUGBANK:DB02659",
+      "DrugCentral:3096",
+      "HMDB:HMDB0000619",
+      "INCHIKEY:BHQCQFFYRZLCQQ-OELDTZBJSA-N",
+      "KEGG.COMPOUND:C00695",
+      "MESH:D019826",
+      "PUBCHEM.COMPOUND:221493",
+      "RXCUI:1440856",
+      "UMLS:C0055568",
+      "UNII:G1JO7801AE"
+    ]
+  },
+  {
+    "source_id": "GO:0030432",
+    "normalizer_lookup_id": "GO:0030432",
+    "preferred_id": "GO:0030432",
+    "search_identifiers": [
+      "GO:0030432",
+      "UMLS:C0031133"
+    ]
+  },
+  {
+    "source_id": "MESH:D003248",
+    "normalizer_lookup_id": "MESH:D003248",
+    "preferred_id": "MONDO:0002203",
+    "search_identifiers": [
+      "HP:0002019",
+      "MEDDRA:10010774",
+      "MEDDRA:10050960",
+      "MEDDRA:10051244",
+      "MEDDRA:10054833",
+      "MEDDRA:10055664",
+      "MESH:D003248",
+      "MONDO:0002203",
+      "NCIT:C37930",
+      "SNOMEDCT:14760008",
+      "SNOMEDCT:225595004",
+      "UMLS:C0009806",
+      "UMLS:C0237326",
+      "medgen:1101"
+    ]
+  },
+  {
+    "source_id": "DB:DB00624",
+    "normalizer_lookup_id": "DRUGBANK:DB00624",
+    "preferred_id": "CHEBI:17347",
+    "search_identifiers": [
+      "CAS:1050678-68-6",
+      "CAS:200-370-5",
+      "CAS:58-22-0",
+      "CHEBI:15214",
+      "CHEBI:17347",
+      "CHEBI:26883",
+      "CHEBI:45798",
+      "CHEBI:9461",
+      "CHEMBL.COMPOUND:CHEMBL386630",
+      "DRUGBANK:DB00624",
+      "DrugCentral:2607",
+      "HMDB:HMDB0000234",
+      "INCHIKEY:MUMGGOZAMZWBJJ-DYKIIFRCSA-N",
+      "KEGG.COMPOUND:C00535",
+      "MESH:D013739",
+      "PUBCHEM.COMPOUND:6013",
+      "RXCUI:10379",
+      "UMLS:C0039601",
+      "UNII:3XMK78S47O"
+    ]
+  },
+  {
+    "source_id": "GO:0030521",
+    "normalizer_lookup_id": "GO:0030521",
+    "preferred_id": "GO:0030521",
+    "search_identifiers": [
+      "GO:0030521"
+    ]
+  },
+  {
+    "source_id": "MESH:D019584",
+    "normalizer_lookup_id": "MESH:D019584",
+    "preferred_id": "HP:0031217",
+    "search_identifiers": [
+      "HP:0031217",
+      "MEDDRA:10016350",
+      "MEDDRA:10016752",
+      "MEDDRA:10016820",
+      "MEDDRA:10020407",
+      "MEDDRA:10020408",
+      "MEDDRA:10020411",
+      "MEDDRA:10020413",
+      "MEDDRA:10020417",
+      "MEDDRA:10027301",
+      "MEDDRA:10027311",
+      "MEDDRA:10060800",
+      "MESH:D019584",
+      "NCIT:C3109",
+      "SNOMEDCT:198436008",
+      "SNOMEDCT:427368007",
+      "UMLS:C0600142"
+    ]
+  },
+  {
+    "source_id": "MESH:D002769",
+    "normalizer_lookup_id": "MESH:D002769",
+    "preferred_id": "MONDO:0012672",
+    "search_identifiers": [
+      "DOID:10211",
+      "EFO:0004799",
+      "HP:0001081",
+      "ICD9:574.5",
+      "MEDDRA:10004674",
+      "MEDDRA:10006986",
+      "MEDDRA:10008629",
+      "MEDDRA:10017650",
+      "MESH:D002769",
+      "MONDO:0012672",
+      "NCIT:C122822",
+      "SNOMEDCT:266474003",
+      "UMLS:C0006739",
+      "UMLS:C0008350",
+      "medgen:3039"
+    ]
+  },
+  {
+    "source_id": "MESH:C111332",
+    "normalizer_lookup_id": "MESH:C111332",
+    "preferred_id": "CHEBI:135938",
+    "search_identifiers": [
+      "CAS:180915-78-0",
+      "CAS:180916-16-9",
+      "CHEBI:135938",
+      "CHEBI:41282",
+      "CHEMBL.COMPOUND:CHEMBL328190",
+      "DRUGBANK:DB06202",
+      "INCHIKEY:GXESHMAMLJKROZ-IAPPQJPRSA-N",
+      "MESH:C111332",
+      "PUBCHEM.COMPOUND:216416",
+      "UMLS:C0963839",
+      "UNII:337G83N988"
+    ]
+  },
+  {
+    "source_id": "UniProt:P03372",
+    "normalizer_lookup_id": "UniProtKB:P03372",
+    "preferred_id": "UniProtKB:P03372",
+    "search_identifiers": [
+      "MESH:C506487",
+      "NCIT:C38361",
+      "PR:P03372",
+      "UMLS:C1521863",
+      "UniProtKB:P03372"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q92731",
+    "normalizer_lookup_id": "UniProtKB:Q92731",
+    "preferred_id": "UniProtKB:Q92731",
+    "search_identifiers": [
+      "NCIT:C38364",
+      "PR:Q92731",
+      "UMLS:C1523984",
+      "UniProtKB:Q92731"
+    ]
+  },
+  {
+    "source_id": "GO:0043627",
+    "normalizer_lookup_id": "GO:0043627",
+    "preferred_id": "GO:0043627",
+    "search_identifiers": [
+      "GO:0043627",
+      "UMLS:C1819962"
+    ]
+  },
+  {
+    "source_id": "CL:0000092",
+    "normalizer_lookup_id": "CL:0000092",
+    "preferred_id": "CL:0000092",
+    "search_identifiers": [
+      "CL:0000092"
+    ]
+  },
+  {
+    "source_id": "GO:0046849",
+    "normalizer_lookup_id": "GO:0046849",
+    "preferred_id": "GO:0046849",
+    "search_identifiers": [
+      "GO:0046849",
+      "UMLS:C0085268"
+    ]
+  },
+  {
+    "source_id": "GO:0045453",
+    "normalizer_lookup_id": "GO:0045453",
+    "preferred_id": "GO:0045453",
+    "search_identifiers": [
+      "GO:0045453",
+      "UMLS:C0005974"
+    ]
+  },
+  {
+    "source_id": "MESH:D015663",
+    "normalizer_lookup_id": "MESH:D015663",
+    "preferred_id": "MONDO:0008159",
+    "search_identifiers": [
+      "EFO:0003854",
+      "MEDDRA:10031285",
+      "MESH:D015663",
+      "MONDO:0008159",
+      "SNOMEDCT:102447009",
+      "SNOMEDCT:32369003",
+      "UMLS:C0029458",
+      "medgen:10498"
+    ]
+  },
+  {
+    "source_id": "MESH:D005672",
+    "normalizer_lookup_id": "MESH:D005672",
+    "preferred_id": "CHEBI:29013",
+    "search_identifiers": [
+      "CAS:230-256-0",
+      "CAS:6990-06-3",
+      "CHEBI:24133",
+      "CHEBI:29013",
+      "CHEBI:42742",
+      "CHEBI:5201",
+      "CHEMBL.COMPOUND:CHEMBL374975",
+      "DRUGBANK:DB02703",
+      "DrugCentral:1261",
+      "HMDB:HMDB0015570",
+      "INCHIKEY:IECPWNUMDGFDKC-MZJAQBGESA-N",
+      "KEGG.COMPOUND:C06694",
+      "MESH:D005672",
+      "PUBCHEM.COMPOUND:3000226",
+      "RXCUI:4608",
+      "UMLS:C0016875",
+      "UNII:59XE10C19C"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q8KTC1",
+    "normalizer_lookup_id": "UniProtKB:Q8KTC1",
+    "preferred_id": "UniProtKB:Q8KTC1",
+    "search_identifiers": [
+      "UniProtKB:Q8KTC1"
+    ]
+  },
+  {
+    "source_id": "taxonomy:780",
+    "normalizer_lookup_id": "NCBITaxon:780",
+    "preferred_id": "NCBITaxon:780",
+    "search_identifiers": [
+      "MESH:D012281",
+      "NCBITaxon:780",
+      "UMLS:C0035583"
+    ]
+  },
+  {
+    "source_id": "MESH:D000073605",
+    "normalizer_lookup_id": "MESH:D000073605",
+    "preferred_id": "MONDO:0001195",
+    "search_identifiers": [
+      "DOID:11104",
+      "EFO:1002047",
+      "ICD10:A77.9",
+      "ICD9:082.0",
+      "MEDDRA:10041743",
+      "MESH:D000073605",
+      "MONDO:0001195",
+      "SNOMEDCT:186771002",
+      "UMLS:C0038041",
+      "UMLS:C5680374",
+      "medgen:1826170",
+      "orphanet:102022"
+    ]
+  },
+  {
+    "source_id": "MESH:D013966",
+    "normalizer_lookup_id": "MESH:D013966",
+    "preferred_id": "MONDO:0004126",
+    "search_identifiers": [
+      "DOID:7166",
+      "HP:0100646",
+      "ICD10:E06",
+      "ICD9:245",
+      "MEDDRA:10043778",
+      "MEDDRA:10043783",
+      "MEDDRA:10043785",
+      "MESH:D013966",
+      "MONDO:0004126",
+      "NCIT:C26894",
+      "SNOMEDCT:82119001",
+      "UMLS:C0040147",
+      "medgen:21548"
+    ]
+  },
+  {
+    "source_id": "MESH:C005548",
+    "normalizer_lookup_id": "MESH:C005548",
+    "preferred_id": "CHEBI:8357",
+    "search_identifiers": [
+      "CAS:140-65-8",
+      "CAS:205-425-7",
+      "CHEBI:8357",
+      "CHEMBL.COMPOUND:CHEMBL1198",
+      "DRUGBANK:DB09345",
+      "DrugCentral:3487",
+      "INCHIKEY:DQKXQSGTHWVTAD-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07892",
+      "MESH:C005548",
+      "PUBCHEM.COMPOUND:4886",
+      "RXCUI:34347",
+      "UMLS:C0071810",
+      "UNII:068X84E056"
+    ]
+  },
+  {
+    "source_id": "GO:0006814",
+    "normalizer_lookup_id": "GO:0006814",
+    "preferred_id": "GO:0006814",
+    "search_identifiers": [
+      "GO:0006814"
+    ]
+  },
+  {
+    "source_id": "GO:0086010",
+    "normalizer_lookup_id": "GO:0086010",
+    "preferred_id": "GO:0086010",
+    "search_identifiers": [
+      "GO:0086010",
+      "UMLS:C3714907"
+    ]
+  },
+  {
+    "source_id": "GO:0007600",
+    "normalizer_lookup_id": "GO:0007600",
+    "preferred_id": "GO:0007600",
+    "search_identifiers": [
+      "GO:0007600"
+    ]
+  },
+  {
+    "source_id": "MESH:C021650",
+    "normalizer_lookup_id": "MESH:C021650",
+    "preferred_id": "CHEBI:17609",
+    "search_identifiers": [
+      "CAS:200-004-4",
+      "CAS:50-03-3",
+      "CHEBI:14024",
+      "CHEBI:17609",
+      "CHEBI:23394",
+      "CHEBI:3894",
+      "CHEBI:58204",
+      "CHEMBL.COMPOUND:CHEMBL1091",
+      "DRUGBANK:DB14539",
+      "DrugCentral:4213",
+      "INCHIKEY:ALEXXDVDDISNDU-JZYPGELDSA-N",
+      "KEGG.COMPOUND:C02821",
+      "MESH:C021650",
+      "PUBCHEM.COMPOUND:5744",
+      "RXCUI:27197",
+      "UMLS:C0063077",
+      "UNII:3X7931PO74"
+    ]
+  },
+  {
+    "source_id": "MESH:D004892",
+    "normalizer_lookup_id": "MESH:D004892",
+    "preferred_id": "MONDO:0006545",
+    "search_identifiers": [
+      "DOID:0050185",
+      "EFO:1000694",
+      "MEDDRA:10015218",
+      "MEDDRA:10057783",
+      "MEDDRA:10057866",
+      "MEDDRA:10087609",
+      "MESH:D004892",
+      "MONDO:0006545",
+      "NCIT:C3024",
+      "SNOMEDCT:36715001",
+      "UMLS:C0014742",
+      "medgen:4527"
+    ]
+  },
+  {
+    "source_id": "HP:0030900",
+    "normalizer_lookup_id": "HP:0030900",
+    "preferred_id": "HP:0030900",
+    "search_identifiers": [
+      "HP:0030900",
+      "MEDDRA:10086654",
+      "UMLS:C0239653"
+    ]
+  },
+  {
+    "source_id": "MESH:D014008",
+    "normalizer_lookup_id": "MESH:D014008",
+    "preferred_id": "MONDO:0005984",
+    "search_identifiers": [
+      "DOID:12403",
+      "EFO:0007512",
+      "ICD10:B35.3",
+      "ICD9:110.4",
+      "MEDDRA:10003621",
+      "MEDDRA:10012507",
+      "MEDDRA:10016978",
+      "MEDDRA:10039186",
+      "MEDDRA:10043873",
+      "MEDDRA:10084360",
+      "MESH:D014008",
+      "MONDO:0005984",
+      "SNOMEDCT:6020002",
+      "UMLS:C0040259",
+      "medgen:52759"
+    ]
+  },
+  {
+    "source_id": "MESH:C090568",
+    "normalizer_lookup_id": "MESH:C090568",
+    "preferred_id": "UniProtKB:P04062",
+    "search_identifiers": [
+      "DRUGBANK:DB00053",
+      "MESH:C000633564",
+      "MESH:C090568",
+      "NCIT:C104423",
+      "NCIT:C65896",
+      "PR:P04062",
+      "UMLS:C0291139",
+      "UMLS:C0291140",
+      "UMLS:C5197599",
+      "UniProtKB:P04062"
+    ]
+  },
+  {
+    "source_id": "UniProt:P04062",
+    "normalizer_lookup_id": "UniProtKB:P04062",
+    "preferred_id": "UniProtKB:P04062",
+    "search_identifiers": [
+      "DRUGBANK:DB00053",
+      "MESH:C000633564",
+      "MESH:C090568",
+      "NCIT:C104423",
+      "NCIT:C65896",
+      "PR:P04062",
+      "UMLS:C0291139",
+      "UMLS:C0291140",
+      "UMLS:C5197599",
+      "UniProtKB:P04062"
+    ]
+  },
+  {
+    "source_id": "MESH:D005963",
+    "normalizer_lookup_id": "MESH:D005963",
+    "preferred_id": "CHEBI:36500",
+    "search_identifiers": [
+      "CHEBI:36500",
+      "MESH:D005963",
+      "UMLS:C0017770"
+    ]
+  },
+  {
+    "source_id": "MESH:D005776",
+    "normalizer_lookup_id": "MESH:D005776",
+    "preferred_id": "MONDO:0018150",
+    "search_identifiers": [
+      "DOID:1926",
+      "ICD10:E75.22",
+      "MEDDRA:10018048",
+      "MEDDRA:10018446",
+      "MESH:D005776",
+      "MONDO:0018150",
+      "NCIT:C61268",
+      "SNOMEDCT:190794006",
+      "UMLS:C0017205",
+      "medgen:42164",
+      "orphanet:355"
+    ]
+  },
+  {
+    "source_id": "MESH:C089750",
+    "normalizer_lookup_id": "MESH:C089750",
+    "preferred_id": "CHEBI:10124",
+    "search_identifiers": [
+      "CAS:139264-17-8",
+      "CAS:139264-25-8",
+      "CAS:629-919-0",
+      "CHEBI:10124",
+      "CHEMBL.COMPOUND:CHEMBL1185",
+      "DRUGBANK:DB00315",
+      "DrugCentral:2869",
+      "HMDB:HMDB0014460",
+      "INCHIKEY:ULSDMUVEXKOYBU-ZDUSSCGKSA-N",
+      "KEGG.COMPOUND:C07218",
+      "MESH:C089750",
+      "PUBCHEM.COMPOUND:60857",
+      "RXCUI:135775",
+      "UMLS:C0528166",
+      "UNII:2FS66TH3YW"
+    ]
+  },
+  {
+    "source_id": "UniProt:P30939",
+    "normalizer_lookup_id": "UniProtKB:P30939",
+    "preferred_id": "UniProtKB:P30939",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000322924",
+      "ENSEMBL:ENSP00000322924.4",
+      "ENSEMBL:ENSP00000529033",
+      "ENSEMBL:ENSP00000529033.1",
+      "MESH:C000654224",
+      "PR:P30939",
+      "UMLS:C5226587",
+      "UniProtKB:P30939"
+    ]
+  },
+  {
+    "source_id": "GO:0150076",
+    "normalizer_lookup_id": "GO:0150076",
+    "preferred_id": "GO:0150076",
+    "search_identifiers": [
+      "GO:0150076"
+    ]
+  },
+  {
+    "source_id": "MESH:D008881",
+    "normalizer_lookup_id": "MESH:D008881",
+    "preferred_id": "MONDO:0005277",
+    "search_identifiers": [
+      "DOID:6364",
+      "HP:0002076",
+      "ICD10:G43",
+      "ICD9:346",
+      "MEDDRA:10027599",
+      "MEDDRA:10027602",
+      "MEDDRA:10027603",
+      "MEDDRA:10027605",
+      "MEDDRA:10027606",
+      "MEDDRA:10027608",
+      "MEDDRA:10027611",
+      "MESH:D008881",
+      "MONDO:0005277",
+      "NCIT:C89715",
+      "SNOMEDCT:193030005",
+      "UMLS:C0042331",
+      "UMLS:C0149931",
+      "UMLS:C0744641",
+      "medgen:57451"
+    ]
+  },
+  {
+    "source_id": "MESH:D003898",
+    "normalizer_lookup_id": "MESH:D003898",
+    "preferred_id": "CHEBI:204734",
+    "search_identifiers": [
+      "CAS:211-351-6",
+      "CAS:638-94-8",
+      "CHEBI:204734",
+      "CHEMBL.COMPOUND:CHEMBL1201109",
+      "DRUGBANK:DB01260",
+      "DrugCentral:3135",
+      "HMDB:HMDB0015389",
+      "INCHIKEY:WBGKWQHBNHJJPZ-LECWWXJVSA-N",
+      "MESH:D003898",
+      "PUBCHEM.COMPOUND:5311066",
+      "RXCUI:3254",
+      "UMLS:C0011705",
+      "UNII:J280872D1O"
+    ]
+  },
+  {
+    "source_id": "UBERON:0001245",
+    "normalizer_lookup_id": "UBERON:0001245",
+    "preferred_id": "UBERON:0001245",
+    "search_identifiers": [
+      "FBbt:00047153",
+      "MA:0000331",
+      "NCIT:C43362",
+      "UBERON:0001245",
+      "UMLS:C0003461",
+      "WBbt:0005364"
+    ]
+  },
+  {
+    "source_id": "MESH:D008525",
+    "normalizer_lookup_id": "MESH:D008525",
+    "preferred_id": "CHEBI:6715",
+    "search_identifiers": [
+      "CAS:208-298-6",
+      "CAS:520-85-4",
+      "CHEBI:6715",
+      "CHEMBL.COMPOUND:CHEMBL1390",
+      "HMDB:HMDB0001939",
+      "INCHIKEY:FRQMUZJSZHZSGN-HBNHAYAOSA-N",
+      "KEGG.COMPOUND:C07119",
+      "MESH:D008525",
+      "PUBCHEM.COMPOUND:10631",
+      "RXCUI:6691",
+      "UMLS:C0025147",
+      "UNII:HSU1C9YRES"
+    ]
+  },
+  {
+    "source_id": "UniProt:P06401",
+    "normalizer_lookup_id": "UniProtKB:P06401",
+    "preferred_id": "UniProtKB:P06401",
+    "search_identifiers": [
+      "NCIT:C128315",
+      "NCIT:C17075",
+      "PR:P06401",
+      "UMLS:C4082178",
+      "UMLS:C4283900",
+      "UniProtKB:P06401"
+    ]
+  },
+  {
+    "source_id": "GO:0050847",
+    "normalizer_lookup_id": "GO:0050847",
+    "preferred_id": "GO:0050847",
+    "search_identifiers": [
+      "GO:0050847"
+    ]
+  },
+  {
+    "source_id": "MESH:D011241",
+    "normalizer_lookup_id": "MESH:D011241",
+    "preferred_id": "CHEBI:8382",
+    "search_identifiers": [
+      "CAS:200-160-3",
+      "CAS:53-03-2",
+      "CHEBI:8382",
+      "CHEMBL.COMPOUND:CHEMBL635",
+      "DRUGBANK:DB00635",
+      "DrugCentral:2253",
+      "HMDB:HMDB0014773",
+      "INCHIKEY:XOFYZVNMUHMLCC-ZPOLXVRWSA-N",
+      "KEGG.COMPOUND:C07370",
+      "MESH:D011241",
+      "PUBCHEM.COMPOUND:5865",
+      "RXCUI:8640",
+      "UMLS:C0032952",
+      "UNII:VB0R961HZT"
+    ]
+  },
+  {
+    "source_id": "MESH:D011239",
+    "normalizer_lookup_id": "MESH:D011239",
+    "preferred_id": "CHEBI:8378",
+    "search_identifiers": [
+      "CAS:200-021-7",
+      "CAS:50-24-8",
+      "CAS:8056-11-9",
+      "CHEBI:8378",
+      "CHEMBL.COMPOUND:CHEMBL131",
+      "DRUGBANK:DB00860",
+      "DrugCentral:2245",
+      "HMDB:HMDB0014998",
+      "INCHIKEY:OIGNJSKKLXVSLS-VWUMJDOOSA-N",
+      "KEGG.COMPOUND:C07369",
+      "MESH:D011239",
+      "PUBCHEM.COMPOUND:5755",
+      "RXCUI:8638",
+      "UMLS:C0032950",
+      "UNII:9PHQ9Y1OLM"
+    ]
+  },
+  {
+    "source_id": "MESH:D012871",
+    "normalizer_lookup_id": "MESH:D012871",
+    "preferred_id": "MONDO:0005093",
+    "search_identifiers": [
+      "DOID:37",
+      "EFO:0000701",
+      "HP:0000951",
+      "ICD9:702",
+      "MEDDRA:10040831",
+      "MEDDRA:10040833",
+      "MEDDRA:10040888",
+      "MEDDRA:10048768",
+      "MEDDRA:10067769",
+      "MEDDRA:10087776",
+      "MESH:D012868",
+      "MESH:D012871",
+      "MONDO:0005093",
+      "NCIT:C27554",
+      "NCIT:C3371",
+      "NCIT:C97174",
+      "SNOMEDCT:199879009",
+      "SNOMEDCT:95320005",
+      "UMLS:C0029574",
+      "UMLS:C0037268",
+      "UMLS:C0037274",
+      "UMLS:C5848159",
+      "medgen:20777"
+    ]
+  },
+  {
+    "source_id": "GO:0048245",
+    "normalizer_lookup_id": "GO:0048245",
+    "preferred_id": "GO:0048245",
+    "search_identifiers": [
+      "GO:0048245",
+      "UMLS:C1326501"
+    ]
+  },
+  {
+    "source_id": "MESH:D011657",
+    "normalizer_lookup_id": "MESH:D011657",
+    "preferred_id": "MONDO:0004802",
+    "search_identifiers": [
+      "DOID:9498",
+      "HP:0032071",
+      "ICD9:518.3",
+      "MEDDRA:10037382",
+      "MEDDRA:10037412",
+      "MESH:D011657",
+      "MONDO:0004802",
+      "SNOMEDCT:367542003",
+      "UMLS:C0034068",
+      "medgen:46208"
+    ]
+  },
+  {
+    "source_id": "MESH:D005439",
+    "normalizer_lookup_id": "MESH:D005439",
+    "preferred_id": "CHEBI:42638",
+    "search_identifiers": [
+      "CAS:208-494-1",
+      "CAS:530-78-9",
+      "CHEBI:31619",
+      "CHEBI:42631",
+      "CHEBI:42638",
+      "CHEMBL.COMPOUND:CHEMBL23588",
+      "DRUGBANK:DB02266",
+      "DrugCentral:1193",
+      "GTOPDB:2447",
+      "HMDB:HMDB0252331",
+      "INCHIKEY:LPEPZBJOKDYZAD-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C13038",
+      "MESH:D005439",
+      "PUBCHEM.COMPOUND:3371",
+      "RXCUI:4453",
+      "UMLS:C0016282",
+      "UNII:60GCX7Y6BH"
+    ]
+  },
+  {
+    "source_id": "MESH:D010146",
+    "normalizer_lookup_id": "MESH:D010146",
+    "preferred_id": "HP:0012531",
+    "search_identifiers": [
+      "HP:0012531",
+      "MEDDRA:10033371",
+      "MEDDRA:10033470",
+      "MESH:D010146",
+      "NCIT:C3303",
+      "SNOMEDCT:22253000",
+      "UMLS:C0030193"
+    ]
+  },
+  {
+    "source_id": "MESH:C086232",
+    "normalizer_lookup_id": "MESH:C086232",
+    "preferred_id": "CHEBI:31300",
+    "search_identifiers": [
+      "CAS:157212-55-0",
+      "CHEBI:31300",
+      "INCHIKEY:SXTRWVVIEPWAKM-UHFFFAOYSA-N",
+      "MESH:C086232",
+      "PUBCHEM.COMPOUND:185462",
+      "UNII:Q326023R30"
+    ]
+  },
+  {
+    "source_id": "UniProt:P25101",
+    "normalizer_lookup_id": "UniProtKB:P25101",
+    "preferred_id": "UniProtKB:P25101",
+    "search_identifiers": [
+      "MESH:C000634103",
+      "NCIT:C71453",
+      "PR:P25101",
+      "UMLS:C3853729",
+      "UMLS:C5226432",
+      "UniProtKB:P25101"
+    ]
+  },
+  {
+    "source_id": "UniProt:P24530",
+    "normalizer_lookup_id": "UniProtKB:P24530",
+    "preferred_id": "UniProtKB:P24530",
+    "search_identifiers": [
+      "MESH:C000588596",
+      "NCIT:C105930",
+      "PR:P24530",
+      "UMLS:C3852390",
+      "UniProtKB:P24530"
+    ]
+  },
+  {
+    "source_id": "MESH:D006976",
+    "normalizer_lookup_id": "MESH:D006976",
+    "preferred_id": "MONDO:0005149",
+    "search_identifiers": [
+      "DOID:6432",
+      "HP:0002092",
+      "ICD10:I27.20",
+      "MEDDRA:10020787",
+      "MEDDRA:10036727",
+      "MEDDRA:10037400",
+      "MEDDRA:10037401",
+      "MEDDRA:10037403",
+      "MEDDRA:10037405",
+      "MEDDRA:10064911",
+      "MEDDRA:10091882",
+      "MESH:D006976",
+      "MONDO:0005149",
+      "NCIT:C157552",
+      "NCIT:C3120",
+      "SNOMEDCT:11399002",
+      "SNOMEDCT:70995007",
+      "UMLS:C0020542",
+      "UMLS:C0152171",
+      "UMLS:C2973725",
+      "medgen:9376"
+    ]
+  },
+  {
+    "source_id": "MESH:D014031",
+    "normalizer_lookup_id": "MESH:D014031",
+    "preferred_id": "CHEBI:28864",
+    "search_identifiers": [
+      "CAS:251-322-5",
+      "CAS:32986-56-4",
+      "CHEBI:19849",
+      "CHEBI:28864",
+      "CHEBI:45933",
+      "CHEBI:9610",
+      "CHEMBL.COMPOUND:CHEMBL1747",
+      "DRUGBANK:DB00684",
+      "DrugCentral:2684",
+      "HMDB:HMDB0014822",
+      "INCHIKEY:NLVFBUXFDBBNBW-PBSUHMDJSA-N",
+      "KEGG.COMPOUND:C00397",
+      "MESH:D014031",
+      "PUBCHEM.COMPOUND:36294",
+      "RXCUI:10627",
+      "UMLS:C0040341",
+      "UNII:VZ8RRZ51VK"
+    ]
+  },
+  {
+    "source_id": "MESH:D012338",
+    "normalizer_lookup_id": "MESH:D012338",
+    "preferred_id": "MESH:D012338",
+    "search_identifiers": [
+      "MESH:D012338",
+      "UMLS:C0035704"
+    ]
+  },
+  {
+    "source_id": "GO:0005840",
+    "normalizer_lookup_id": "GO:0005840",
+    "preferred_id": "GO:0005840",
+    "search_identifiers": [
+      "GO:0005840"
+    ]
+  },
+  {
+    "source_id": "taxonomy:1279",
+    "normalizer_lookup_id": "NCBITaxon:1279",
+    "preferred_id": "NCBITaxon:1279",
+    "search_identifiers": [
+      "MESH:D013210",
+      "NCBITaxon:1279",
+      "UMLS:C0038170"
+    ]
+  },
+  {
+    "source_id": "MESH:D013203",
+    "normalizer_lookup_id": "MESH:D013203",
+    "preferred_id": "MONDO:0024313",
+    "search_identifiers": [
+      "EFO:1001849",
+      "MEDDRA:10004041",
+      "MEDDRA:10041924",
+      "MEDDRA:10041925",
+      "MEDDRA:10048590",
+      "MEDDRA:10058080",
+      "MESH:D013203",
+      "MONDO:0024313",
+      "NCIT:C35038",
+      "SNOMEDCT:56038003",
+      "UMLS:C0038160",
+      "medgen:52483"
+    ]
+  },
+  {
+    "source_id": "MESH:C534611",
+    "normalizer_lookup_id": "MESH:C534611",
+    "preferred_id": "UMLS:C4042963",
+    "search_identifiers": [
+      "MESH:C534611",
+      "UMLS:C4042963"
+    ]
+  },
+  {
+    "source_id": "UniProt:P43220",
+    "normalizer_lookup_id": "UniProtKB:P43220",
+    "preferred_id": "UniProtKB:P43220",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000362353",
+      "ENSEMBL:ENSP00000362353.4",
+      "MESH:C000593833",
+      "NCIT:C191844",
+      "PR:P43220",
+      "UMLS:C3658192",
+      "UniProtKB:P43220"
+    ]
+  },
+  {
+    "source_id": "CHEBI:80270",
+    "normalizer_lookup_id": "CHEBI:80270",
+    "preferred_id": "CHEBI:80270",
+    "search_identifiers": [
+      "CAS:107444-51-9",
+      "CAS:89750-14-1",
+      "CHEBI:80270",
+      "INCHIKEY:DTHNMHAUYICORS-VUIFBCOMSA-N",
+      "KEGG.COMPOUND:C16048",
+      "PUBCHEM.COMPOUND:16133831",
+      "PUBCHEM.COMPOUND:16135499",
+      "PUBCHEM.COMPOUND:44393977",
+      "PUBCHEM.COMPOUND:91933043"
+    ]
+  },
+  {
+    "source_id": "GO:0030073",
+    "normalizer_lookup_id": "GO:0030073",
+    "preferred_id": "GO:0030073",
+    "search_identifiers": [
+      "GO:0030073",
+      "UMLS:C1256369"
+    ]
+  },
+  {
+    "source_id": "GO:0070091",
+    "normalizer_lookup_id": "GO:0070091",
+    "preferred_id": "GO:0070091",
+    "search_identifiers": [
+      "GO:0070091",
+      "UMLS:C2610739"
+    ]
+  },
+  {
+    "source_id": "MESH:C509951",
+    "normalizer_lookup_id": "MESH:C509951",
+    "preferred_id": "UniProtKB:P10253",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000305692",
+      "ENSEMBL:ENSP00000305692.3",
+      "ENSEMBL:ENSP00000374665",
+      "ENSEMBL:ENSP00000374665.3",
+      "ENSEMBL:ENSP00000458306",
+      "ENSEMBL:ENSP00000458306.2",
+      "ENSEMBL:ENSP00000460543",
+      "ENSEMBL:ENSP00000460543.2",
+      "ENSEMBL:ENSP00000516980",
+      "ENSEMBL:ENSP00000516980.1",
+      "ENSEMBL:ENSP00000516982",
+      "ENSEMBL:ENSP00000516982.1",
+      "ENSEMBL:ENSP00000519347",
+      "ENSEMBL:ENSP00000519347.1",
+      "ENSEMBL:ENSP00000519348",
+      "ENSEMBL:ENSP00000519348.1",
+      "ENSEMBL:ENSP00000615546",
+      "ENSEMBL:ENSP00000615546.1",
+      "ENSEMBL:ENSP00000615547",
+      "ENSEMBL:ENSP00000615547.1",
+      "MESH:C509951",
+      "MESH:D005087",
+      "NCIT:C216153",
+      "PR:P10253",
+      "UMLS:C0015278",
+      "UMLS:C1721422",
+      "UniProtKB:P10253"
+    ]
+  },
+  {
+    "source_id": "UniProt:P20645",
+    "normalizer_lookup_id": "UniProtKB:P20645",
+    "preferred_id": "UniProtKB:P20645",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000000412",
+      "ENSEMBL:ENSP00000000412.3",
+      "ENSEMBL:ENSP00000561614",
+      "ENSEMBL:ENSP00000561614.1",
+      "ENSEMBL:ENSP00000561615",
+      "ENSEMBL:ENSP00000561615.1",
+      "ENSEMBL:ENSP00000561616",
+      "ENSEMBL:ENSP00000561616.1",
+      "ENSEMBL:ENSP00000561617",
+      "ENSEMBL:ENSP00000561617.1",
+      "ENSEMBL:ENSP00000606931",
+      "ENSEMBL:ENSP00000606931.1",
+      "ENSEMBL:ENSP00000611122",
+      "ENSEMBL:ENSP00000611122.1",
+      "ENSEMBL:ENSP00000611124",
+      "ENSEMBL:ENSP00000611124.1",
+      "PR:P20645",
+      "UniProtKB:P20645"
+    ]
+  },
+  {
+    "source_id": "GO:0007041",
+    "normalizer_lookup_id": "GO:0007041",
+    "preferred_id": "GO:0007041",
+    "search_identifiers": [
+      "GO:0007041",
+      "UMLS:C1156063"
+    ]
+  },
+  {
+    "source_id": "GO:0005764",
+    "normalizer_lookup_id": "GO:0005764",
+    "preferred_id": "GO:0005764",
+    "search_identifiers": [
+      "GO:0005764",
+      "MESH:D008247",
+      "NCIT:C13253",
+      "SNOMEDCT:52971004",
+      "UMLS:C0024369"
+    ]
+  },
+  {
+    "source_id": "GO:0004558",
+    "normalizer_lookup_id": "GO:0004558",
+    "preferred_id": "GO:0004558",
+    "search_identifiers": [
+      "GO:0004558"
+    ]
+  },
+  {
+    "source_id": "MESH:D006003",
+    "normalizer_lookup_id": "MESH:D006003",
+    "preferred_id": "CHEBI:28087",
+    "search_identifiers": [
+      "CAS:149820-99-5",
+      "CAS:232-683-8",
+      "CAS:9005-79-2",
+      "CHEBI:28087",
+      "HMDB:HMDB0000757",
+      "INCHIKEY:BYSGBSNPRWKUQH-UJDJLXLFSA-N",
+      "KEGG.COMPOUND:C00182",
+      "MESH:D006003",
+      "PUBCHEM.COMPOUND:439177",
+      "RXCUI:1426910",
+      "UMLS:C0017911"
+    ]
+  },
+  {
+    "source_id": "MESH:D006009",
+    "normalizer_lookup_id": "MESH:D006009",
+    "preferred_id": "MONDO:0009290",
+    "search_identifiers": [
+      "DOID:2752",
+      "ICD10:E74.02",
+      "MEDDRA:10036143",
+      "MEDDRA:10045253",
+      "MEDDRA:10053185",
+      "MESH:D006009",
+      "MONDO:0009290",
+      "NCIT:C84734",
+      "SNOMEDCT:274864009",
+      "UMLS:C0017921",
+      "medgen:5340",
+      "orphanet:365"
+    ]
+  },
+  {
+    "source_id": "MESH:D006140",
+    "normalizer_lookup_id": "MESH:D006140",
+    "preferred_id": "CHEBI:5551",
+    "search_identifiers": [
+      "CAS:202-222-5",
+      "CAS:93-14-1",
+      "CHEBI:5551",
+      "CHEBI:91952",
+      "CHEMBL.COMPOUND:CHEMBL980",
+      "DRUGBANK:DB00874",
+      "DrugCentral:1336",
+      "GTOPDB:7617",
+      "HMDB:HMDB0004998",
+      "INCHIKEY:HSRJKNPTNIJEKV-UHFFFAOYSA-N",
+      "MESH:C000609710",
+      "MESH:D006140",
+      "PUBCHEM.COMPOUND:3516",
+      "RXCUI:5032",
+      "UMLS:C0018305",
+      "UMLS:C4277772",
+      "UNII:495W7451VQ"
+    ]
+  },
+  {
+    "source_id": "MESH:D005100",
+    "normalizer_lookup_id": "MESH:D005100",
+    "preferred_id": "CHEBI:77035",
+    "search_identifiers": [
+      "CHEBI:77035",
+      "MESH:D005100"
+    ]
+  },
+  {
+    "source_id": "UBERON:0016553",
+    "normalizer_lookup_id": "UBERON:0016553",
+    "preferred_id": "UBERON:0016553",
+    "search_identifiers": [
+      "UBERON:0016553"
+    ]
+  },
+  {
+    "source_id": "MESH:D065631",
+    "normalizer_lookup_id": "MESH:D065631",
+    "preferred_id": "MONDO:0011786",
+    "search_identifiers": [
+      "DOID:4481",
+      "EFO:0005854",
+      "HP:0003193",
+      "MEDDRA:10001723",
+      "MEDDRA:10003644",
+      "MEDDRA:10039085",
+      "MEDDRA:10039086",
+      "MEDDRA:10039087",
+      "MEDDRA:10076646",
+      "MEDDRA:10083317",
+      "MESH:D065631",
+      "MONDO:0011786",
+      "NCIT:C34987",
+      "NCIT:C79532",
+      "SNOMEDCT:61582004",
+      "UMLS:C0002103",
+      "UMLS:C0847614",
+      "UMLS:C2607914",
+      "medgen:382012"
+    ]
+  },
+  {
+    "source_id": "MESH:D016572",
+    "normalizer_lookup_id": "MESH:D016572",
+    "preferred_id": "UMLS:C0010592",
+    "search_identifiers": [
+      "DRUGBANK:DB00091",
+      "MESH:D016572",
+      "NCIT:C406",
+      "UMLS:C0010592",
+      "UMLS:C0699604",
+      "UMLS:C0699605",
+      "UMLS:C0723210",
+      "UMLS:C0878526",
+      "UMLS:C1522536"
+    ]
+  },
+  {
+    "source_id": "UniProt:P62937",
+    "normalizer_lookup_id": "UniProtKB:P62937",
+    "preferred_id": "UniProtKB:P62937",
+    "search_identifiers": [
+      "MESH:C000717815",
+      "NCIT:C156929",
+      "PR:P62937",
+      "UMLS:C4723744",
+      "UMLS:C5544218",
+      "UniProtKB:P62937"
+    ]
+  },
+  {
+    "source_id": "GO:0005955",
+    "normalizer_lookup_id": "GO:0005955",
+    "preferred_id": "GO:0005955",
+    "search_identifiers": [
+      "GO:0005955"
+    ]
+  },
+  {
+    "source_id": "GO:0070884",
+    "normalizer_lookup_id": "GO:0070884",
+    "preferred_id": "GO:0070884",
+    "search_identifiers": [
+      "GO:0070884"
+    ]
+  },
+  {
+    "source_id": "GO:0032623",
+    "normalizer_lookup_id": "GO:0032623",
+    "preferred_id": "GO:0032623",
+    "search_identifiers": [
+      "GO:0032623"
+    ]
+  },
+  {
+    "source_id": "GO:0042098",
+    "normalizer_lookup_id": "GO:0042098",
+    "preferred_id": "GO:0042098",
+    "search_identifiers": [
+      "GO:0042098",
+      "UMLS:C1155046"
+    ]
+  },
+  {
+    "source_id": "GO:0042110",
+    "normalizer_lookup_id": "GO:0042110",
+    "preferred_id": "GO:0042110",
+    "search_identifiers": [
+      "GO:0042110",
+      "UMLS:C1155065"
+    ]
+  },
+  {
+    "source_id": "MESH:D001172",
+    "normalizer_lookup_id": "MESH:D001172",
+    "preferred_id": "MONDO:0008383",
+    "search_identifiers": [
+      "DOID:7148",
+      "EFO:0000685",
+      "HP:0001370",
+      "ICD10:M06.9",
+      "ICD9:714.0",
+      "KEGG.DISEASE:05323",
+      "MEDDRA:10003268",
+      "MEDDRA:10036856",
+      "MEDDRA:10039073",
+      "MEDDRA:10042952",
+      "MESH:D001172",
+      "MONDO:0008383",
+      "NCIT:C2884",
+      "OMIM:180300",
+      "SNOMEDCT:69896004",
+      "UMLS:C0003873",
+      "UMLS:C1306838",
+      "medgen:2078"
+    ]
+  },
+  {
+    "source_id": "MESH:C447442",
+    "normalizer_lookup_id": "MESH:C447442",
+    "preferred_id": "UMLS:C0143083",
+    "search_identifiers": [
+      "DRUGBANK:DB09098",
+      "MESH:C447442",
+      "NCIT:C66556",
+      "UMLS:C0143083",
+      "UMLS:C0699978"
+    ]
+  },
+  {
+    "source_id": "UniProt:P10912",
+    "normalizer_lookup_id": "UniProtKB:P10912",
+    "preferred_id": "UniProtKB:P10912",
+    "search_identifiers": [
+      "NCIT:C41017",
+      "PR:P10912",
+      "UMLS:C0122592",
+      "UniProtKB:P10912"
+    ]
+  },
+  {
+    "source_id": "GO:0060396",
+    "normalizer_lookup_id": "GO:0060396",
+    "preferred_id": "GO:0060396",
+    "search_identifiers": [
+      "GO:0060396"
+    ]
+  },
+  {
+    "source_id": "UniProt:P05019",
+    "normalizer_lookup_id": "UniProtKB:P05019",
+    "preferred_id": "UniProtKB:P05019",
+    "search_identifiers": [
+      "MESH:C583557",
+      "NCIT:C16743",
+      "PR:P05019",
+      "UMLS:C3712803",
+      "UniProtKB:P05019"
+    ]
+  },
+  {
+    "source_id": "GO:0035264",
+    "normalizer_lookup_id": "GO:0035264",
+    "preferred_id": "GO:0035264",
+    "search_identifiers": [
+      "GO:0035264"
+    ]
+  },
+  {
+    "source_id": "MESH:D004393",
+    "normalizer_lookup_id": "MESH:D004393",
+    "preferred_id": "MONDO:0006909",
+    "search_identifiers": [
+      "EFO:1001109",
+      "HP:0000839",
+      "MEDDRA:10035083",
+      "MESH:D004393",
+      "MONDO:0006909",
+      "NCIT:C34555",
+      "SNOMEDCT:367460001",
+      "SNOMEDCT:7530009",
+      "UMLS:C0013338",
+      "UMLS:C0392591",
+      "medgen:8506"
+    ]
+  },
+  {
+    "source_id": "MESH:D002701",
+    "normalizer_lookup_id": "MESH:D002701",
+    "preferred_id": "CHEBI:17698",
+    "search_identifiers": [
+      "CAS:125440-98-4",
+      "CAS:200-287-4",
+      "CAS:56-75-7",
+      "CHEBI:13965",
+      "CHEBI:17698",
+      "CHEBI:23106",
+      "CHEBI:23108",
+      "CHEBI:3603",
+      "CHEBI:47327",
+      "CHEMBL.COMPOUND:CHEMBL130",
+      "DRUGBANK:DB00446",
+      "DrugCentral:589",
+      "HMDB:HMDB0014589",
+      "INCHIKEY:WIIZWVCIJKGZOK-RKDXNWHRSA-N",
+      "KEGG.COMPOUND:C00918",
+      "MESH:D002701",
+      "PUBCHEM.COMPOUND:5959",
+      "RXCUI:2348",
+      "UMLS:C0008168",
+      "UNII:66974FR9Q1"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR000114",
+    "normalizer_lookup_id": "InterPro:IPR000114",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "taxonomy:781",
+    "normalizer_lookup_id": "NCBITaxon:781",
+    "preferred_id": "NCBITaxon:781",
+    "search_identifiers": [
+      "MESH:D020114",
+      "NCBITaxon:781",
+      "UMLS:C0035584"
+    ]
+  },
+  {
+    "source_id": "MESH:D001907",
+    "normalizer_lookup_id": "MESH:D001907",
+    "preferred_id": "MONDO:0024472",
+    "search_identifiers": [
+      "DOID:14095",
+      "ICD10:A77.1",
+      "ICD9:082.1",
+      "MEDDRA:10006045",
+      "MEDDRA:10039128",
+      "MEDDRA:10057297",
+      "MESH:D001907",
+      "MONDO:0024472",
+      "SNOMEDCT:186774005",
+      "UMLS:C0006060",
+      "medgen:14205",
+      "orphanet:101334",
+      "orphanet:83313"
+    ]
+  },
+  {
+    "source_id": "MESH:D008224",
+    "normalizer_lookup_id": "MESH:D008224",
+    "preferred_id": "MONDO:0018906",
+    "search_identifiers": [
+      "DOID:0050873",
+      "HP:0033125",
+      "MEDDRA:10029473",
+      "MEDDRA:10029478",
+      "MEDDRA:10085128",
+      "MEDDRA:10085262",
+      "MESH:D008224",
+      "MONDO:0018906",
+      "NCIT:C3209",
+      "SNOMEDCT:303055001",
+      "SNOMEDCT:307637005",
+      "SNOMEDCT:308121000",
+      "SNOMEDCT:55150002",
+      "UMLS:C0024301",
+      "medgen:7417",
+      "orphanet:545"
+    ]
+  },
+  {
+    "source_id": "MESH:D013739",
+    "normalizer_lookup_id": "MESH:D013739",
+    "preferred_id": "CHEBI:17347",
+    "search_identifiers": [
+      "CAS:1050678-68-6",
+      "CAS:200-370-5",
+      "CAS:58-22-0",
+      "CHEBI:15214",
+      "CHEBI:17347",
+      "CHEBI:26883",
+      "CHEBI:45798",
+      "CHEBI:9461",
+      "CHEMBL.COMPOUND:CHEMBL386630",
+      "DRUGBANK:DB00624",
+      "DrugCentral:2607",
+      "HMDB:HMDB0000234",
+      "INCHIKEY:MUMGGOZAMZWBJJ-DYKIIFRCSA-N",
+      "KEGG.COMPOUND:C00535",
+      "MESH:D013739",
+      "PUBCHEM.COMPOUND:6013",
+      "RXCUI:10379",
+      "UMLS:C0039601",
+      "UNII:3XMK78S47O"
+    ]
+  },
+  {
+    "source_id": "GO:0003006",
+    "normalizer_lookup_id": "GO:0003006",
+    "preferred_id": "GO:0003006",
+    "search_identifiers": [
+      "GO:0003006"
+    ]
+  },
+  {
+    "source_id": "MESH:D005058",
+    "normalizer_lookup_id": "MESH:D005058",
+    "preferred_id": "MONDO:0005758",
+    "search_identifiers": [
+      "DOID:5003",
+      "EFO:0007266",
+      "HP:0008720",
+      "MEDDRA:10036734",
+      "MEDDRA:10043318",
+      "MESH:D005058",
+      "MONDO:0005758",
+      "NCIT:C131195",
+      "SNOMEDCT:267403002",
+      "SNOMEDCT:370997001",
+      "UMLS:C0238117",
+      "UMLS:C1384582",
+      "medgen:65949"
+    ]
+  },
+  {
+    "source_id": "MESH:D000079982",
+    "normalizer_lookup_id": "MESH:D000079982",
+    "preferred_id": "UMLS:C0872968",
+    "search_identifiers": [
+      "MESH:D000079982",
+      "NCIT:C171025",
+      "UMLS:C0872968",
+      "UMLS:C5418125"
+    ]
+  },
+  {
+    "source_id": "MESH:D000080084",
+    "normalizer_lookup_id": "MESH:D000080084",
+    "preferred_id": "MESH:D000080084",
+    "search_identifiers": [
+      "MESH:D000080084",
+      "UMLS:C5197885"
+    ]
+  },
+  {
+    "source_id": "GO:0033028",
+    "normalizer_lookup_id": "GO:0033028",
+    "preferred_id": "GO:0033028",
+    "search_identifiers": [
+      "GO:0033028",
+      "UMLS:C1513788"
+    ]
+  },
+  {
+    "source_id": "UniProt:P20138",
+    "normalizer_lookup_id": "UniProtKB:P20138",
+    "preferred_id": "UniProtKB:P20138",
+    "search_identifiers": [
+      "MESH:C571163",
+      "NCIT:C97246",
+      "PR:P20138",
+      "UMLS:C3491277",
+      "UniProtKB:P20138"
+    ]
+  },
+  {
+    "source_id": "CL:0000763",
+    "normalizer_lookup_id": "CL:0000763",
+    "preferred_id": "CL:0000763",
+    "search_identifiers": [
+      "CL:0000763",
+      "MESH:D022423",
+      "NCIT:C12549",
+      "UMLS:C0887899"
+    ]
+  },
+  {
+    "source_id": "MESH:D015470",
+    "normalizer_lookup_id": "MESH:D015470",
+    "preferred_id": "MONDO:0018874",
+    "search_identifiers": [
+      "DOID:9119",
+      "EFO:0000222",
+      "HP:0004808",
+      "ICD9:205.0",
+      "KEGG.DISEASE:05221",
+      "MEDDRA:10000801",
+      "MEDDRA:10000878",
+      "MEDDRA:10000880",
+      "MEDDRA:10000884",
+      "MEDDRA:10000886",
+      "MEDDRA:10024291",
+      "MEDDRA:10024346",
+      "MEDDRA:10028552",
+      "MEDDRA:10028557",
+      "MEDDRA:10029549",
+      "MEDDRA:10029551",
+      "MEDDRA:10051003",
+      "MEDDRA:10054296",
+      "MEDDRA:10060354",
+      "MEDDRA:10060394",
+      "MEDDRA:10060553",
+      "MEDDRA:10060557",
+      "MESH:D015470",
+      "MONDO:0018874",
+      "NCIT:C3171",
+      "OMIM:601626",
+      "SNOMEDCT:1162928000",
+      "SNOMEDCT:91861009",
+      "UMLS:C0023467",
+      "medgen:9730",
+      "orphanet:519"
+    ]
+  },
+  {
+    "source_id": "MESH:D004997",
+    "normalizer_lookup_id": "MESH:D004997",
+    "preferred_id": "CHEBI:4903",
+    "search_identifiers": [
+      "CAS:1050678-65-3",
+      "CAS:200-342-2",
+      "CAS:57-63-6",
+      "CHEBI:4903",
+      "CHEMBL.COMPOUND:CHEMBL691",
+      "DRUGBANK:DB00977",
+      "DrugCentral:1082",
+      "HMDB:HMDB0001926",
+      "INCHIKEY:BFPYWIDHMRZLRN-SLHNCBLASA-N",
+      "KEGG.COMPOUND:C07534",
+      "MESH:D004997",
+      "PUBCHEM.COMPOUND:5991",
+      "RXCUI:4124",
+      "UMLS:C0015011",
+      "UNII:423D2T571U"
+    ]
+  },
+  {
+    "source_id": "MESH:D012701",
+    "normalizer_lookup_id": "MESH:D012701",
+    "preferred_id": "CHEBI:28790",
+    "search_identifiers": [
+      "CAS:1094000-36-8",
+      "CAS:200-058-9",
+      "CAS:50-67-9",
+      "CHEBI:1420",
+      "CHEBI:26652",
+      "CHEBI:28790",
+      "CHEBI:49894",
+      "CHEMBL.COMPOUND:CHEMBL39",
+      "DRUGBANK:DB08839",
+      "GTOPDB:5",
+      "HMDB:HMDB0000259",
+      "INCHIKEY:QZAYGJVTTNCVMB-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C00780",
+      "MESH:D012701",
+      "PUBCHEM.COMPOUND:5202",
+      "RXCUI:1311214",
+      "UMLS:C0036751",
+      "UNII:333DO1RDJY"
+    ]
+  },
+  {
+    "source_id": "MESH:D019964",
+    "normalizer_lookup_id": "MESH:D019964",
+    "preferred_id": "MONDO:0005371",
+    "search_identifiers": [
+      "DOID:3324",
+      "EFO:0004247",
+      "ICD10:F39",
+      "MEDDRA:10001443",
+      "MEDDRA:10001444",
+      "MEDDRA:10001445",
+      "MEDDRA:10027945",
+      "MEDDRA:10079614",
+      "MESH:D019964",
+      "MONDO:0005371",
+      "NCIT:C92200",
+      "SNOMEDCT:46206005",
+      "UMLS:C0525045",
+      "medgen:99866"
+    ]
+  },
+  {
+    "source_id": "MESH:D065446",
+    "normalizer_lookup_id": "MESH:D065446",
+    "preferred_id": "MONDO:1010182",
+    "search_identifiers": [
+      "MEDDRA:10051537",
+      "MESH:D065446",
+      "MONDO:1010182",
+      "NCIT:C197949",
+      "SNOMEDCT:596004",
+      "UMLS:C0520676",
+      "medgen:636161"
+    ]
+  },
+  {
+    "source_id": "MESH:D012601",
+    "normalizer_lookup_id": "MESH:D012601",
+    "preferred_id": "CHEBI:16794",
+    "search_identifiers": [
+      "CHEBI:15066",
+      "CHEBI:16794",
+      "CHEBI:26610",
+      "CHEBI:9056",
+      "CHEMBL.COMPOUND:CHEMBL569713",
+      "DRUGBANK:DB00747",
+      "HMDB:HMDB0003573",
+      "INCHIKEY:STECJAGHUSJQJN-FWXGHANASA-N",
+      "MESH:D012601",
+      "RXCUI:9601",
+      "UMLS:C0036442",
+      "UNII:DL48G20X8X"
+    ]
+  },
+  {
+    "source_id": "UniProt:P20309",
+    "normalizer_lookup_id": "UniProtKB:P20309",
+    "preferred_id": "UniProtKB:P20309",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000255380",
+      "ENSEMBL:ENSP00000255380.4",
+      "ENSEMBL:ENSP00000482377",
+      "ENSEMBL:ENSP00000482377.1",
+      "ENSEMBL:ENSP00000502013",
+      "ENSEMBL:ENSP00000502013.1",
+      "ENSEMBL:ENSP00000502349",
+      "ENSEMBL:ENSP00000502349.1",
+      "ENSEMBL:ENSP00000502667",
+      "ENSEMBL:ENSP00000502667.1",
+      "ENSEMBL:ENSP00000545896",
+      "ENSEMBL:ENSP00000545896.1",
+      "ENSEMBL:ENSP00000545897",
+      "ENSEMBL:ENSP00000545897.1",
+      "ENSEMBL:ENSP00000545898",
+      "ENSEMBL:ENSP00000545898.1",
+      "ENSEMBL:ENSP00000545899",
+      "ENSEMBL:ENSP00000545899.1",
+      "ENSEMBL:ENSP00000545900",
+      "ENSEMBL:ENSP00000545900.1",
+      "ENSEMBL:ENSP00000545901",
+      "ENSEMBL:ENSP00000545901.1",
+      "ENSEMBL:ENSP00000545902",
+      "ENSEMBL:ENSP00000545902.1",
+      "ENSEMBL:ENSP00000545903",
+      "ENSEMBL:ENSP00000545903.1",
+      "ENSEMBL:ENSP00000545904",
+      "ENSEMBL:ENSP00000545904.1",
+      "ENSEMBL:ENSP00000545905",
+      "ENSEMBL:ENSP00000545905.1",
+      "ENSEMBL:ENSP00000545906",
+      "ENSEMBL:ENSP00000545906.1",
+      "ENSEMBL:ENSP00000598319",
+      "ENSEMBL:ENSP00000598319.1",
+      "ENSEMBL:ENSP00000598320",
+      "ENSEMBL:ENSP00000598320.1",
+      "ENSEMBL:ENSP00000598321",
+      "ENSEMBL:ENSP00000598321.1",
+      "ENSEMBL:ENSP00000598322",
+      "ENSEMBL:ENSP00000598322.1",
+      "ENSEMBL:ENSP00000598323",
+      "ENSEMBL:ENSP00000598323.1",
+      "ENSEMBL:ENSP00000598324",
+      "ENSEMBL:ENSP00000598324.1",
+      "ENSEMBL:ENSP00000598325",
+      "ENSEMBL:ENSP00000598325.1",
+      "ENSEMBL:ENSP00000598326",
+      "ENSEMBL:ENSP00000598326.1",
+      "ENSEMBL:ENSP00000598327",
+      "ENSEMBL:ENSP00000598327.1",
+      "ENSEMBL:ENSP00000619051",
+      "ENSEMBL:ENSP00000619051.1",
+      "ENSEMBL:ENSP00000619052",
+      "ENSEMBL:ENSP00000619052.1",
+      "ENSEMBL:ENSP00000619053",
+      "ENSEMBL:ENSP00000619053.1",
+      "ENSEMBL:ENSP00000619054",
+      "ENSEMBL:ENSP00000619054.1",
+      "MESH:C000595896",
+      "NCIT:C20967",
+      "PR:P20309",
+      "UMLS:C4045009",
+      "UniProtKB:P20309"
+    ]
+  },
+  {
+    "source_id": "GO:1905144",
+    "normalizer_lookup_id": "GO:1905144",
+    "preferred_id": "GO:1905144",
+    "search_identifiers": [
+      "GO:1905144",
+      "UMLS:C4235417"
+    ]
+  },
+  {
+    "source_id": "GO:0120054",
+    "normalizer_lookup_id": "GO:0120054",
+    "preferred_id": "GO:0120054",
+    "search_identifiers": [
+      "GO:0120054",
+      "UMLS:C0021838"
+    ]
+  },
+  {
+    "source_id": "GO:0030421",
+    "normalizer_lookup_id": "GO:0030421",
+    "preferred_id": "GO:0030421",
+    "search_identifiers": [
+      "GO:0030421",
+      "UMLS:C0011135"
+    ]
+  },
+  {
+    "source_id": "MESH:D043183",
+    "normalizer_lookup_id": "MESH:D043183",
+    "preferred_id": "MONDO:0005052",
+    "search_identifiers": [
+      "DOID:9778",
+      "EFO:0000555",
+      "ICD10:K58",
+      "ICD9:564.1",
+      "MEDDRA:10009897",
+      "MEDDRA:10009980",
+      "MEDDRA:10017494",
+      "MEDDRA:10023002",
+      "MEDDRA:10023003",
+      "MEDDRA:10023004",
+      "MEDDRA:10023005",
+      "MEDDRA:10028131",
+      "MEDDRA:10041409",
+      "MEDDRA:10089727",
+      "MESH:D043183",
+      "MONDO:0005052",
+      "NCIT:C82343",
+      "SNOMEDCT:10743008",
+      "UMLS:C0022104",
+      "medgen:5897"
+    ]
+  },
+  {
+    "source_id": "MESH:D000643",
+    "normalizer_lookup_id": "MESH:D000643",
+    "preferred_id": "CHEBI:31206",
+    "search_identifiers": [
+      "CAS:12125-02-9",
+      "CAS:151621-37-3",
+      "CAS:235-186-4",
+      "CAS:89485-85-8",
+      "CHEBI:31206",
+      "CHEMBL.COMPOUND:CHEMBL1200939",
+      "DRUGBANK:DB06767",
+      "DrugCentral:4350",
+      "INCHIKEY:NLXLAEXVIDQMFP-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C12538",
+      "MESH:D000643",
+      "PUBCHEM.COMPOUND:12820921",
+      "PUBCHEM.COMPOUND:21924987",
+      "PUBCHEM.COMPOUND:25517",
+      "PUBCHEM.COMPOUND:518533",
+      "RXCUI:712",
+      "UMLS:C0002615",
+      "UNII:01Q9PC255D"
+    ]
+  },
+  {
+    "source_id": "UBERON:0000410",
+    "normalizer_lookup_id": "UBERON:0000410",
+    "preferred_id": "UBERON:0000410",
+    "search_identifiers": [
+      "UBERON:0000410"
+    ]
+  },
+  {
+    "source_id": "GO:0070254",
+    "normalizer_lookup_id": "GO:0070254",
+    "preferred_id": "GO:0070254",
+    "search_identifiers": [
+      "GO:0070254",
+      "UMLS:C2610947"
+    ]
+  },
+  {
+    "source_id": "HP:0031245",
+    "normalizer_lookup_id": "HP:0031245",
+    "preferred_id": "HP:0031245",
+    "search_identifiers": [
+      "HP:0031245"
+    ]
+  },
+  {
+    "source_id": "MESH:D003371",
+    "normalizer_lookup_id": "MESH:D003371",
+    "preferred_id": "HP:0012735",
+    "search_identifiers": [
+      "HP:0012735",
+      "MEDDRA:10011224",
+      "MEDDRA:10011232",
+      "MESH:D003371",
+      "NCIT:C37935",
+      "SNOMEDCT:263731006",
+      "SNOMEDCT:272039006",
+      "SNOMEDCT:49727002",
+      "UMLS:C0010200"
+    ]
+  },
+  {
+    "source_id": "MESH:C541220",
+    "normalizer_lookup_id": "MESH:C541220",
+    "preferred_id": "UMLS:C2718754",
+    "search_identifiers": [
+      "DRUGBANK:DB06168",
+      "MESH:C541220",
+      "NCIT:C80971",
+      "UMLS:C2718754",
+      "UMLS:C2718773",
+      "UMLS:C2830024"
+    ]
+  },
+  {
+    "source_id": "UniProt:P01584",
+    "normalizer_lookup_id": "UniProtKB:P01584",
+    "preferred_id": "UniProtKB:P01584",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000263341",
+      "ENSEMBL:ENSP00000263341.2",
+      "MESH:C508585",
+      "NCIT:C20522",
+      "PR:P01584",
+      "UMLS:C1702300",
+      "UniProtKB:P01584"
+    ]
+  },
+  {
+    "source_id": "HP:0001945",
+    "normalizer_lookup_id": "HP:0001945",
+    "preferred_id": "HP:0001945",
+    "search_identifiers": [
+      "HP:0001945",
+      "MEDDRA:10005911",
+      "MEDDRA:10016558",
+      "MEDDRA:10020083",
+      "MEDDRA:10037660",
+      "MEDDRA:10037663",
+      "MEDDRA:10037668",
+      "MEDDRA:10043204",
+      "MEDDRA:10073718",
+      "MESH:D005334",
+      "NCIT:C3038",
+      "SNOMEDCT:386661006",
+      "SNOMEDCT:50177009",
+      "UMLS:C0015967"
+    ]
+  },
+  {
+    "source_id": "HP:0005059",
+    "normalizer_lookup_id": "HP:0005059",
+    "preferred_id": "HP:0005059",
+    "search_identifiers": [
+      "HP:0005059",
+      "UMLS:C4025256"
+    ]
+  },
+  {
+    "source_id": "MESH:D010505",
+    "normalizer_lookup_id": "MESH:D010505",
+    "preferred_id": "MONDO:0018088",
+    "search_identifiers": [
+      "DOID:2987",
+      "ICD9:277.31",
+      "MEDDRA:10016207",
+      "MEDDRA:10016211",
+      "MESH:D010505",
+      "MONDO:0018088",
+      "NCIT:C84707",
+      "SNOMEDCT:12579009",
+      "UMLS:C0031069",
+      "medgen:45811",
+      "orphanet:342"
+    ]
+  },
+  {
+    "source_id": "MESH:D010878",
+    "normalizer_lookup_id": "MESH:D010878",
+    "preferred_id": "CHEBI:8232",
+    "search_identifiers": [
+      "CAS:262-811-8",
+      "CAS:61477-96-1",
+      "CHEBI:472443",
+      "CHEBI:475140",
+      "CHEBI:505944",
+      "CHEBI:8232",
+      "CHEMBL.COMPOUND:CHEMBL702",
+      "DRUGBANK:DB00319",
+      "DrugCentral:2187",
+      "HMDB:HMDB0014464",
+      "INCHIKEY:IVBHGBMCVLDMKU-GXNBUGAJSA-N",
+      "KEGG.COMPOUND:C14034",
+      "MESH:D010878",
+      "PUBCHEM.COMPOUND:43672",
+      "RXCUI:8339",
+      "UMLS:C0031955",
+      "UNII:9I628532GX"
+    ]
+  },
+  {
+    "source_id": "MESH:D003606",
+    "normalizer_lookup_id": "MESH:D003606",
+    "preferred_id": "CHEBI:177836",
+    "search_identifiers": [
+      "CAS:224-396-1",
+      "CAS:4342-03-4",
+      "CAS:94361-71-4",
+      "CHEBI:177836",
+      "CHEMBL.COMPOUND:CHEMBL476",
+      "DRUGBANK:DB00851",
+      "DrugCentral:773",
+      "INCHIKEY:FDKXTQMXEQVLRF-ZHACJKMWSA-N",
+      "MESH:D003606",
+      "PUBCHEM.COMPOUND:135398738",
+      "RXCUI:3098",
+      "UMLS:C0010927",
+      "UNII:7GR28W0FJI"
+    ]
+  },
+  {
+    "source_id": "GO:0006351",
+    "normalizer_lookup_id": "GO:0006351",
+    "preferred_id": "GO:0006351",
+    "search_identifiers": [
+      "GO:0006351"
+    ]
+  },
+  {
+    "source_id": "CL:0000542",
+    "normalizer_lookup_id": "CL:0000542",
+    "preferred_id": "CL:0000542",
+    "search_identifiers": [
+      "CL:0000542"
+    ]
+  },
+  {
+    "source_id": "MESH:D014750",
+    "normalizer_lookup_id": "MESH:D014750",
+    "preferred_id": "CHEBI:28445",
+    "search_identifiers": [
+      "CAS:1217704-92-1",
+      "CAS:200-318-1",
+      "CAS:57-22-7",
+      "CHEBI:27289",
+      "CHEBI:28445",
+      "CHEBI:9987",
+      "CHEMBL.COMPOUND:CHEMBL90555",
+      "HMDB:HMDB0014681",
+      "INCHIKEY:OGWKCGZFUXNPDA-XQKSVPLYSA-N",
+      "KEGG.COMPOUND:C07204",
+      "MESH:D014750",
+      "PUBCHEM.COMPOUND:5978"
+    ]
+  },
+  {
+    "source_id": "UniProt:P07437",
+    "normalizer_lookup_id": "UniProtKB:P07437",
+    "preferred_id": "UniProtKB:P07437",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000339001",
+      "ENSEMBL:ENSP00000339001.7",
+      "ENSEMBL:ENSP00000373058",
+      "ENSEMBL:ENSP00000373058.4",
+      "ENSEMBL:ENSP00000399155",
+      "ENSEMBL:ENSP00000399155.2",
+      "ENSEMBL:ENSP00000400663",
+      "ENSEMBL:ENSP00000400663.2",
+      "ENSEMBL:ENSP00000401317",
+      "ENSEMBL:ENSP00000401317.2",
+      "ENSEMBL:ENSP00000406811",
+      "ENSEMBL:ENSP00000406811.2",
+      "ENSEMBL:ENSP00000410071",
+      "ENSEMBL:ENSP00000410071.2",
+      "ENSEMBL:ENSP00000410829",
+      "ENSEMBL:ENSP00000410829.2",
+      "NCIT:C104166",
+      "PR:P07437",
+      "UMLS:C3539817",
+      "UniProtKB:P07437"
+    ]
+  },
+  {
+    "source_id": "GO:1902850",
+    "normalizer_lookup_id": "GO:1902850",
+    "preferred_id": "GO:1902850",
+    "search_identifiers": [
+      "GO:1902850"
+    ]
+  },
+  {
+    "source_id": "GO:0140014",
+    "normalizer_lookup_id": "GO:0140014",
+    "preferred_id": "GO:0140014",
+    "search_identifiers": [
+      "GO:0140014",
+      "UMLS:C4327110"
+    ]
+  },
+  {
+    "source_id": "MESH:D009396",
+    "normalizer_lookup_id": "MESH:D009396",
+    "preferred_id": "MONDO:0006058",
+    "search_identifiers": [
+      "MESH:D009396",
+      "MONDO:0006058",
+      "NCIT:C3267",
+      "medgen:10221"
+    ]
+  },
+  {
+    "source_id": "MESH:C058302",
+    "normalizer_lookup_id": "MESH:C058302",
+    "preferred_id": "CHEBI:6960",
+    "search_identifiers": [
+      "CAS:103775-10-6",
+      "CAS:109715-88-0",
+      "CHEBI:6960",
+      "CHEMBL.COMPOUND:CHEMBL1165",
+      "DRUGBANK:DB00691",
+      "DrugCentral:1827",
+      "HMDB:HMDB0014829",
+      "INCHIKEY:UWWDHYUMIORJTA-HSQYWUDLSA-N",
+      "KEGG.COMPOUND:C07704",
+      "MESH:C058302",
+      "PUBCHEM.COMPOUND:40466988",
+      "PUBCHEM.COMPOUND:91270",
+      "RXCUI:30131",
+      "UMLS:C0066685",
+      "UNII:WT87C52TJZ"
+    ]
+  },
+  {
+    "source_id": "MESH:C059506",
+    "normalizer_lookup_id": "MESH:C059506",
+    "preferred_id": "UNII:H3753190JS",
+    "search_identifiers": [
+      "CAS:103775-14-0",
+      "CHEMBL.COMPOUND:CHEMBL1201405",
+      "DRUGBANK:DB14210",
+      "INCHIKEY:CMPAGYDKASJORH-YSSFQJQWSA-N",
+      "MESH:C059506",
+      "PUBCHEM.COMPOUND:55331",
+      "RXCUI:1546358",
+      "UMLS:C0209137",
+      "UNII:H3753190JS"
+    ]
+  },
+  {
+    "source_id": "UniProt:P12821",
+    "normalizer_lookup_id": "UniProtKB:P12821",
+    "preferred_id": "UniProtKB:P12821",
+    "search_identifiers": [
+      "MESH:C488034",
+      "NCIT:C91297",
+      "PR:P12821",
+      "UMLS:C1452534",
+      "UniProtKB:P12821"
+    ]
+  },
+  {
+    "source_id": "GO:0035932",
+    "normalizer_lookup_id": "GO:0035932",
+    "preferred_id": "GO:0035932",
+    "search_identifiers": [
+      "GO:0035932",
+      "UMLS:C3271396"
+    ]
+  },
+  {
+    "source_id": "GO:0045777",
+    "normalizer_lookup_id": "GO:0045777",
+    "preferred_id": "GO:0045777",
+    "search_identifiers": [
+      "GO:0045777"
+    ]
+  },
+  {
+    "source_id": "DB:DB05812",
+    "normalizer_lookup_id": "DRUGBANK:DB05812",
+    "preferred_id": "CHEBI:68642",
+    "search_identifiers": [
+      "CAS:154229-19-3",
+      "CHEBI:68642",
+      "CHEMBL.COMPOUND:CHEMBL254328",
+      "DRUGBANK:DB05812",
+      "INCHIKEY:GZOSMCIZMLWJML-VJLLXTKPSA-N",
+      "MESH:C089740",
+      "PUBCHEM.COMPOUND:132971",
+      "RXCUI:1100072",
+      "UMLS:C0754011",
+      "UNII:G819A456D0"
+    ]
+  },
+  {
+    "source_id": "UniProt:P05093",
+    "normalizer_lookup_id": "UniProtKB:P05093",
+    "preferred_id": "UniProtKB:P05093",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000358903",
+      "ENSEMBL:ENSP00000358903.3",
+      "MESH:C501892",
+      "NCIT:C40068",
+      "PR:P05093",
+      "UMLS:C1570773",
+      "UniProtKB:P05093"
+    ]
+  },
+  {
+    "source_id": "UniProt:P26439",
+    "normalizer_lookup_id": "UniProtKB:P26439",
+    "preferred_id": "UniProtKB:P26439",
+    "search_identifiers": [
+      "NCIT:C105157",
+      "PR:P26439",
+      "UMLS:C3538859",
+      "UniProtKB:P26439"
+    ]
+  },
+  {
+    "source_id": "UniProt:P14060",
+    "normalizer_lookup_id": "UniProtKB:P14060",
+    "preferred_id": "UniProtKB:P14060",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000358421",
+      "ENSEMBL:ENSP00000358421.3",
+      "ENSEMBL:ENSP00000432268",
+      "ENSEMBL:ENSP00000432268.1",
+      "NCIT:C114369",
+      "PR:P14060",
+      "UMLS:C3489584",
+      "UniProtKB:P14060"
+    ]
+  },
+  {
+    "source_id": "GO:0006702",
+    "normalizer_lookup_id": "GO:0006702",
+    "preferred_id": "GO:0006702",
+    "search_identifiers": [
+      "GO:0006702",
+      "REACT:R-HSA-193048",
+      "UMLS:C1157302"
+    ]
+  },
+  {
+    "source_id": "GO:0006704",
+    "normalizer_lookup_id": "GO:0006704",
+    "preferred_id": "GO:0006704",
+    "search_identifiers": [
+      "GO:0006704",
+      "REACT:R-HSA-194002",
+      "UMLS:C1157311"
+    ]
+  },
+  {
+    "source_id": "HP:0030088",
+    "normalizer_lookup_id": "HP:0030088",
+    "preferred_id": "HP:0030088",
+    "search_identifiers": [
+      "HP:0030088",
+      "UMLS:C0241358",
+      "UMLS:C4072885"
+    ]
+  },
+  {
+    "source_id": "MESH:D011471",
+    "normalizer_lookup_id": "MESH:D011471",
+    "preferred_id": "MONDO:0008315",
+    "search_identifiers": [
+      "DOID:10283",
+      "HP:0012125",
+      "ICD10:C61",
+      "ICD9:185",
+      "KEGG.DISEASE:05215",
+      "MEDDRA:10007113",
+      "MEDDRA:10026389",
+      "MEDDRA:10036908",
+      "MEDDRA:10036910",
+      "MEDDRA:10036946",
+      "MEDDRA:10060862",
+      "MESH:D011471",
+      "MONDO:0008315",
+      "NCIT:C7378",
+      "SNOMEDCT:399068003",
+      "UMLS:C0376358",
+      "medgen:138169"
+    ]
+  },
+  {
+    "source_id": "MESH:D000069501",
+    "normalizer_lookup_id": "MESH:D000069501",
+    "preferred_id": "CHEBI:68639",
+    "search_identifiers": [
+      "CAS:154229-18-2",
+      "CHEBI:68639",
+      "CHEMBL.COMPOUND:CHEMBL271227",
+      "DrugCentral:4176",
+      "INCHIKEY:UVIQSJCZCSLXRZ-UBUQANBQSA-N",
+      "MESH:C089742",
+      "MESH:D000069501",
+      "PUBCHEM.COMPOUND:9821849",
+      "RXCUI:1100071",
+      "UMLS:C2607886",
+      "UNII:EM5OCB9YJ6"
+    ]
+  },
+  {
+    "source_id": "UniProt:P15538",
+    "normalizer_lookup_id": "UniProtKB:P15538",
+    "preferred_id": "UniProtKB:P15538",
+    "search_identifiers": [
+      "NCIT:C40059",
+      "PR:P15538",
+      "UMLS:C5441684",
+      "UniProtKB:P15538"
+    ]
+  },
+  {
+    "source_id": "UniProt:P08686",
+    "normalizer_lookup_id": "UniProtKB:P08686",
+    "preferred_id": "UniProtKB:P08686",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000398594",
+      "ENSEMBL:ENSP00000398594.2",
+      "ENSEMBL:ENSP00000403721",
+      "ENSEMBL:ENSP00000403721.2",
+      "MESH:C531510",
+      "NCIT:C40071",
+      "PR:P08686",
+      "UMLS:C1522419",
+      "UniProtKB:P08686"
+    ]
+  },
+  {
+    "source_id": "UniProt:P05177",
+    "normalizer_lookup_id": "UniProtKB:P05177",
+    "preferred_id": "UniProtKB:P05177",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000342007",
+      "ENSEMBL:ENSP00000342007.4",
+      "ENSEMBL:ENSP00000542535",
+      "ENSEMBL:ENSP00000542535.1",
+      "ENSEMBL:ENSP00000542537",
+      "ENSEMBL:ENSP00000542537.1",
+      "ENSEMBL:ENSP00000542538",
+      "ENSEMBL:ENSP00000542538.1",
+      "MESH:C504573",
+      "NCIT:C17673",
+      "PR:P05177",
+      "UMLS:C1620185",
+      "UniProtKB:P05177"
+    ]
+  },
+  {
+    "source_id": "UniProt:P11712",
+    "normalizer_lookup_id": "UniProtKB:P11712",
+    "preferred_id": "UniProtKB:P11712",
+    "search_identifiers": [
+      "MESH:C450260",
+      "NCIT:C28750",
+      "PR:P11712",
+      "UMLS:C0608437",
+      "UniProtKB:P11712"
+    ]
+  },
+  {
+    "source_id": "UniProt:P08684",
+    "normalizer_lookup_id": "UniProtKB:P08684",
+    "preferred_id": "UniProtKB:P08684",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000498939",
+      "ENSEMBL:ENSP00000498939.1",
+      "MESH:C510163",
+      "NCIT:C17573",
+      "PR:P08684",
+      "UMLS:C1142644",
+      "UniProtKB:P08684"
+    ]
+  },
+  {
+    "source_id": "GO:0008203",
+    "normalizer_lookup_id": "GO:0008203",
+    "preferred_id": "GO:0008203",
+    "search_identifiers": [
+      "GO:0008203",
+      "UMLS:C1156530"
+    ]
+  },
+  {
+    "source_id": "GO:0061370",
+    "normalizer_lookup_id": "GO:0061370",
+    "preferred_id": "GO:0061370",
+    "search_identifiers": [
+      "GO:0061370",
+      "UMLS:C3155906"
+    ]
+  },
+  {
+    "source_id": "GO:0060767",
+    "normalizer_lookup_id": "GO:0060767",
+    "preferred_id": "GO:0060767",
+    "search_identifiers": [
+      "GO:0060767",
+      "UMLS:C2752995"
+    ]
+  },
+  {
+    "source_id": "MESH:C000600172",
+    "normalizer_lookup_id": "MESH:C000600172",
+    "preferred_id": "MESH:C000600172",
+    "search_identifiers": [
+      "MESH:C000600172",
+      "UMLS:C4043157"
+    ]
+  },
+  {
+    "source_id": "UniProt:P18405",
+    "normalizer_lookup_id": "UniProtKB:P18405",
+    "preferred_id": "UniProtKB:P18405",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000274192",
+      "ENSEMBL:ENSP00000274192.5",
+      "NCIT:C105160",
+      "PR:P18405",
+      "UMLS:C3538878",
+      "UniProtKB:P18405"
+    ]
+  },
+  {
+    "source_id": "UniProt:P31213",
+    "normalizer_lookup_id": "UniProtKB:P31213",
+    "preferred_id": "UniProtKB:P31213",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000477587",
+      "ENSEMBL:ENSP00000477587.1",
+      "MESH:C548468",
+      "NCIT:C17190",
+      "PR:P31213",
+      "UMLS:C2933072",
+      "UniProtKB:P31213"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q9H8P0",
+    "normalizer_lookup_id": "UniProtKB:Q9H8P0",
+    "preferred_id": "UniProtKB:Q9H8P0",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000264228",
+      "ENSEMBL:ENSP00000264228.4",
+      "MESH:C548469",
+      "NCIT:C105163",
+      "PR:Q9H8P0",
+      "UMLS:C2933073",
+      "UMLS:C3538879",
+      "UniProtKB:Q9H8P0"
+    ]
+  },
+  {
+    "source_id": "GO:0033764",
+    "normalizer_lookup_id": "GO:0033764",
+    "preferred_id": "GO:0033764",
+    "search_identifiers": [
+      "GO:0033764",
+      "REACT:R-HSA-9758682",
+      "UMLS:C2247237"
+    ]
+  },
+  {
+    "source_id": "CHEBI:16330",
+    "normalizer_lookup_id": "CHEBI:16330",
+    "preferred_id": "CHEBI:16330",
+    "search_identifiers": [
+      "CAS:208-307-3",
+      "CAS:521-18-6",
+      "CHEBI:11341",
+      "CHEBI:11342",
+      "CHEBI:16330",
+      "CHEBI:19175",
+      "CHEBI:41876",
+      "CHEBI:793",
+      "CHEMBL.COMPOUND:CHEMBL27769",
+      "DRUGBANK:DB02901",
+      "DrugCentral:3927",
+      "HMDB:HMDB0002961",
+      "INCHIKEY:NVKAWKQGWWIWPM-ABEVXSGRSA-N",
+      "KEGG.COMPOUND:C03917",
+      "MESH:D013196",
+      "PUBCHEM.COMPOUND:10635",
+      "UMLS:C0038148",
+      "UNII:08J2K08A3Y"
+    ]
+  },
+  {
+    "source_id": "MESH:C084597",
+    "normalizer_lookup_id": "MESH:C084597",
+    "preferred_id": "CHEBI:94402",
+    "search_identifiers": [
+      "CAS:201-446-0",
+      "CAS:82-93-9",
+      "CHEBI:94402",
+      "CHEMBL.COMPOUND:CHEMBL22150",
+      "DRUGBANK:DB08936",
+      "DrugCentral:593",
+      "HMDB:HMDB0240224",
+      "INCHIKEY:WFNAKBGANONZEQ-UHFFFAOYSA-N",
+      "MESH:C084597",
+      "PUBCHEM.COMPOUND:2710",
+      "RXCUI:2354",
+      "UMLS:C0008183",
+      "UNII:M26C4IP44P"
+    ]
+  },
+  {
+    "source_id": "UniProt:P35367",
+    "normalizer_lookup_id": "UniProtKB:P35367",
+    "preferred_id": "UniProtKB:P35367",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000380247",
+      "ENSEMBL:ENSP00000380247.1",
+      "ENSEMBL:ENSP00000397028",
+      "ENSEMBL:ENSP00000397028.2",
+      "ENSEMBL:ENSP00000406705",
+      "ENSEMBL:ENSP00000406705.2",
+      "ENSEMBL:ENSP00000573259",
+      "ENSEMBL:ENSP00000573259.1",
+      "ENSEMBL:ENSP00000573260",
+      "ENSEMBL:ENSP00000573260.1",
+      "ENSEMBL:ENSP00000573261",
+      "ENSEMBL:ENSP00000573261.1",
+      "ENSEMBL:ENSP00000573262",
+      "ENSEMBL:ENSP00000573262.1",
+      "ENSEMBL:ENSP00000573263",
+      "ENSEMBL:ENSP00000573263.1",
+      "ENSEMBL:ENSP00000573264",
+      "ENSEMBL:ENSP00000573264.1",
+      "ENSEMBL:ENSP00000573265",
+      "ENSEMBL:ENSP00000573265.1",
+      "ENSEMBL:ENSP00000573266",
+      "ENSEMBL:ENSP00000573266.1",
+      "ENSEMBL:ENSP00000628998",
+      "ENSEMBL:ENSP00000628998.1",
+      "ENSEMBL:ENSP00000628999",
+      "ENSEMBL:ENSP00000628999.1",
+      "ENSEMBL:ENSP00000629000",
+      "ENSEMBL:ENSP00000629000.1",
+      "MESH:C000729311",
+      "PR:P35367",
+      "UMLS:C5882270",
+      "UniProtKB:P35367"
+    ]
+  },
+  {
+    "source_id": "GO:0004969",
+    "normalizer_lookup_id": "GO:0004969",
+    "preferred_id": "GO:0004969",
+    "search_identifiers": [
+      "GO:0004969",
+      "UMLS:C1152738"
+    ]
+  },
+  {
+    "source_id": "GO:0071420",
+    "normalizer_lookup_id": "GO:0071420",
+    "preferred_id": "GO:0071420",
+    "search_identifiers": [
+      "GO:0071420",
+      "UMLS:C2754622"
+    ]
+  },
+  {
+    "source_id": "DB:DB08797",
+    "normalizer_lookup_id": "DRUGBANK:DB08797",
+    "preferred_id": "CHEBI:32114",
+    "search_identifiers": [
+      "CAS:200-609-3",
+      "CAS:287492-04-0",
+      "CAS:65-45-2",
+      "CHEBI:32114",
+      "CHEMBL.COMPOUND:CHEMBL27577",
+      "DRUGBANK:DB08797",
+      "DrugCentral:2415",
+      "HMDB:HMDB0015687",
+      "INCHIKEY:SKZKKFZAGNVIMN-UHFFFAOYSA-N",
+      "MESH:C031060",
+      "MESH:C524082",
+      "PUBCHEM.COMPOUND:5147",
+      "RXCUI:9518",
+      "UMLS:C0036071",
+      "UMLS:C2003191",
+      "UNII:EM8BM710ZC"
+    ]
+  },
+  {
+    "source_id": "UBERON:0000955",
+    "normalizer_lookup_id": "UBERON:0000955",
+    "preferred_id": "UBERON:0000955",
+    "search_identifiers": [
+      "EMAPA:16894",
+      "FBbt:00005095",
+      "MA:0000168",
+      "MESH:D001921",
+      "NCIT:C12439",
+      "UBERON:0000955",
+      "UMLS:C0006104",
+      "UMLS:C1269537",
+      "XAO:0000010",
+      "ZFA:0000008"
+    ]
+  },
+  {
+    "source_id": "GO:0001659",
+    "normalizer_lookup_id": "GO:0001659",
+    "preferred_id": "GO:0001659",
+    "search_identifiers": [
+      "GO:0001659",
+      "UMLS:C0005905"
+    ]
+  },
+  {
+    "source_id": "MESH:D005334",
+    "normalizer_lookup_id": "MESH:D005334",
+    "preferred_id": "HP:0001945",
+    "search_identifiers": [
+      "HP:0001945",
+      "MEDDRA:10005911",
+      "MEDDRA:10016558",
+      "MEDDRA:10020083",
+      "MEDDRA:10037660",
+      "MEDDRA:10037663",
+      "MEDDRA:10037668",
+      "MEDDRA:10043204",
+      "MEDDRA:10073718",
+      "MESH:D005334",
+      "NCIT:C3038",
+      "SNOMEDCT:386661006",
+      "SNOMEDCT:50177009",
+      "UMLS:C0015967"
+    ]
+  },
+  {
+    "source_id": "MESH:C099150",
+    "normalizer_lookup_id": "MESH:C099150",
+    "preferred_id": "MESH:C099150",
+    "search_identifiers": [
+      "MESH:C099150"
+    ]
+  },
+  {
+    "source_id": "GO:0006283",
+    "normalizer_lookup_id": "GO:0006283",
+    "preferred_id": "GO:0006283",
+    "search_identifiers": [
+      "GO:0006283",
+      "REACT:R-HSA-6781827",
+      "UMLS:C1158557"
+    ]
+  },
+  {
+    "source_id": "UniProt:P08183",
+    "normalizer_lookup_id": "UniProtKB:P08183",
+    "preferred_id": "UniProtKB:P08183",
+    "search_identifiers": [
+      "MESH:C513055",
+      "NCIT:C17746",
+      "PR:P08183",
+      "UMLS:C1738970",
+      "UniProtKB:P08183"
+    ]
+  },
+  {
+    "source_id": "GO:0007049",
+    "normalizer_lookup_id": "GO:0007049",
+    "preferred_id": "GO:0007049",
+    "search_identifiers": [
+      "GO:0007049",
+      "UMLS:C0007586"
+    ]
+  },
+  {
+    "source_id": "GO:0006281",
+    "normalizer_lookup_id": "GO:0006281",
+    "preferred_id": "GO:0006281",
+    "search_identifiers": [
+      "GO:0006281",
+      "UMLS:C0012899"
+    ]
+  },
+  {
+    "source_id": "HP:0020174",
+    "normalizer_lookup_id": "HP:0020174",
+    "preferred_id": "HP:0020174",
+    "search_identifiers": [
+      "HP:0020174"
+    ]
+  },
+  {
+    "source_id": "MESH:D008080",
+    "normalizer_lookup_id": "MESH:D008080",
+    "preferred_id": "MONDO:0005060",
+    "search_identifiers": [
+      "DOID:3382",
+      "EFO:0000569",
+      "HP:0012034",
+      "MEDDRA:10024627",
+      "MEDDRA:10024628",
+      "MEDDRA:10024631",
+      "MESH:D008080",
+      "MONDO:0005060",
+      "NCIT:C3194",
+      "SNOMEDCT:1162815008",
+      "SNOMEDCT:254829001",
+      "SNOMEDCT:49430005",
+      "UMLS:C0023827",
+      "medgen:44177",
+      "orphanet:69078"
+    ]
+  },
+  {
+    "source_id": "MESH:D011803",
+    "normalizer_lookup_id": "MESH:D011803",
+    "preferred_id": "CHEBI:15854",
+    "search_identifiers": [
+      "CAS:130-95-0",
+      "CAS:205-003-2",
+      "CAS:72402-53-0",
+      "CHEBI:127176",
+      "CHEBI:15001",
+      "CHEBI:15854",
+      "CHEBI:26499",
+      "CHEBI:355947",
+      "CHEBI:569215",
+      "CHEBI:602929",
+      "CHEBI:8723",
+      "CHEMBL.COMPOUND:CHEMBL170",
+      "DRUGBANK:DB00468",
+      "DrugCentral:4523",
+      "HMDB:HMDB0014611",
+      "INCHIKEY:LOUPRKONTZGTKE-WZBLMQSHSA-N",
+      "KEGG.COMPOUND:C06526",
+      "MESH:D011803",
+      "PUBCHEM.COMPOUND:3034034",
+      "RXCUI:9071",
+      "UMLS:C0034417",
+      "UNII:A7V27PHC7A"
+    ]
+  },
+  {
+    "source_id": "UniProt:Q8IL04",
+    "normalizer_lookup_id": "UniProtKB:Q8IL04",
+    "preferred_id": "UniProtKB:Q8IL04",
+    "search_identifiers": [
+      "UniProtKB:Q8IL04"
+    ]
+  },
+  {
+    "source_id": "GO:0042167",
+    "normalizer_lookup_id": "GO:0042167",
+    "preferred_id": "GO:0042167",
+    "search_identifiers": [
+      "GO:0042167",
+      "REACT:R-HSA-189483",
+      "UMLS:C1157876"
+    ]
+  },
+  {
+    "source_id": "GO:0071897",
+    "normalizer_lookup_id": "GO:0071897",
+    "preferred_id": "GO:0071897",
+    "search_identifiers": [
+      "GO:0071897",
+      "UMLS:C1817262"
+    ]
+  },
+  {
+    "source_id": "reactome:R-HSA-70171",
+    "normalizer_lookup_id": "REACT:R-HSA-70171",
+    "preferred_id": "REACT:R-HSA-70171",
+    "search_identifiers": [
+      "REACT:R-HSA-70171"
+    ]
+  },
+  {
+    "source_id": "MESH:D002110",
+    "normalizer_lookup_id": "MESH:D002110",
+    "preferred_id": "CHEBI:27732",
+    "search_identifiers": [
+      "CAS:114303-55-8",
+      "CAS:200-362-1",
+      "CAS:58-08-2",
+      "CAS:619-173-4",
+      "CHEBI:22982",
+      "CHEBI:27732",
+      "CHEBI:3295",
+      "CHEBI:41472",
+      "CHEMBL.COMPOUND:CHEMBL113",
+      "DRUGBANK:DB00201",
+      "DrugCentral:463",
+      "GTOPDB:407",
+      "HMDB:HMDB0001847",
+      "INCHIKEY:RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07481",
+      "MESH:D002110",
+      "PUBCHEM.COMPOUND:2519",
+      "RXCUI:1886",
+      "UMLS:C0006644",
+      "UNII:3G6A5W338E"
+    ]
+  },
+  {
+    "source_id": "UniProt:P29274",
+    "normalizer_lookup_id": "UniProtKB:P29274",
+    "preferred_id": "UniProtKB:P29274",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000336630",
+      "ENSEMBL:ENSP00000336630.6",
+      "ENSEMBL:ENSP00000480012",
+      "ENSEMBL:ENSP00000480012.1",
+      "ENSEMBL:ENSP00000481552",
+      "ENSEMBL:ENSP00000481552.1",
+      "ENSEMBL:ENSP00000483102",
+      "ENSEMBL:ENSP00000483102.1",
+      "ENSEMBL:ENSP00000550408",
+      "ENSEMBL:ENSP00000550408.1",
+      "ENSEMBL:ENSP00000550409",
+      "ENSEMBL:ENSP00000550409.1",
+      "ENSEMBL:ENSP00000550410",
+      "ENSEMBL:ENSP00000550410.1",
+      "ENSEMBL:ENSP00000550411",
+      "ENSEMBL:ENSP00000550411.1",
+      "ENSEMBL:ENSP00000550412",
+      "ENSEMBL:ENSP00000550412.1",
+      "ENSEMBL:ENSP00000550413",
+      "ENSEMBL:ENSP00000550413.1",
+      "ENSEMBL:ENSP00000550414",
+      "ENSEMBL:ENSP00000550414.1",
+      "ENSEMBL:ENSP00000550415",
+      "ENSEMBL:ENSP00000550415.1",
+      "ENSEMBL:ENSP00000550416",
+      "ENSEMBL:ENSP00000550416.1",
+      "ENSEMBL:ENSP00000550417",
+      "ENSEMBL:ENSP00000550417.1",
+      "ENSEMBL:ENSP00000550418",
+      "ENSEMBL:ENSP00000550418.1",
+      "ENSEMBL:ENSP00000550419",
+      "ENSEMBL:ENSP00000550419.1",
+      "ENSEMBL:ENSP00000550420",
+      "ENSEMBL:ENSP00000550420.1",
+      "ENSEMBL:ENSP00000550421",
+      "ENSEMBL:ENSP00000550421.1",
+      "ENSEMBL:ENSP00000550422",
+      "ENSEMBL:ENSP00000550422.1",
+      "ENSEMBL:ENSP00000595516",
+      "ENSEMBL:ENSP00000595516.1",
+      "ENSEMBL:ENSP00000595517",
+      "ENSEMBL:ENSP00000595517.1",
+      "ENSEMBL:ENSP00000595518",
+      "ENSEMBL:ENSP00000595518.1",
+      "ENSEMBL:ENSP00000595519",
+      "ENSEMBL:ENSP00000595519.1",
+      "ENSEMBL:ENSP00000611024",
+      "ENSEMBL:ENSP00000611024.1",
+      "ENSEMBL:ENSP00000611025",
+      "ENSEMBL:ENSP00000611025.1",
+      "ENSEMBL:ENSP00000611026",
+      "ENSEMBL:ENSP00000611026.1",
+      "ENSEMBL:ENSP00000611027",
+      "ENSEMBL:ENSP00000611027.1",
+      "ENSEMBL:ENSP00000611028",
+      "ENSEMBL:ENSP00000611028.1",
+      "ENSEMBL:ENSP00000611029",
+      "ENSEMBL:ENSP00000611029.1",
+      "ENSEMBL:ENSP00000611030",
+      "ENSEMBL:ENSP00000611030.1",
+      "ENSEMBL:ENSP00000611031",
+      "ENSEMBL:ENSP00000611031.1",
+      "ENSEMBL:ENSP00000611032",
+      "ENSEMBL:ENSP00000611032.1",
+      "ENSEMBL:ENSP00000611033",
+      "ENSEMBL:ENSP00000611033.1",
+      "ENSEMBL:ENSP00000611034",
+      "ENSEMBL:ENSP00000611034.1",
+      "MESH:C000627179",
+      "NCIT:C38612",
+      "PR:P29274",
+      "UMLS:C1527412",
+      "UniProtKB:P29274"
+    ]
+  },
+  {
+    "source_id": "UniProt:P29275",
+    "normalizer_lookup_id": "UniProtKB:P29275",
+    "preferred_id": "UniProtKB:P29275",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000304501",
+      "ENSEMBL:ENSP00000304501.2",
+      "MESH:C000628986",
+      "NCIT:C38614",
+      "PR:P29275",
+      "UMLS:C1527413",
+      "UniProtKB:P29275"
+    ]
+  },
+  {
+    "source_id": "InterPro:IPR023088",
+    "normalizer_lookup_id": "InterPro:IPR023088",
+    "preferred_id": null,
+    "search_identifiers": []
+  },
+  {
+    "source_id": "GO:0004016",
+    "normalizer_lookup_id": "GO:0004016",
+    "preferred_id": "GO:0004016",
+    "search_identifiers": [
+      "GO:0004016"
+    ]
+  },
+  {
+    "source_id": "GO:0006198",
+    "normalizer_lookup_id": "GO:0006198",
+    "preferred_id": "GO:0006198",
+    "search_identifiers": [
+      "GO:0006198",
+      "UMLS:C1158044"
+    ]
+  },
+  {
+    "source_id": "MESH:D000242",
+    "normalizer_lookup_id": "MESH:D000242",
+    "preferred_id": "CHEBI:17489",
+    "search_identifiers": [
+      "CAS:114697-05-1",
+      "CAS:200-492-9",
+      "CAS:60-92-4",
+      "CHEBI:11673",
+      "CHEBI:1325",
+      "CHEBI:17489",
+      "CHEBI:19827",
+      "CHEBI:41588",
+      "CHEMBL.COMPOUND:CHEMBL316966",
+      "DRUGBANK:DB02527",
+      "HMDB:HMDB0000058",
+      "INCHIKEY:IVOMOUWHDPKRLL-KQYNXXCUSA-N",
+      "KEGG.COMPOUND:C00575",
+      "MESH:D000242",
+      "PUBCHEM.COMPOUND:6076",
+      "RXCUI:1314330",
+      "UMLS:C0001455",
+      "UNII:E0399OZS9N"
+    ]
+  },
+  {
+    "source_id": "GO:0019233",
+    "normalizer_lookup_id": "GO:0019233",
+    "preferred_id": "GO:0019233",
+    "search_identifiers": [
+      "GO:0019233"
+    ]
+  },
+  {
+    "source_id": "HP:0012531",
+    "normalizer_lookup_id": "HP:0012531",
+    "preferred_id": "HP:0012531",
+    "search_identifiers": [
+      "HP:0012531",
+      "MEDDRA:10033371",
+      "MEDDRA:10033470",
+      "MESH:D010146",
+      "NCIT:C3303",
+      "SNOMEDCT:22253000",
+      "UMLS:C0030193"
+    ]
+  },
+  {
+    "source_id": "MESH:D013752",
+    "normalizer_lookup_id": "MESH:D013752",
+    "preferred_id": "CHEBI:27902",
+    "search_identifiers": [
+      "CHEBI:26894",
+      "CHEBI:27902",
+      "CHEBI:45729",
+      "CHEBI:77932",
+      "CHEBI:9474",
+      "CHEMBL.COMPOUND:CHEMBL1440",
+      "DRUGBANK:DB00759",
+      "DrugCentral:2611",
+      "HMDB:HMDB0014897",
+      "INCHIKEY:OFVLGDICTFRJMM-WESIUVDSSA-N",
+      "KEGG.COMPOUND:C06570",
+      "MESH:D013752",
+      "RXCUI:10395",
+      "UMLS:C0039644",
+      "UNII:F8VB5M810T"
+    ]
+  },
+  {
+    "source_id": "GO:0044391",
+    "normalizer_lookup_id": "GO:0044391",
+    "preferred_id": "GO:0044391",
+    "search_identifiers": [
+      "GO:0044391",
+      "MESH:D054657",
+      "UMLS:C1956015"
+    ]
+  },
+  {
+    "source_id": "MESH:D001991",
+    "normalizer_lookup_id": "MESH:D001991",
+    "preferred_id": "MONDO:0003781",
+    "search_identifiers": [
+      "DOID:6132",
+      "EFO:0009661",
+      "HP:0012387",
+      "ICD10:J20",
+      "ICD10:J40",
+      "ICD10:J42",
+      "ICD9:466.0",
+      "ICD9:490",
+      "ICD9:491",
+      "MEDDRA:10006451",
+      "MEDDRA:10006461",
+      "MESH:D001991",
+      "MONDO:0003781",
+      "NCIT:C2911",
+      "SNOMEDCT:32398004",
+      "UMLS:C0006277",
+      "medgen:2736"
+    ]
+  },
+  {
+    "source_id": "MESH:D000068736",
+    "normalizer_lookup_id": "MESH:D000068736",
+    "preferred_id": "CHEBI:36808",
+    "search_identifiers": [
+      "CAS:116817-11-9",
+      "CHEBI:36808",
+      "INCHIKEY:BFFSMCNJSOPUAY-UHFFFAOYSA-N",
+      "MESH:D000068736",
+      "PUBCHEM.COMPOUND:11966283",
+      "PUBCHEM.COMPOUND:44181886",
+      "PUBCHEM.COMPOUND:76552847",
+      "RXCUI:476250",
+      "UMLS:C1505020",
+      "UNII:WKU8CPA9JL"
+    ]
+  },
+  {
+    "source_id": "MESH:D009638",
+    "normalizer_lookup_id": "MESH:D009638",
+    "preferred_id": "CHEBI:18357",
+    "search_identifiers": [
+      "CAS:200-096-6",
+      "CAS:51-41-2",
+      "CAS:65277-62-5",
+      "CHEBI:1",
+      "CHEBI:14668",
+      "CHEBI:18357",
+      "CHEBI:25592",
+      "CHEBI:258884",
+      "CHEBI:43725",
+      "CHEMBL.COMPOUND:CHEMBL1437",
+      "DRUGBANK:DB00368",
+      "DrugCentral:1960",
+      "HMDB:HMDB0000216",
+      "INCHIKEY:SFLSHLFXELFNJZ-QMMMGPOBSA-N",
+      "KEGG.COMPOUND:C00547",
+      "MESH:D009638",
+      "PUBCHEM.COMPOUND:439260",
+      "RXCUI:7512",
+      "UMLS:C0028351",
+      "UNII:X4W3ENH1CV"
+    ]
+  },
+  {
+    "source_id": "MESH:D005356",
+    "normalizer_lookup_id": "MESH:D005356",
+    "preferred_id": "MONDO:0005546",
+    "search_identifiers": [
+      "DOID:631",
+      "EFO:0005687",
+      "ICD10:M79.7",
+      "MEDDRA:10016631",
+      "MEDDRA:10016663",
+      "MEDDRA:10028363",
+      "MEDDRA:10048439",
+      "MEDDRA:10063041",
+      "MEDDRA:10079197",
+      "MESH:D005356",
+      "MONDO:0005546",
+      "NCIT:C50566",
+      "NCIT:C87497",
+      "SNOMEDCT:203082005",
+      "SNOMEDCT:203102006",
+      "SNOMEDCT:56557000",
+      "UMLS:C0016053",
+      "medgen:42018"
+    ]
+  },
+  {
+    "source_id": "MESH:D011224",
+    "normalizer_lookup_id": "MESH:D011224",
+    "preferred_id": "CHEBI:8364",
+    "search_identifiers": [
+      "CAS:19216-56-9",
+      "CAS:242-885-8",
+      "CHEBI:8364",
+      "CHEMBL.COMPOUND:CHEMBL2",
+      "DRUGBANK:DB00457",
+      "DrugCentral:4209",
+      "GTOPDB:503",
+      "GTOPDB:5385",
+      "HMDB:HMDB0014600",
+      "INCHIKEY:IENZQIKPVFGBNW-UHFFFAOYSA-N",
+      "KEGG.COMPOUND:C07368",
+      "MESH:D011224",
+      "PUBCHEM.COMPOUND:4893",
+      "RXCUI:8629",
+      "UMLS:C0032912",
+      "UNII:XM03YJ541D"
+    ]
+  },
+  {
+    "source_id": "UniProt:P35348",
+    "normalizer_lookup_id": "UniProtKB:P35348",
+    "preferred_id": "UniProtKB:P35348",
+    "search_identifiers": [
+      "MESH:C547713",
+      "NCIT:C21285",
+      "PR:P35348",
+      "UMLS:C2932393",
+      "UniProtKB:P35348"
+    ]
+  },
+  {
+    "source_id": "UniProt:P35368",
+    "normalizer_lookup_id": "UniProtKB:P35368",
+    "preferred_id": "UniProtKB:P35368",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000306662",
+      "ENSEMBL:ENSP00000306662.3",
+      "ENSEMBL:ENSP00000535073",
+      "ENSEMBL:ENSP00000535073.1",
+      "MESH:C547716",
+      "NCIT:C20935",
+      "PR:P35368",
+      "UMLS:C2932396",
+      "UniProtKB:P35368"
+    ]
+  },
+  {
+    "source_id": "UniProt:P25100",
+    "normalizer_lookup_id": "UniProtKB:P25100",
+    "preferred_id": "UniProtKB:P25100",
+    "search_identifiers": [
+      "ENSEMBL:ENSP00000368766",
+      "ENSEMBL:ENSP00000368766.4",
+      "PR:P25100",
+      "UniProtKB:P25100"
+    ]
+  },
+  {
+    "source_id": "reactome:R-HSA-416476",
+    "normalizer_lookup_id": "REACT:R-HSA-416476",
+    "preferred_id": "REACT:R-HSA-416476",
+    "search_identifiers": [
+      "REACT:R-HSA-416476"
+    ]
+  },
+  {
+    "source_id": "HP:0032263",
+    "normalizer_lookup_id": "HP:0032263",
+    "preferred_id": "HP:0032263",
+    "search_identifiers": [
+      "HP:0032263"
+    ]
+  },
+  {
+    "source_id": "UBERON:0002067",
+    "normalizer_lookup_id": "UBERON:0002067",
+    "preferred_id": "UBERON:0002067",
+    "search_identifiers": [
+      "EMAPA:17527",
+      "MA:0000152",
+      "MESH:D020405",
+      "NCIT:C12701",
+      "UBERON:0002067",
+      "UMLS:C0011646",
+      "XAO:0000217",
+      "ZFA:0001119"
+    ]
+  },
+  {
+    "source_id": "MESH:D000799",
+    "normalizer_lookup_id": "MESH:D000799",
+    "preferred_id": "MONDO:0010481",
+    "search_identifiers": [
+      "DOID:1558",
+      "EFO:0005532",
+      "HP:0100665",
+      "ICD10:T78.3",
+      "MEDDRA:10002394",
+      "MEDDRA:10002424",
+      "MEDDRA:10002425",
+      "MEDDRA:10002426",
+      "MEDDRA:10002471",
+      "MEDDRA:10002473",
+      "MEDDRA:10014212",
+      "MEDDRA:10014254",
+      "MEDDRA:10018257",
+      "MEDDRA:10018259",
+      "MEDDRA:10020198",
+      "MEDDRA:10037734",
+      "MEDDRA:10037735",
+      "MEDDRA:10046744",
+      "MEDDRA:10055912",
+      "MEDDRA:10055936",
+      "MESH:D000799",
+      "MONDO:0010481",
+      "NCIT:C112175",
+      "SNOMEDCT:400075008",
+      "SNOMEDCT:846575004",
+      "UMLS:C0002994",
+      "medgen:1543"
+    ]
+  }
+]

@@ -1,0 +1,834 @@
+pair_id,reference_id,branch_index,position,source_id,source_name,source_type,graph_id,branch_assessable,node_assessable,found,first_rank,first_path_id
+pair-001,DB00350_MESH_D006973_1,0,1,UniProt:P48048,ATP-sensitive inward rectifier potassium channel 1,Protein,NCBIGene:3758,True,True,True,216,p_10000
+pair-001,DB00350_MESH_D006973_1,0,2,GO:0060081,Membrane hyperpolarization,BiologicalProcess,GO:0060081,True,True,False,,
+pair-001,DB00350_MESH_D006973_1,0,3,GO:0070509,Transmembrane calcium influx,BiologicalProcess,GO:0070509,True,True,False,,
+pair-001,DB00350_MESH_D006973_1,0,4,GO:0006939,Smooth muscle contraction,BiologicalProcess,GO:0006939,True,True,False,,
+pair-001,DB00350_MESH_D006973_1,0,5,GO:0045907,Vasoconstriction,BiologicalProcess,GO:0045907,True,True,False,,
+pair-002,DB01611_MESH_D008180_1,0,1,InterPro:IPR035897,Toll/interleukin-1 receptor homology (TIR) domain superfamily,GeneFamily,,False,False,,,
+pair-002,DB01611_MESH_D008180_1,0,2,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-002,DB01611_MESH_D008180_1,0,3,HP:0002960,Autoimmunity,PhenotypicFeature,MONDO:0007179,False,True,True,293,p_3962
+pair-003,DB00707_MESH_D004938_1,0,1,GO:0006979,Response to oxidative stress,BiologicalProcess,GO:0006979,True,True,False,,
+pair-003,DB00707_MESH_D004938_1,0,2,GO:0008219,Cell death,BiologicalProcess,GO:0008219,True,True,False,,
+pair-004,DB12214_MESH_D003924_1,0,1,UniProt:P13866,Sodium/glucose cotransporter 1,Protein,NCBIGene:6523,True,True,True,339,p_11254
+pair-004,DB12214_MESH_D003924_1,0,2,GO:0098708,glucose import across plasma membrane,BiologicalProcess,GO:0098708,True,True,True,114,p_2075
+pair-004,DB12214_MESH_D003924_1,0,3,GO:0035623,renal glucose absorption,BiologicalProcess,GO:0035623,True,True,True,420,p_564
+pair-004,DB12214_MESH_D003924_1,0,4,HP:0003074,Hyperglycemia,PhenotypicFeature,MONDO:0002909,True,True,False,,
+pair-004,DB12214_MESH_D003924_1,1,1,UniProt:Q8WWX8,Sodium/myo-inositol cotransporter 2,Protein,NCBIGene:115584,True,True,False,,
+pair-004,DB12214_MESH_D003924_1,1,2,GO:1904659,glucose transmembrane transport,BiologicalProcess,GO:1904659,True,True,False,,
+pair-004,DB12214_MESH_D003924_1,1,3,GO:0035623,renal glucose absorption,BiologicalProcess,GO:0035623,True,True,True,420,p_564
+pair-004,DB12214_MESH_D003924_1,1,4,HP:0003074,Hyperglycemia,PhenotypicFeature,MONDO:0002909,True,True,False,,
+pair-005,DB09310_MESH_C567691_1,0,1,UniProt:P00488,Coagulation factor XIII A chain,Protein,NCBIGene:2162,True,True,True,1,p_16
+pair-005,DB09310_MESH_C567691_1,0,2,GO:0072378,"Blood coagulation, fibrin clot formation",BiologicalProcess,GO:0072378,True,True,False,,
+pair-006,DB08819_MESH_D005902_1,0,1,UniProt:P43088,Prostaglandin F2-alpha receptor,Protein,NCBIGene:5737,True,True,True,13,p_222
+pair-006,DB08819_MESH_D005902_1,0,2,GO:0008237,Metallopeptidase activity,BiologicalProcess,GO:0008237,True,True,False,,
+pair-006,DB08819_MESH_D005902_1,0,3,GO:0031012,Extracellular matrix,CellularComponent,GO:0031012,True,True,False,,
+pair-006,DB08819_MESH_D005902_1,0,4,UBERON:0001796,Aqueous humor of eyeball,GrossAnatomicalStructure,UBERON:0001796,True,True,False,,
+pair-006,DB08819_MESH_D005902_1,0,5,HP:0007906,Ocular hypertension,PhenotypicFeature,HP:0007906,True,True,True,16,p_1
+pair-007,DB06414_MESH_D015658_1,0,1,InterPro:IPR000477,Reverse transcriptase domain,GeneFamily,,False,False,,,
+pair-007,DB06414_MESH_D015658_1,0,2,GO:0019079,Viral genome replication,BiologicalProcess,GO:0019079,False,True,False,,
+pair-007,DB06414_MESH_D015658_1,0,3,taxonomy:12721,Human immunodeficiency virus,OrganismTaxon,NCBITaxon:12721,False,True,False,,
+pair-008,DB00595_MESH_D015001_1,0,1,UniProt:O83328,30S ribosomal protein S4,Protein,,False,False,,,
+pair-008,DB00595_MESH_D015001_1,0,2,GO:0006412,translation,BiologicalProcess,GO:0006412,False,True,False,,
+pair-008,DB00595_MESH_D015001_1,0,3,taxonomy:160,Treponema pallidum,OrganismTaxon,NCBITaxon:160,False,True,False,,
+pair-008,DB00595_MESH_D015001_1,1,1,UniProt:O83987,30S ribosomal protein S9,Protein,,False,False,,,
+pair-008,DB00595_MESH_D015001_1,1,2,GO:0006412,translation,BiologicalProcess,GO:0006412,False,True,False,,
+pair-008,DB00595_MESH_D015001_1,1,3,taxonomy:160,Treponema pallidum,OrganismTaxon,NCBITaxon:160,False,True,False,,
+pair-009,DB00838_MESH_D008179_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_334
+pair-009,DB00838_MESH_D008179_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,35,p_1958
+pair-009,DB00838_MESH_D008179_1,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-009,DB00838_MESH_D008179_1,0,4,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-009,DB00838_MESH_D008179_1,0,5,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-009,DB00838_MESH_D008179_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_334
+pair-009,DB00838_MESH_D008179_1,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,35,p_1958
+pair-009,DB00838_MESH_D008179_1,1,3,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-009,DB00838_MESH_D008179_1,1,4,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-009,DB00838_MESH_D008179_1,1,5,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-010,DB00310_MESH_D004487_1,0,1,UniProt:Q13621,Solute carrier family 12 member 1,Protein,NCBIGene:6557,True,True,True,7,p_1255
+pair-010,DB00310_MESH_D004487_1,0,2,GO:0070294,Renal sodium ion reabsorption,BiologicalProcess,GO:0070294,True,True,True,24,p_3390
+pair-010,DB00310_MESH_D004487_1,0,3,GO:0003092,Renal water retention,BiologicalProcess,GO:0003092,True,True,False,,
+pair-010,DB00310_MESH_D004487_1,0,4,HP:0011104,Abnormality of blood volume homeostasis,PhenotypicFeature,HP:0011104,True,True,False,,
+pair-011,DB00265_MESH_D011537_1,0,1,UniProt:Q9HBA0,Transient receptor potential cation channel subfamily V member 4,Protein,NCBIGene:59341,True,True,True,3,p_1435
+pair-011,DB00265_MESH_D011537_1,0,2,CL:0000101,Sensory neuron,Cell,CL:0000101,True,True,True,492,p_2225
+pair-012,DB05015_MESH_D016411_1,0,1,InterPro:IPR017320,"Histone deacetylase class II, eukaryotic-type",GeneFamily,,False,False,,,
+pair-012,DB05015_MESH_D016411_1,0,2,GO:0016575,histone deacetylation,BiologicalProcess,,False,False,,,
+pair-012,DB05015_MESH_D016411_1,0,3,HP:0031377,Abnormal cell proliferation,PhenotypicFeature,HP:0031377,False,True,False,,
+pair-013,DB08918_MESH_D003865_1,0,1,UniProt:P23975,Sodium-dependent noradrenaline transporter,Protein,NCBIGene:6530,True,True,True,57,p_11884
+pair-013,DB08918_MESH_D003865_1,0,2,GO:0051620,Norepinephrine uptake,BiologicalProcess,GO:0051620,True,True,False,,
+pair-013,DB08918_MESH_D003865_1,0,3,GO:0061533,"Norepinephrine secretion, neurotransmission",BiologicalProcess,GO:0061533,True,True,False,,
+pair-013,DB08918_MESH_D003865_1,1,1,UniProt:P31645,Sodium-dependent serotonin transporter,Protein,NCBIGene:6532,True,True,True,40,p_63
+pair-013,DB08918_MESH_D003865_1,1,2,GO:0051610,Serotonin uptake,BiologicalProcess,GO:0051610,True,True,True,128,p_527
+pair-013,DB08918_MESH_D003865_1,1,3,GO:0060096,"Serotonin secretion, neurotransmission",BiologicalProcess,GO:0060096,True,True,False,,
+pair-014,DB01005_MESH_D010051_1,0,1,UniProt:P23921,Ribonucleoside-diphosphate reductase large subunit,Protein,NCBIGene:6240,True,True,True,12,p_9314
+pair-014,DB01005_MESH_D010051_1,0,2,GO:0090592,DNA synthesis involved in DNA replication,BiologicalProcess,GO:0090592,True,True,False,,
+pair-014,DB01005_MESH_D010051_1,0,3,HP:0031377,Abnormal cell proliferation,PhenotypicFeature,HP:0031377,True,True,False,,
+pair-015,DB01364_MESH_D001986_1,0,1,UniProt:P07550,Beta-2 adrenergic receptor,Protein,NCBIGene:154,True,True,True,38,p_2501
+pair-015,DB01364_MESH_D001986_1,0,2,HP:4000007,Bronchoconstriction,PhenotypicFeature,HP:4000007,True,True,False,,
+pair-016,DB01022_MESH_D006996_1,0,1,UniProt:P02818,Osteocalcin,Protein,NCBIGene:632,True,True,True,62,p_2016
+pair-016,DB01022_MESH_D006996_1,0,2,GO:0030282,Bone mineralization,BiologicalProcess,GO:0030282,True,True,False,,
+pair-017,DB00218_MESH_D010930_1,0,1,UniProt:A0A0E1NU92,DNA gyrase subunit A,Protein,,False,False,,,
+pair-017,DB00218_MESH_D010930_1,0,2,GO:0006260,DNA replication,BiologicalProcess,GO:0006260,False,True,False,,
+pair-017,DB00218_MESH_D010930_1,0,3,taxonomy:632,Yersinia pestis,OrganismTaxon,NCBITaxon:632,False,True,True,2,p_1204
+pair-017,DB00218_MESH_D010930_1,1,1,UniProt:A0A0E1NWQ7,DNA topoisomerase 4 subunit A,Protein,,False,False,,,
+pair-017,DB00218_MESH_D010930_1,1,2,GO:0006260,DNA replication,BiologicalProcess,GO:0006260,False,True,False,,
+pair-017,DB00218_MESH_D010930_1,1,3,taxonomy:632,Yersinia pestis,OrganismTaxon,NCBITaxon:632,False,True,True,2,p_1204
+pair-018,DB01551_MESH_D012220_1,0,1,CHEBI:4575,Dihydromorphine,ChemicalSubstance,CHEBI:4575,True,True,False,,
+pair-018,DB01551_MESH_D012220_1,0,2,UniProt:P35372,Mu opioid receptor,Protein,NCBIGene:4988,True,True,False,,
+pair-018,DB01551_MESH_D012220_1,0,3,reactome:R-HSA-418594,G alpha (i) signalling events,Pathway,REACT:R-HSA-418594,True,True,False,,
+pair-018,DB01551_MESH_D012220_1,0,4,MESH:D013373,Substance P,ChemicalSubstance,UMLS:C0038585,True,True,False,,
+pair-018,DB01551_MESH_D012220_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-019,DB01603_MESH_D011023_1,0,1,UniProt:P0A3M6,Penicillin-binding protein 2B,Protein,,False,False,,,
+pair-019,DB01603_MESH_D011023_1,0,2,GO:0071972,"peptidoglycan L,D-transpeptidase activity",MolecularActivity,GO:0071972,False,True,False,,
+pair-019,DB01603_MESH_D011023_1,0,3,GO:0018104,peptidoglycan-protein cross-linking,BiologicalProcess,GO:0018104,False,True,False,,
+pair-019,DB01603_MESH_D011023_1,0,4,GO:0031504,peptidoglycan-based cell wall organization,BiologicalProcess,GO:0031504,False,True,False,,
+pair-019,DB01603_MESH_D011023_1,0,5,taxonomy:1313,Streptococcus pneumoniae,OrganismTaxon,NCBITaxon:1313,False,True,False,,
+pair-019,DB01603_MESH_D011023_1,1,1,UniProt:Q8DR59,Penicillin-binding protein 1A,Protein,,False,False,,,
+pair-019,DB01603_MESH_D011023_1,1,2,GO:0008955,peptidoglycan glycosyltransferase activity,MolecularActivity,GO:0008955,False,True,False,,
+pair-019,DB01603_MESH_D011023_1,1,3,GO:0018104,peptidoglycan-protein cross-linking,BiologicalProcess,GO:0018104,False,True,False,,
+pair-019,DB01603_MESH_D011023_1,1,4,GO:0031504,peptidoglycan-based cell wall organization,BiologicalProcess,GO:0031504,False,True,False,,
+pair-019,DB01603_MESH_D011023_1,1,5,taxonomy:1313,Streptococcus pneumoniae,OrganismTaxon,NCBITaxon:1313,False,True,False,,
+pair-020,DB00547_MESH_D003876_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_1502
+pair-020,DB00547_MESH_D003876_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,5,p_1014
+pair-020,DB00547_MESH_D003876_1,0,3,reactome:R-HSA-2162123,Prostaglandin Synthesis,Pathway,REACT:R-HSA-2162123,True,True,False,,
+pair-020,DB00547_MESH_D003876_1,0,4,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-021,DB01112_MESH_D013290_1,0,1,InterPro:IPR001460,"Penicillin-binding protein, transpeptidase",GeneFamily,,False,False,,,
+pair-021,DB01112_MESH_D013290_1,0,2,GO:0009252,peptidoglycan biosynthetic process,BiologicalProcess,GO:0009252,False,True,False,,
+pair-021,DB01112_MESH_D013290_1,0,3,GO:0009273,peptidoglycan-based cell wall biogenesis,BiologicalProcess,GO:0009273,False,True,False,,
+pair-021,DB01112_MESH_D013290_1,0,4,taxonomy:1301,Streptococcus,OrganismTaxon,NCBITaxon:1301,False,True,True,334,p_3922
+pair-022,DB00529_MESH_D017726_1,0,1,UniProt:P08546,viral DNA Polymerase,Protein,UniProtKB:P08546,True,True,False,,
+pair-022,DB00529_MESH_D017726_1,0,2,GO:0039693,viral DNA replication,BiologicalProcess,GO:0039693,True,True,False,,
+pair-022,DB00529_MESH_D017726_1,0,3,taxonomy:10358,Cytomegalovirus,OrganismTaxon,NCBITaxon:10358,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,0,1,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,True,7,p_2200
+pair-023,DB00573_MESH_D010003_1,0,2,reactome:R-HSA-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),BiologicalProcess,REACT:R-HSA-2162123,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,0,3,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,0,4,HP:0002829,Arthralgia,PhenotypicFeature,HP:0002829,True,True,True,346,p_2955
+pair-023,DB00573_MESH_D010003_1,1,1,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,True,7,p_2200
+pair-023,DB00573_MESH_D010003_1,1,2,reactome:R-HSA-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),BiologicalProcess,REACT:R-HSA-2162123,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,1,3,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,1,4,HP:0001386,Joint swelling,PhenotypicFeature,HP:0001386,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,2,1,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,True,3,p_9816
+pair-023,DB00573_MESH_D010003_1,2,2,reactome:R-HSA-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),BiologicalProcess,REACT:R-HSA-2162123,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,2,3,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,2,4,HP:0002829,Arthralgia,PhenotypicFeature,HP:0002829,True,True,True,346,p_2955
+pair-023,DB00573_MESH_D010003_1,3,1,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,True,3,p_9816
+pair-023,DB00573_MESH_D010003_1,3,2,reactome:R-HSA-2162123,Synthesis of Prostaglandins (PG) and Thromboxanes (TX),BiologicalProcess,REACT:R-HSA-2162123,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,3,3,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-023,DB00573_MESH_D010003_1,3,4,HP:0001386,Joint swelling,PhenotypicFeature,HP:0001386,True,True,False,,
+pair-024,DB01607_MESH_D012488_1,0,1,InterPro:IPR001460,"Penicillin-binding protein, transpeptidase",GeneFamily,,False,False,,,
+pair-024,DB01607_MESH_D012488_1,0,2,GO:0009252,peptidoglycan biosynthetic process,BiologicalProcess,GO:0009252,False,True,False,,
+pair-024,DB01607_MESH_D012488_1,0,3,GO:0009273,peptidoglycan-based cell wall biogenesis,BiologicalProcess,GO:0009273,False,True,False,,
+pair-024,DB01607_MESH_D012488_1,0,4,taxonomy:485,Neisseria gonorrhoeae,OrganismTaxon,NCBITaxon:485,False,True,True,6,p_1501
+pair-025,DB06724_MESH_D006996_1,0,1,MESH:D002118,Calcium,ChemicalSubstance,CHEBI:22984,True,True,True,3,p_3528
+pair-026,DB00669_MESH_D003027_1,0,1,UniProt:P28221,5-hydroxytryptamine receptor 1D,Protein,NCBIGene:3352,True,True,True,155,p_2517
+pair-026,DB00669_MESH_D003027_1,0,2,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-026,DB00669_MESH_D003027_1,1,1,UniProt:P28222,5-hydroxytryptamine receptor 1B,Protein,NCBIGene:3351,True,True,True,181,p_10814
+pair-026,DB00669_MESH_D003027_1,1,2,GO:0042310,vasoconstriction,BiologicalProcess,GO:0042310,True,True,False,,
+pair-027,DB11750_MESH_D012536_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,7,p_649
+pair-027,DB11750_MESH_D012536_1,0,2,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-027,DB11750_MESH_D012536_1,0,3,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-027,DB11750_MESH_D012536_1,0,4,MESH:D015289,Leukotrienes,ChemicalSubstance,CHEBI:25029,True,True,False,,
+pair-027,DB11750_MESH_D012536_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-027,DB11750_MESH_D012536_1,0,6,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-027,DB11750_MESH_D012536_2,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,False,True,True,7,p_649
+pair-027,DB11750_MESH_D012536_2,0,2,MESH:D016753,Interleukin-10,ChemicalSubstance,UMLS:C0085295,False,True,False,,
+pair-027,DB11750_MESH_D012536_2,0,3,InterPro:IPR000451,NF-kappa-B/Dorsal,GeneFamily,,False,False,,,
+pair-027,DB11750_MESH_D012536_2,0,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-027,DB11750_MESH_D012536_2,0,5,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,False,True,False,,
+pair-028,DB14512_MESH_D016410_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,3,p_6198
+pair-028,DB14512_MESH_D016410_1,0,2,GO:0071385,cellular response to glucocorticoid stimulus,BiologicalProcess,GO:0071385,True,True,False,,
+pair-028,DB14512_MESH_D016410_1,0,3,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-028,DB14512_MESH_D016410_1,0,4,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_1,0,2,UniProt:P04083,lipocortin-1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,0,3,GO:0050900,Immune Cell Funciton,BiologicalProcess,GO:0050900,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,0,4,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_1,1,2,UniProt:P04083,lipocortin-1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,1,3,reactome:R-HSA-2162123,Prostaglandin Synthesis,Pathway,REACT:R-HSA-2162123,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,1,4,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_1,2,2,UniProt:P04083,lipocortin-1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,2,3,reactome:R-HSA-2162123,Prostaglandin Synthesis,Pathway,REACT:R-HSA-2162123,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,2,4,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_1,3,2,UniProt:P23219,COX Genes,Protein,NCBIGene:5742,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,3,3,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,3,4,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,4,1,UniProt:P04083,lipocortin-1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,4,2,GO:0050900,Immune Cell Funciton,BiologicalProcess,GO:0050900,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,4,3,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,5,1,UniProt:P04083,lipocortin-1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,5,2,reactome:R-HSA-2162123,Prostaglandin Synthesis,Pathway,REACT:R-HSA-2162123,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,5,3,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,6,1,UniProt:P04083,lipocortin-1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,6,2,reactome:R-HSA-2162123,Prostaglandin Synthesis,Pathway,REACT:R-HSA-2162123,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,6,3,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,7,1,UniProt:P23219,COX Genes,Protein,NCBIGene:5742,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,7,2,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,False,,
+pair-029,DB01380_MESH_D007634_1,7,3,GO:0006954,Inflammation,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_2,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,0,4,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,0,6,UBERON:0000964,cornea,GrossAnatomicalStructure,UBERON:0000964,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_2,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,1,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,1,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,1,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,1,6,UBERON:0000964,cornea,GrossAnatomicalStructure,UBERON:0000964,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_2,2,2,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,2,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,2,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,2,5,UBERON:0000964,cornea,GrossAnatomicalStructure,UBERON:0000964,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_9970
+pair-029,DB01380_MESH_D007634_2,3,2,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,3,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,3,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-029,DB01380_MESH_D007634_2,3,5,UBERON:0000964,cornea,GrossAnatomicalStructure,UBERON:0000964,True,True,False,,
+pair-030,DB00279_MESH_D006043_1,0,1,UniProt:P10827,Thyroid hormone receptor alpha,Protein,NCBIGene:7067,True,True,True,100,p_1975
+pair-030,DB00279_MESH_D006043_1,0,2,GO:0002154,Thyroid hormone mediated signaling pathway,BiologicalProcess,GO:0002154,True,True,False,,
+pair-030,DB00279_MESH_D006043_1,0,3,GO:0070460,Thyroid-stimulating hormone secretion,BiologicalProcess,GO:0070460,True,True,False,,
+pair-030,DB00279_MESH_D006043_1,0,4,HP:0008249,Thyroid hyperplasia,PhenotypicFeature,HP:0008249,True,True,True,1,p_942
+pair-030,DB00279_MESH_D006043_1,1,1,UniProt:P10828,Thyroid hormone receptor beta,Protein,NCBIGene:7068,True,True,True,441,p_10
+pair-030,DB00279_MESH_D006043_1,1,2,GO:0002154,Thyroid hormone mediated signaling pathway,BiologicalProcess,GO:0002154,True,True,False,,
+pair-030,DB00279_MESH_D006043_1,1,3,GO:0070460,Thyroid-stimulating hormone secretion,BiologicalProcess,GO:0070460,True,True,False,,
+pair-030,DB00279_MESH_D006043_1,1,4,HP:0008249,Thyroid hyperplasia,PhenotypicFeature,HP:0008249,True,True,True,1,p_942
+pair-031,DB00443_MESH_D013717_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_2158
+pair-031,DB00443_MESH_D013717_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,42,p_6150
+pair-031,DB00443_MESH_D013717_1,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,0,4,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,0,6,UBERON:0011233,synovial membrane of synovial tendon sheath,GrossAnatomicalStructure,UBERON:0011233,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_2158
+pair-031,DB00443_MESH_D013717_1,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,42,p_6150
+pair-031,DB00443_MESH_D013717_1,1,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,1,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,1,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,1,6,UBERON:0011233,synovial membrane of synovial tendon sheath,GrossAnatomicalStructure,UBERON:0011233,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_2158
+pair-031,DB00443_MESH_D013717_1,2,2,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,2,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,2,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,2,5,UBERON:0011233,synovial membrane of synovial tendon sheath,GrossAnatomicalStructure,UBERON:0011233,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_2158
+pair-031,DB00443_MESH_D013717_1,3,2,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,True,8,p_682
+pair-031,DB00443_MESH_D013717_1,3,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,3,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-031,DB00443_MESH_D013717_1,3,5,UBERON:0011233,synovial membrane of synovial tendon sheath,GrossAnatomicalStructure,UBERON:0011233,True,True,False,,
+pair-034,DB00766_MESH_D011023_1,0,1,InterPro:IPR012338,Beta-lactamase/transpeptidase-like,GeneFamily,,False,False,,,
+pair-034,DB00766_MESH_D011023_1,0,2,GO:0008800,beta-lactamase activity,MolecularActivity,GO:0008800,False,True,False,,
+pair-034,DB00766_MESH_D011023_1,0,3,taxonomy:1280,Staphylococcus aureus,OrganismTaxon,NCBITaxon:1280,False,True,False,,
+pair-035,DB00741_MESH_D003233_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,41,p_1409
+pair-035,DB00741_MESH_D003233_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,15,p_5153
+pair-035,DB00741_MESH_D003233_1,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,0,4,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,0,6,UBERON:0001811,conjunctiva,GrossAnatomicalStructure,UBERON:0001811,True,True,True,11,p_10447
+pair-035,DB00741_MESH_D003233_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,41,p_1409
+pair-035,DB00741_MESH_D003233_1,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,15,p_5153
+pair-035,DB00741_MESH_D003233_1,1,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,1,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,1,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,1,6,UBERON:0001811,conjunctiva,GrossAnatomicalStructure,UBERON:0001811,True,True,True,11,p_10447
+pair-035,DB00741_MESH_D003233_1,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,41,p_1409
+pair-035,DB00741_MESH_D003233_1,2,2,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,2,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,2,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,2,5,UBERON:0001811,conjunctiva,GrossAnatomicalStructure,UBERON:0001811,True,True,True,11,p_10447
+pair-035,DB00741_MESH_D003233_1,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,41,p_1409
+pair-035,DB00741_MESH_D003233_1,3,2,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,3,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,3,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-035,DB00741_MESH_D003233_1,3,5,UBERON:0001811,conjunctiva,GrossAnatomicalStructure,UBERON:0001811,True,True,True,11,p_10447
+pair-036,DB09142_MESH_D005705_1,0,1,GO:0032782,Bile acid secretion,BiologicalProcess,GO:0032782,True,True,False,,
+pair-037,DB01234_MESH_D007819_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,False,True,False,,
+pair-037,DB01234_MESH_D007819_1,0,2,InterPro:IPR001464,Annexin,GeneFamily,,False,False,,,
+pair-037,DB01234_MESH_D007819_1,0,3,InterPro:IPR001211,Phospholipase A2,GeneFamily,,False,False,,,
+pair-037,DB01234_MESH_D007819_1,0,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-038,DB00438_MESH_D004716_1,0,1,Pfam:PF00905,Penicillin binding protein transpeptidase domain,GeneFamily,,False,False,,,
+pair-038,DB00438_MESH_D004716_1,0,2,GO:0009252,peptidoglycan biosynthetic process,BiologicalProcess,GO:0009252,False,True,False,,
+pair-038,DB00438_MESH_D004716_1,0,3,GO:0009273,peptidoglycan-based cell wall biogenesis,BiologicalProcess,GO:0009273,False,True,False,,
+pair-038,DB00438_MESH_D004716_1,0,4,taxonomy:813,Chlamydia trachomatis,OrganismTaxon,NCBITaxon:813,False,True,False,,
+pair-039,DB01165_MESH_D018784_1,0,1,InterPro:IPR013759,"DNA topoisomerase, type IIA, subunit B, C-terminal",GeneFamily,,False,False,,,
+pair-039,DB01165_MESH_D018784_1,0,2,GO:0006265,DNA topological change,BiologicalProcess,GO:0006265,False,True,False,,
+pair-039,DB01165_MESH_D018784_1,0,3,taxonomy:562,Escherichia coli,OrganismTaxon,NCBITaxon:562,False,True,False,,
+pair-040,DB00252_MESH_D012640_1,0,1,InterPro:IPR001696,"Voltage gated sodium channel, alpha subunit",GeneFamily,,False,False,,,
+pair-040,DB00252_MESH_D012640_1,0,2,GO:0098870,action potential propagation,BiologicalProcess,GO:0098870,False,True,False,,
+pair-041,DB00254_MESH_D011019_1,0,1,MESH:D012336,"RNA, Ribosomal, 16S",ChemicalSubstance,MESH:D012336,True,True,False,,
+pair-041,DB00254_MESH_D011019_1,0,2,GO:0015935,small ribosomal subunit,CellularComponent,GO:0015935,True,True,False,,
+pair-041,DB00254_MESH_D011019_1,0,3,GO:0006412,translation,BiologicalProcess,GO:0006412,True,True,False,,
+pair-041,DB00254_MESH_D011019_1,0,4,taxonomy:2104,Mycoplasma pneumoniae,OrganismTaxon,NCBITaxon:2104,True,True,True,293,p_1820
+pair-042,DB14655_MESH_D001943_2,0,1,UniProt:P10275,Androgen receptor,Protein,NCBIGene:367,True,True,True,2,p_1224
+pair-042,DB14655_MESH_D001943_2,0,2,GO:0030520,Intracellular estrogen receptor signaling pathway,BiologicalProcess,GO:0030520,True,True,True,481,p_1577
+pair-042,DB14655_MESH_D001943_2,0,3,GO:0008283,Cell population proliferation,BiologicalProcess,GO:0008283,True,True,False,,
+pair-043,DB00266_MESH_D009203_1,0,1,UniProt:Q9BQB6,Vitamin K epoxide reductase complex subunit 1,Protein,NCBIGene:79001,True,True,True,9,p_3972
+pair-043,DB00266_MESH_D009203_1,0,2,GO:0042373,Vitamin K metabolic process,BiologicalProcess,GO:0042373,True,True,False,,
+pair-043,DB00266_MESH_D009203_1,0,3,MESH:D014812,vitamin k,ChemicalSubstance,CHEBI:28384,True,True,False,,
+pair-043,DB00266_MESH_D009203_1,0,4,GO:0072378,"blood coagulation, fibrin clot formation",BiologicalProcess,GO:0072378,True,True,False,,
+pair-043,DB00266_MESH_D009203_1,0,5,UBERON:0010210,Blood clot,GrossAnatomicalStructure,UBERON:0010210,True,True,False,,
+pair-044,DB01607_MESH_D011023_1,0,1,InterPro:IPR001460,"Penicillin-binding protein, transpeptidase",GeneFamily,,False,False,,,
+pair-044,DB01607_MESH_D011023_1,0,2,GO:0009252,peptidoglycan biosynthetic process,BiologicalProcess,GO:0009252,False,True,False,,
+pair-044,DB01607_MESH_D011023_1,0,3,GO:0009273,peptidoglycan-based cell wall biogenesis,BiologicalProcess,GO:0009273,False,True,False,,
+pair-044,DB01607_MESH_D011023_1,0,4,taxonomy:1280,Staphylococcus aureus,OrganismTaxon,NCBITaxon:1280,False,True,False,,
+pair-045,DB00620_MESH_D006689_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_606
+pair-045,DB00620_MESH_D006689_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,9,p_6805
+pair-045,DB00620_MESH_D006689_1,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,True,5,p_7904
+pair-045,DB00620_MESH_D006689_1,0,4,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,0,6,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_606
+pair-045,DB00620_MESH_D006689_1,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,9,p_6805
+pair-045,DB00620_MESH_D006689_1,1,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,True,5,p_7904
+pair-045,DB00620_MESH_D006689_1,1,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,1,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,1,6,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_606
+pair-045,DB00620_MESH_D006689_1,2,2,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,2,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,2,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,2,5,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_606
+pair-045,DB00620_MESH_D006689_1,3,2,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,3,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,3,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-045,DB00620_MESH_D006689_1,3,5,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_4559
+pair-046,DB00959_MESH_D012628_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,79,p_2014
+pair-046,DB00959_MESH_D012628_1,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,0,4,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,0,6,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_4559
+pair-046,DB00959_MESH_D012628_1,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,79,p_2014
+pair-046,DB00959_MESH_D012628_1,1,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,1,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,1,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,1,6,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_4559
+pair-046,DB00959_MESH_D012628_1,2,2,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,2,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,2,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,2,5,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,4,p_4559
+pair-046,DB00959_MESH_D012628_1,3,2,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,True,280,p_10820
+pair-046,DB00959_MESH_D012628_1,3,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,3,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-046,DB00959_MESH_D012628_1,3,5,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-047,DB01206_MESH_D006689_1,0,1,MESH:D004247,DNA,ChemicalSubstance,CHEBI:16991,True,True,False,,
+pair-047,DB01206_MESH_D006689_1,0,2,GO:0006260,DNA replication,BiologicalProcess,GO:0006260,True,True,False,,
+pair-047,DB01206_MESH_D006689_1,0,3,HP:0031377,Abnormal cell proliferation,PhenotypicFeature,HP:0031377,True,True,False,,
+pair-048,DB00547_MESH_D011538_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_614
+pair-048,DB00547_MESH_D011538_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,19,p_594
+pair-048,DB00547_MESH_D011538_1,0,3,reactome:R-HSA-2162123,Prostaglandin Synthesis,Pathway,REACT:R-HSA-2162123,True,True,False,,
+pair-048,DB00547_MESH_D011538_1,0,4,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-048,DB00547_MESH_D011538_1,0,5,HP:0000989,Skin itching,PhenotypicFeature,HP:0000989,True,True,False,,
+pair-049,DB00153_MESH_D014808_1,0,1,CHEBI:86320,"1α,25-dihydroxyvitamin D2",ChemicalSubstance,CHEBI:86320,True,True,False,,
+pair-049,DB00153_MESH_D014808_1,0,2,UniProt:P11473,Vitamin D3 receptor,Protein,NCBIGene:7421,True,True,True,9,p_9570
+pair-049,DB00153_MESH_D014808_1,0,3,GO:0070561,vitamin D receptor signaling pathway,BiologicalProcess,GO:0070561,True,True,False,,
+pair-050,DB01137_MESH_D011023_1,0,1,InterPro:IPR035516,"DNA gyrase/topoisomerase IV, subunit A, C-terminal",GeneFamily,,False,False,,,
+pair-050,DB01137_MESH_D011023_1,0,2,GO:0006260,Bacterial DNA replication,BiologicalProcess,GO:0006260,False,True,False,,
+pair-050,DB01137_MESH_D011023_1,0,3,taxonomy:1280,Staphylococcus aureus,OrganismTaxon,NCBITaxon:1280,False,True,False,,
+pair-050,DB01137_MESH_D011023_1,1,1,InterPro:IPR013760,"DNA topoisomerase, type IIA-like domain superfamily",GeneFamily,,False,False,,,
+pair-050,DB01137_MESH_D011023_1,1,2,GO:0006260,Bacterial DNA replication,BiologicalProcess,GO:0006260,False,True,False,,
+pair-050,DB01137_MESH_D011023_1,1,3,taxonomy:1280,Staphylococcus aureus,OrganismTaxon,NCBITaxon:1280,False,True,False,,
+pair-051,DB00608_MESH_D016778_1,0,1,MESH:D006418,Heme,ChemicalSubstance,CHEBI:30413,True,True,True,290,p_11015
+pair-051,DB00608_MESH_D016778_1,0,2,taxonomy:5833,Plasmodium falciparum,OrganismTaxon,NCBITaxon:5833,True,True,True,104,p_3198
+pair-051,DB00608_MESH_D016778_1,1,1,CHEBI:36161,hematin,ChemicalSubstance,CHEBI:36161,True,True,True,39,p_10621
+pair-051,DB00608_MESH_D016778_1,1,2,taxonomy:5833,Plasmodium falciparum,OrganismTaxon,NCBITaxon:5833,True,True,True,104,p_3198
+pair-052,DB00578_MESH_D011472_1,0,1,InterPro:IPR001460,"Penicillin-binding protein, transpeptidase",GeneFamily,,False,False,,,
+pair-052,DB00578_MESH_D011472_1,0,2,GO:0009252,peptidoglycan biosynthetic process,BiologicalProcess,GO:0009252,False,True,False,,
+pair-052,DB00578_MESH_D011472_1,0,3,GO:0009273,peptidoglycan-based cell wall biogenesis,BiologicalProcess,GO:0009273,False,True,False,,
+pair-052,DB00578_MESH_D011472_1,0,4,taxonomy:2,Bacteria,OrganismTaxon,NCBITaxon:2,False,True,False,,
+pair-053,DB01430_MESH_D029424_1,0,1,UniProt:P05023,Sodium/potassium-transporting ATPase subunit alpha-1,Protein,NCBIGene:476,True,True,True,2,p_2444
+pair-053,DB01430_MESH_D029424_1,0,2,UBERON:0001629,carotid body,GrossAnatomicalStructure,UBERON:0001629,True,True,False,,
+pair-053,DB01430_MESH_D029424_1,0,3,GO:0003039,detection of reduced oxygen by carotid body chemoreceptor signaling,BiologicalProcess,GO:0003039,True,True,False,,
+pair-053,DB01430_MESH_D029424_1,0,4,GO:0007585,respiratory gaseous exchange by respiratory system,BiologicalProcess,GO:0007585,True,True,False,,
+pair-053,DB01430_MESH_D029424_1,1,1,UniProt:P05023,Sodium/potassium-transporting ATPase subunit alpha-1,Protein,NCBIGene:476,True,True,True,2,p_2444
+pair-053,DB01430_MESH_D029424_1,1,2,UBERON:0001629,carotid body,GrossAnatomicalStructure,UBERON:0001629,True,True,False,,
+pair-053,DB01430_MESH_D029424_1,1,3,GO:0003035,detection of increased carbon dioxide by carotid body chemoreceptor signaling,BiologicalProcess,GO:0003035,True,True,False,,
+pair-053,DB01430_MESH_D029424_1,1,4,GO:0007585,respiratory gaseous exchange by respiratory system,BiologicalProcess,GO:0007585,True,True,False,,
+pair-054,DB02659_MESH_D003248_1,0,1,GO:0030432,peristalsis,BiologicalProcess,GO:0030432,True,True,False,,
+pair-055,DB00624_MESH_D019584_1,0,1,UniProt:P10275,Androgen receptor,Protein,NCBIGene:367,True,True,False,,
+pair-055,DB00624_MESH_D019584_1,0,2,GO:0030521,Androgen receptor signaling pathway,BiologicalProcess,GO:0030521,True,True,False,,
+pair-057,DB06202_MESH_D015663_1,0,1,UniProt:P03372,Estrogen receptor alpha,Protein,NCBIGene:2099,False,True,True,3,p_838
+pair-057,DB06202_MESH_D015663_1,0,2,GO:0043627,Response to estrogen,BiologicalProcess,GO:0043627,False,True,False,,
+pair-057,DB06202_MESH_D015663_1,0,3,CL:0000092,Osteoclast,Cell,CL:0000092,False,True,False,,
+pair-057,DB06202_MESH_D015663_1,0,4,GO:0045453,Bone resorption,BiologicalProcess,,False,False,,,
+pair-057,DB06202_MESH_D015663_1,1,1,UniProt:P03372,Estrogen receptor alpha,Protein,NCBIGene:2099,True,True,True,3,p_838
+pair-057,DB06202_MESH_D015663_1,1,2,GO:0043627,Response to estrogen,BiologicalProcess,GO:0043627,True,True,False,,
+pair-057,DB06202_MESH_D015663_1,1,3,GO:0046849,Bone remodeling,BiologicalProcess,GO:0046849,True,True,False,,
+pair-057,DB06202_MESH_D015663_1,2,1,UniProt:Q92731,Estrogen receptor beta,Protein,NCBIGene:2100,False,True,True,5,p_524
+pair-057,DB06202_MESH_D015663_1,2,2,GO:0043627,Response to estrogen,BiologicalProcess,GO:0043627,False,True,False,,
+pair-057,DB06202_MESH_D015663_1,2,3,CL:0000092,Osteoclast,Cell,CL:0000092,False,True,False,,
+pair-057,DB06202_MESH_D015663_1,2,4,GO:0045453,Bone resorption,BiologicalProcess,,False,False,,,
+pair-057,DB06202_MESH_D015663_1,3,1,UniProt:Q92731,Estrogen receptor beta,Protein,NCBIGene:2100,True,True,True,5,p_524
+pair-057,DB06202_MESH_D015663_1,3,2,GO:0043627,Response to estrogen,BiologicalProcess,GO:0043627,True,True,False,,
+pair-057,DB06202_MESH_D015663_1,3,3,GO:0046849,Bone remodeling,BiologicalProcess,GO:0046849,True,True,False,,
+pair-058,DB02703_MESH_D000073605_1,0,1,UniProt:Q8KTC1,Elongation factor G,Protein,,False,False,,,
+pair-058,DB02703_MESH_D000073605_1,0,2,GO:0006412,translation,BiologicalProcess,GO:0006412,False,True,False,,
+pair-058,DB02703_MESH_D000073605_1,0,3,taxonomy:780,Rickettsia,OrganismTaxon,NCBITaxon:780,False,True,False,,
+pair-059,DB01234_MESH_D013966_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,False,True,False,,
+pair-059,DB01234_MESH_D013966_1,0,2,InterPro:IPR001464,Annexin,GeneFamily,,False,False,,,
+pair-059,DB01234_MESH_D013966_1,0,3,InterPro:IPR001211,Phospholipase A2,GeneFamily,,False,False,,,
+pair-059,DB01234_MESH_D013966_1,0,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-060,DB09345_MESH_D011538_1,0,1,InterPro:IPR001696,"Voltage gated sodium channel, alpha subunit",GeneFamily,,False,False,,,
+pair-060,DB09345_MESH_D011538_1,0,2,GO:0006814,sodium ion transport,BiologicalProcess,GO:0006814,False,True,False,,
+pair-060,DB09345_MESH_D011538_1,0,3,GO:0086010,membrane depolarization during action potential,BiologicalProcess,GO:0086010,False,True,False,,
+pair-060,DB09345_MESH_D011538_1,0,4,GO:0007600,sensory perception,BiologicalProcess,GO:0007600,False,True,False,,
+pair-060,DB09345_MESH_D011538_1,0,5,HP:0000989,Pruritus,PhenotypicFeature,HP:0000989,False,True,True,4,p_1113
+pair-061,DB00741_MESH_D004892_1,0,1,MESH:C021650,hydrocortisone acetate,ChemicalSubstance,CHEBI:17650,False,False,,,
+pair-061,DB00741_MESH_D004892_1,0,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,False,True,True,15,p_1511
+pair-061,DB00741_MESH_D004892_1,0,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,0,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,0,5,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,0,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,1,1,MESH:C021650,hydrocortisone acetate,ChemicalSubstance,CHEBI:17650,False,False,,,
+pair-061,DB00741_MESH_D004892_1,1,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,False,True,True,15,p_1511
+pair-061,DB00741_MESH_D004892_1,1,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,1,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,1,5,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,1,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,2,1,MESH:C021650,hydrocortisone acetate,ChemicalSubstance,CHEBI:17650,False,False,,,
+pair-061,DB00741_MESH_D004892_1,2,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,False,True,True,15,p_1511
+pair-061,DB00741_MESH_D004892_1,2,3,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,2,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,2,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,3,1,MESH:C021650,hydrocortisone acetate,ChemicalSubstance,CHEBI:17650,False,False,,,
+pair-061,DB00741_MESH_D004892_1,3,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,False,True,True,15,p_1511
+pair-061,DB00741_MESH_D004892_1,3,3,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,3,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,False,True,False,,
+pair-061,DB00741_MESH_D004892_1,3,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,False,True,False,,
+pair-062,DB09345_MESH_D014008_1,0,1,InterPro:IPR001696,"Voltage gated sodium channel, alpha subunit",GeneFamily,,False,False,,,
+pair-062,DB09345_MESH_D014008_1,0,2,GO:0006814,sodium ion transport,BiologicalProcess,GO:0006814,False,True,False,,
+pair-062,DB09345_MESH_D014008_1,0,3,GO:0086010,membrane depolarization during action potential,BiologicalProcess,GO:0086010,False,True,False,,
+pair-062,DB09345_MESH_D014008_1,0,4,GO:0007600,sensory perception,BiologicalProcess,GO:0007600,False,True,False,,
+pair-062,DB09345_MESH_D014008_1,0,5,HP:0030900,Pruritus on foot,PhenotypicFeature,HP:0030900,False,True,False,,
+pair-063,DB00053_MESH_D005776_1,0,1,UniProt:P04062,Lysosomal acid glucosylceramidase,Protein,NCBIGene:2629,False,False,,,
+pair-063,DB00053_MESH_D005776_1,0,2,MESH:D005963,Glucosylceramides,ChemicalSubstance,CHEBI:36500,False,True,True,110,p_636
+pair-064,DB00315_MESH_D008881_1,0,1,UniProt:P28221,5-hydroxytryptamine receptor 1D,Protein,NCBIGene:3352,True,True,True,33,p_1383
+pair-064,DB00315_MESH_D008881_1,0,2,GO:0150076,neuroinflammatory response,BiologicalProcess,GO:0150076,True,True,False,,
+pair-064,DB00315_MESH_D008881_1,1,1,UniProt:P28222,5-hydroxytryptamine receptor 1B,Protein,NCBIGene:3351,True,True,True,19,p_4912
+pair-064,DB00315_MESH_D008881_1,1,2,GO:0042310,vasoconstriction,BiologicalProcess,GO:0042310,True,True,False,,
+pair-064,DB00315_MESH_D008881_1,2,1,UniProt:P30939,5-hydroxytryptamine receptor 1F,Protein,NCBIGene:3355,True,True,True,39,p_786
+pair-064,DB00315_MESH_D008881_1,2,2,GO:0150076,neuroinflammatory response,BiologicalProcess,GO:0150076,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_882
+pair-065,DB01260_MESH_D011538_1,0,2,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,True,69,p_706
+pair-065,DB01260_MESH_D011538_1,0,3,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,0,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,0,5,HP:0000989,Pruritus,PhenotypicFeature,HP:0000989,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,0,6,UBERON:0001245,anus,GrossAnatomicalStructure,UBERON:0001245,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,2,p_882
+pair-065,DB01260_MESH_D011538_1,1,2,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,True,69,p_706
+pair-065,DB01260_MESH_D011538_1,1,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,1,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,1,5,HP:0000989,Pruritus,PhenotypicFeature,HP:0000989,True,True,False,,
+pair-065,DB01260_MESH_D011538_1,1,6,UBERON:0001245,anus,GrossAnatomicalStructure,UBERON:0001245,True,True,False,,
+pair-066,DB00603_MESH_D019584_1,0,1,UniProt:P06401,Progesterone receptor,Protein,NCBIGene:5241,True,True,True,24,p_6423
+pair-066,DB00603_MESH_D019584_1,0,2,GO:0050847,Progesterone receptor signaling pathway,BiologicalProcess,GO:0050847,True,True,False,,
+pair-066,DB00603_MESH_D019584_1,1,1,UniProt:P03372,Estrogen receptor,Protein,NCBIGene:2099,True,True,True,67,p_6672
+pair-066,DB00603_MESH_D019584_1,1,2,GO:0030520,Intracellular estrogen receptor signaling pathway,BiologicalProcess,GO:0030520,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,0,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,0,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,6,p_6902
+pair-067,DB00635_MESH_D012871_1,0,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,305,p_5468
+pair-067,DB00635_MESH_D012871_1,0,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,0,5,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,0,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,0,7,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,1,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,1,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,6,p_6902
+pair-067,DB00635_MESH_D012871_1,1,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,305,p_5468
+pair-067,DB00635_MESH_D012871_1,1,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,1,5,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,1,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,1,7,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,2,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,2,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,6,p_6902
+pair-067,DB00635_MESH_D012871_1,2,3,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,2,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,2,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,2,6,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,3,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,3,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,6,p_6902
+pair-067,DB00635_MESH_D012871_1,3,3,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,3,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,3,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-067,DB00635_MESH_D012871_1,3,6,HP:0011123,Inflammatory abnormality of the skin,PhenotypicFeature,MONDO:0002406,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,46,p_5372
+pair-068,DB00741_MESH_D014008_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,67,p_10132
+pair-068,DB00741_MESH_D014008_1,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,0,4,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,0,6,HP:0000989,Pruritus,PhenotypicFeature,HP:0000989,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,46,p_5372
+pair-068,DB00741_MESH_D014008_1,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,67,p_10132
+pair-068,DB00741_MESH_D014008_1,1,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,1,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,True,289,p_4769
+pair-068,DB00741_MESH_D014008_1,1,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,1,6,HP:0000989,Pruritus,PhenotypicFeature,HP:0000989,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,46,p_5372
+pair-068,DB00741_MESH_D014008_1,2,2,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,2,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,True,289,p_4769
+pair-068,DB00741_MESH_D014008_1,2,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,2,5,HP:0000989,Pruritus,PhenotypicFeature,HP:0000989,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,46,p_5372
+pair-068,DB00741_MESH_D014008_1,3,2,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,3,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,True,289,p_4769
+pair-068,DB00741_MESH_D014008_1,3,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-068,DB00741_MESH_D014008_1,3,5,HP:0000989,Pruritus,PhenotypicFeature,HP:0000989,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,0,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,11,p_1611
+pair-069,DB00959_MESH_D011657_1,0,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,206,p_11415
+pair-069,DB00959_MESH_D011657_1,0,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,True,137,p_6087
+pair-069,DB00959_MESH_D011657_1,0,4,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,0,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,0,6,GO:0048245,eosinophil chemotaxis,BiologicalProcess,GO:0048245,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,1,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,11,p_1611
+pair-069,DB00959_MESH_D011657_1,1,2,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,206,p_11415
+pair-069,DB00959_MESH_D011657_1,1,3,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,True,137,p_6087
+pair-069,DB00959_MESH_D011657_1,1,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,1,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,1,6,GO:0048245,eosinophil chemotaxis,BiologicalProcess,GO:0048245,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,2,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,11,p_1611
+pair-069,DB00959_MESH_D011657_1,2,2,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,2,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,2,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,2,5,GO:0048245,eosinophil chemotaxis,BiologicalProcess,GO:0048245,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,3,1,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,11,p_1611
+pair-069,DB00959_MESH_D011657_1,3,2,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,3,3,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,3,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-069,DB00959_MESH_D011657_1,3,5,GO:0048245,eosinophil chemotaxis,BiologicalProcess,GO:0048245,True,True,False,,
+pair-070,DB02266_MESH_D010146_1,0,1,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-070,DB02266_MESH_D010146_1,0,2,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-070,DB02266_MESH_D010146_1,0,3,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,True,45,p_2552
+pair-070,DB02266_MESH_D010146_1,0,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-070,DB02266_MESH_D010146_1,1,1,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,True,7,p_3382
+pair-070,DB02266_MESH_D010146_1,1,2,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-070,DB02266_MESH_D010146_1,1,3,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,True,45,p_2552
+pair-070,DB02266_MESH_D010146_1,1,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-071,DB00559_MESH_D006976_1,0,1,UniProt:P25101,Endothelin-1 receptor,Protein,NCBIGene:1909,True,True,False,,
+pair-071,DB00559_MESH_D006976_1,0,2,GO:0042310,Vasoconstriction,BiologicalProcess,GO:0042310,True,True,False,,
+pair-071,DB00559_MESH_D006976_1,1,1,UniProt:P24530,Endothelin receptor type B,Protein,NCBIGene:1910,True,True,False,,
+pair-071,DB00559_MESH_D006976_1,1,2,GO:0042310,Vasoconstriction,BiologicalProcess,GO:0042310,True,True,False,,
+pair-072,DB01165_MESH_D011023_1,0,1,InterPro:IPR013759,"DNA topoisomerase, type IIA, subunit B, C-terminal",GeneFamily,,False,False,,,
+pair-072,DB01165_MESH_D011023_1,0,2,GO:0006265,DNA topological change,BiologicalProcess,GO:0006265,False,True,False,,
+pair-072,DB01165_MESH_D011023_1,0,3,taxonomy:1280,Staphylococcus aureus,OrganismTaxon,NCBITaxon:1280,False,True,False,,
+pair-073,DB00684_MESH_D013203_1,0,1,MESH:D012336,"RNA, Ribosomal, 16S",ChemicalSubstance,MESH:D012336,True,True,False,,
+pair-073,DB00684_MESH_D013203_1,0,2,GO:0005840,ribosome,CellularComponent,GO:0005840,True,True,False,,
+pair-073,DB00684_MESH_D013203_1,0,3,GO:0006412,translation,BiologicalProcess,GO:0006412,True,True,False,,
+pair-073,DB00684_MESH_D013203_1,0,4,taxonomy:1279,Staphylococcus,OrganismTaxon,NCBITaxon:1279,True,True,False,,
+pair-073,DB00684_MESH_D013203_1,1,1,MESH:D012338,"RNA, Ribosomal, 23S",ChemicalSubstance,MESH:D012338,True,True,False,,
+pair-073,DB00684_MESH_D013203_1,1,2,GO:0005840,ribosome,CellularComponent,GO:0005840,True,True,False,,
+pair-073,DB00684_MESH_D013203_1,1,3,GO:0006412,translation,BiologicalProcess,GO:0006412,True,True,False,,
+pair-073,DB00684_MESH_D013203_1,1,4,taxonomy:1279,Staphylococcus,OrganismTaxon,NCBITaxon:1279,True,True,False,,
+pair-074,DB09043_MESH_D003924_1,0,1,UniProt:P43220,Glucagon-like peptide 1 receptor,Protein,NCBIGene:2740,False,False,,,
+pair-074,DB09043_MESH_D003924_1,0,2,CHEBI:80270,Glucagon-like peptide 1,ChemicalSubstance,CHEBI:80270,False,False,,,
+pair-074,DB09043_MESH_D003924_1,0,3,GO:0030073,Insulin secretion,BiologicalProcess,GO:0030073,False,False,,,
+pair-074,DB09043_MESH_D003924_1,0,4,HP:0003074,Hyperglycemia,PhenotypicFeature,MONDO:0002909,False,False,,,
+pair-074,DB09043_MESH_D003924_1,1,1,UniProt:P43220,Glucagon-like peptide 1 receptor,Protein,NCBIGene:2740,False,False,,,
+pair-074,DB09043_MESH_D003924_1,1,2,CHEBI:80270,Glucagon-like peptide 1,ChemicalSubstance,CHEBI:80270,False,False,,,
+pair-074,DB09043_MESH_D003924_1,1,3,GO:0070091,Glucagon secretion,BiologicalProcess,GO:0070091,False,False,,,
+pair-074,DB09043_MESH_D003924_1,1,4,HP:0003074,Hyperglycemia,PhenotypicFeature,MONDO:0002909,False,False,,,
+pair-075,DB01272_MESH_D006009_1,0,1,UniProt:P20645,Cation-dependent mannose-6-phosphate receptor,Protein,NCBIGene:4074,True,True,False,,
+pair-075,DB01272_MESH_D006009_1,0,2,GO:0007041,lysosomal transport,BiologicalProcess,GO:0007041,True,True,False,,
+pair-075,DB01272_MESH_D006009_1,0,3,GO:0005764,lysosome,CellularComponent,GO:0005764,True,True,False,,
+pair-075,DB01272_MESH_D006009_1,0,4,GO:0004558,"alpha-1,4-glucosidase activity",MolecularActivity,GO:0004558,True,True,False,,
+pair-075,DB01272_MESH_D006009_1,0,5,MESH:D006003,glycogen,ChemicalSubstance,CHEBI:28087,True,True,True,7,p_138
+pair-076,DB00874_MESH_D065631_1,0,1,MESH:D005100,Expectorants,ChemicalSubstance,CHEBI:77035,True,True,False,,
+pair-076,DB00874_MESH_D065631_1,0,2,UBERON:0016553,Respiratory system mucus,GrossAnatomicalStructure,UBERON:0016553,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,0,1,UniProt:P62937,Peptidyl-prolyl cis-trans isomerase A,Protein,NCBIGene:5478,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,0,2,GO:0005955,Calcineurin complex,CellularComponent,GO:0005955,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,0,3,GO:0070884,calcineurin-NFAT signaling cascade,BiologicalProcess,GO:0070884,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,0,4,GO:0032623,Interleukin-2 production,BiologicalProcess,GO:0032623,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,0,5,GO:0042098,T cell proliferation,BiologicalProcess,GO:0042098,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,0,6,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,1,1,UniProt:P62937,Peptidyl-prolyl cis-trans isomerase A,Protein,NCBIGene:5478,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,1,2,GO:0005955,Calcineurin complex,CellularComponent,GO:0005955,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,1,3,GO:0070884,calcineurin-NFAT signaling cascade,BiologicalProcess,GO:0070884,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,1,4,GO:0032623,Interleukin-2 production,BiologicalProcess,GO:0032623,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,1,5,GO:0042110,T cell activation,BiologicalProcess,GO:0042110,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,1,6,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,2,1,UniProt:P62937,Peptidyl-prolyl cis-trans isomerase A,Protein,NCBIGene:5478,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,2,2,GO:0005955,Calcineurin complex,CellularComponent,GO:0005955,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,2,3,GO:0070884,calcineurin-NFAT signaling cascade,BiologicalProcess,GO:0070884,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,2,4,GO:0032623,Interleukin-2 production,BiologicalProcess,GO:0032623,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,2,5,GO:0042098,T cell proliferation,BiologicalProcess,GO:0042098,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,2,6,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,3,1,UniProt:P62937,Peptidyl-prolyl cis-trans isomerase A,Protein,NCBIGene:5478,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,3,2,GO:0005955,Calcineurin complex,CellularComponent,GO:0005955,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,3,3,GO:0070884,calcineurin-NFAT signaling cascade,BiologicalProcess,GO:0070884,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,3,4,GO:0032623,Interleukin-2 production,BiologicalProcess,GO:0032623,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,3,5,GO:0042110,T cell activation,BiologicalProcess,GO:0042110,True,True,False,,
+pair-077,DB00091_MESH_D001172_1,3,6,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-078,DB09098_MESH_D004393_1,0,1,UniProt:P10912,Growth hormone receptor,Protein,NCBIGene:2690,True,True,True,375,p_58
+pair-078,DB09098_MESH_D004393_1,0,2,GO:0060396,Growth hormone receptor signaling pathway,BiologicalProcess,GO:0060396,True,True,True,4,p_137
+pair-078,DB09098_MESH_D004393_1,0,3,UniProt:P05019,Insulin-like growth factor I,Protein,NCBIGene:3479,True,True,True,1,p_507
+pair-078,DB09098_MESH_D004393_1,0,4,GO:0035264,Multicellular organism growth,BiologicalProcess,GO:0035264,True,True,False,,
+pair-079,DB00446_MESH_D001907_1,0,1,InterPro:IPR000114,Ribosomal protein L16,GeneFamily,,False,False,,,
+pair-079,DB00446_MESH_D001907_1,0,2,GO:0006412,translation,BiologicalProcess,GO:0006412,False,True,False,,
+pair-079,DB00446_MESH_D001907_1,0,3,taxonomy:781,Rickettsia conorii,OrganismTaxon,NCBITaxon:781,False,True,False,,
+pair-080,DB00635_MESH_D008224_1,0,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,98,p_1487
+pair-080,DB00635_MESH_D008224_1,0,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,37,p_9322
+pair-080,DB00635_MESH_D008224_1,0,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,64,p_4267
+pair-080,DB00635_MESH_D008224_1,0,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,0,5,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,0,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,0,7,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,True,50,p_11074
+pair-080,DB00635_MESH_D008224_1,1,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,98,p_1487
+pair-080,DB00635_MESH_D008224_1,1,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,37,p_9322
+pair-080,DB00635_MESH_D008224_1,1,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,64,p_4267
+pair-080,DB00635_MESH_D008224_1,1,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,1,5,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,1,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,1,7,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,True,50,p_11074
+pair-080,DB00635_MESH_D008224_1,2,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,98,p_1487
+pair-080,DB00635_MESH_D008224_1,2,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,37,p_9322
+pair-080,DB00635_MESH_D008224_1,2,3,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,2,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,2,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,2,6,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,True,50,p_11074
+pair-080,DB00635_MESH_D008224_1,3,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,98,p_1487
+pair-080,DB00635_MESH_D008224_1,3,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,37,p_9322
+pair-080,DB00635_MESH_D008224_1,3,3,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,3,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,3,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-080,DB00635_MESH_D008224_1,3,6,HP:0002665,Lymphoma,PhenotypicFeature,MONDO:0005062,True,True,True,50,p_11074
+pair-081,DB00624_MESH_D005058_1,0,1,UniProt:P10275,Androgen receptor,Protein,NCBIGene:367,True,True,False,,
+pair-081,DB00624_MESH_D005058_1,0,2,GO:0030521,Androgen receptor signaling pathway,BiologicalProcess,GO:0030521,True,True,False,,
+pair-081,DB00624_MESH_D005058_1,0,3,GO:0003006,Developmental process involved in reproduction,BiologicalProcess,GO:0003006,True,True,False,,
+pair-082,DB00056_MESH_D015470_3,0,1,MESH:D000080084,Calicheamicins,ChemicalSubstance,,False,False,,,
+pair-082,DB00056_MESH_D015470_3,0,2,GO:0033028,Myeloid cell apoptotic process,BiologicalProcess,GO:0033028,False,True,False,,
+pair-082,DB00056_MESH_D015470_3,1,1,UniProt:P20138,Myeloid cell surface antigen CD33,Protein,NCBIGene:945,True,True,False,,
+pair-082,DB00056_MESH_D015470_3,1,2,CL:0000763,Myeloid cell,Cell,CL:0000763,True,True,False,,
+pair-083,DB00977_MESH_D065446_1,0,1,UniProt:P03372,Estrogen receptor alpha,Protein,NCBIGene:2099,True,True,False,,
+pair-083,DB00977_MESH_D065446_1,0,2,GO:0043627,Response to estrogen,BiologicalProcess,GO:0043627,True,True,False,,
+pair-083,DB00977_MESH_D065446_1,0,3,MESH:D012701,Serotonin,ChemicalSubstance,CHEBI:28790,True,True,True,376,p_8115
+pair-083,DB00977_MESH_D065446_1,0,4,MESH:D019964,Mood Disorders,Disease,MONDO:0005371,True,True,False,,
+pair-084,DB00747_MESH_D043183_1,0,1,UniProt:P20309,Muscarinic acetylcholine receptor M3,Protein,NCBIGene:1131,True,True,True,115,p_4372
+pair-084,DB00747_MESH_D043183_1,0,2,GO:1905144,Response to acetylcholine,BiologicalProcess,GO:1905144,True,True,False,,
+pair-084,DB00747_MESH_D043183_1,0,3,GO:0120054,Intestinal motility,BiologicalProcess,GO:0120054,True,True,False,,
+pair-084,DB00747_MESH_D043183_1,1,1,UniProt:P20309,Muscarinic acetylcholine receptor M3,Protein,NCBIGene:1131,True,True,True,115,p_4372
+pair-084,DB00747_MESH_D043183_1,1,2,GO:1905144,Response to acetylcholine,BiologicalProcess,GO:1905144,True,True,False,,
+pair-084,DB00747_MESH_D043183_1,1,3,GO:0030421,Defecation,BiologicalProcess,GO:0030421,True,True,False,,
+pair-085,DB06767_MESH_D003371_1,0,1,UBERON:0000410,bronchial mucosa,GrossAnatomicalStructure,UBERON:0000410,True,True,False,,
+pair-085,DB06767_MESH_D003371_1,0,2,GO:0070254,Mucus secretion,BiologicalProcess,GO:0070254,True,True,False,,
+pair-085,DB06767_MESH_D003371_1,0,3,HP:0031245,Productive cough,PhenotypicFeature,HP:0031245,True,True,False,,
+pair-086,DB06168_MESH_D010505_1,0,1,UniProt:P01584,Interleukin-1 beta,Protein,NCBIGene:3553,True,True,True,4,p_2075
+pair-086,DB06168_MESH_D010505_1,0,2,HP:0001945,Fever,PhenotypicFeature,HP:0001945,True,True,True,288,p_9661
+pair-086,DB06168_MESH_D010505_1,1,1,UniProt:P01584,Interleukin-1 beta,Protein,NCBIGene:3553,True,True,True,4,p_2075
+pair-086,DB06168_MESH_D010505_1,1,2,GO:0006954,Inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-086,DB06168_MESH_D010505_1,1,3,HP:0005059,Arthralgia/arthritis,PhenotypicFeature,HP:0005059,True,True,False,,
+pair-087,DB00319_MESH_D018784_1,0,1,Pfam:PF00905,Penicillin binding protein transpeptidase domain,GeneFamily,,False,False,,,
+pair-087,DB00319_MESH_D018784_1,0,2,GO:0009252,peptidoglycan biosynthetic process,BiologicalProcess,GO:0009252,False,True,False,,
+pair-087,DB00319_MESH_D018784_1,0,3,GO:0009273,peptidoglycan-based cell wall biogenesis,BiologicalProcess,GO:0009273,False,True,False,,
+pair-087,DB00319_MESH_D018784_1,0,4,taxonomy:562,Escherichia coli,OrganismTaxon,NCBITaxon:562,False,True,False,,
+pair-088,DB00851_MESH_D006689_1,0,1,MESH:D004247,DNA,ChemicalSubstance,CHEBI:16991,True,True,False,,
+pair-088,DB00851_MESH_D006689_1,0,2,GO:0006260,DNA replication,BiologicalProcess,GO:0006260,True,True,False,,
+pair-088,DB00851_MESH_D006689_1,0,3,CL:0000542,Lymphocyte,Cell,CL:0000542,True,True,False,,
+pair-088,DB00851_MESH_D006689_1,1,1,MESH:D004247,DNA,ChemicalSubstance,CHEBI:16991,True,True,False,,
+pair-088,DB00851_MESH_D006689_1,1,2,GO:0006351,"Transcription, DNA-templated",BiologicalProcess,GO:0006351,True,True,False,,
+pair-088,DB00851_MESH_D006689_1,1,3,CL:0000542,Lymphocyte,Cell,CL:0000542,True,True,False,,
+pair-089,DB00541_MESH_D009396_1,0,1,UniProt:P07437,Tubulin beta chain,Protein,NCBIGene:203068,True,True,False,,
+pair-089,DB00541_MESH_D009396_1,0,2,GO:1902850,Microtubule cytoskeleton organization involved in mitosis,BiologicalProcess,GO:1902850,True,True,False,,
+pair-089,DB00541_MESH_D009396_1,0,3,GO:0140014,Mitotic nuclear division,BiologicalProcess,GO:0140014,True,True,False,,
+pair-089,DB00541_MESH_D009396_1,0,4,GO:0008283,Cell population proliferation,BiologicalProcess,GO:0008283,True,True,False,,
+pair-090,DB00691_MESH_D006973_1,0,1,MESH:C059506,moexiprilat,ChemicalSubstance,UNII:H3753190JS,True,True,False,,
+pair-090,DB00691_MESH_D006973_1,0,2,UniProt:P12821,Angiotensin-converting enzyme,Protein,NCBIGene:1636,True,True,True,3,p_239
+pair-090,DB00691_MESH_D006973_1,0,3,GO:0042310,vasoconstriction,BiologicalProcess,GO:0042310,True,True,False,,
+pair-090,DB00691_MESH_D006973_1,0,4,GO:0045777,positive regulation of blood pressure,BiologicalProcess,GO:0045777,True,True,False,,
+pair-090,DB00691_MESH_D006973_1,1,1,MESH:C059506,moexiprilat,ChemicalSubstance,UNII:H3753190JS,True,True,False,,
+pair-090,DB00691_MESH_D006973_1,1,2,UniProt:P12821,Angiotensin-converting enzyme,Protein,NCBIGene:1636,True,True,True,3,p_239
+pair-090,DB00691_MESH_D006973_1,1,3,GO:0035932,aldosterone secretion,BiologicalProcess,GO:0035932,True,True,False,,
+pair-090,DB00691_MESH_D006973_1,1,4,GO:0045777,positive regulation of blood pressure,BiologicalProcess,GO:0045777,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,0,1,UniProt:P05093,"Steroid 17-alpha-hydroxylase/17,20 lyase",Protein,NCBIGene:1586,True,True,True,411,p_1500
+pair-091,DB05812_MESH_D011471_1,0,2,GO:0006702,androgen biosynthetic process,BiologicalProcess,GO:0006702,True,True,True,20,p_1637
+pair-091,DB05812_MESH_D011471_1,0,3,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,1,1,UniProt:P05093,"Steroid 17-alpha-hydroxylase/17,20 lyase",Protein,NCBIGene:1586,True,True,True,411,p_1500
+pair-091,DB05812_MESH_D011471_1,1,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,1,3,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,2,1,UniProt:P26439,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 2,Protein,NCBIGene:3284,True,True,True,15,p_1237
+pair-091,DB05812_MESH_D011471_1,2,2,GO:0006702,androgen biosynthetic process,BiologicalProcess,GO:0006702,True,True,True,20,p_1637
+pair-091,DB05812_MESH_D011471_1,2,3,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,3,1,UniProt:P26439,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 2,Protein,NCBIGene:3284,True,True,True,15,p_1237
+pair-091,DB05812_MESH_D011471_1,3,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,3,3,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,4,1,UniProt:P14060,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 1,Protein,NCBIGene:3283,True,True,True,145,p_10485
+pair-091,DB05812_MESH_D011471_1,4,2,GO:0006702,androgen biosynthetic process,BiologicalProcess,GO:0006702,True,True,True,20,p_1637
+pair-091,DB05812_MESH_D011471_1,4,3,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,5,1,UniProt:P14060,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 1,Protein,NCBIGene:3283,True,True,True,145,p_10485
+pair-091,DB05812_MESH_D011471_1,5,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_1,5,3,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,0,1,UniProt:P15538,"Cytochrome P450 11B1, mitochondrial",Protein,NCBIGene:1584,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,0,2,GO:0008203,cholesterol metabolic process,BiologicalProcess,GO:0008203,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,0,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_2,0,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,1,1,UniProt:P08686,Steroid 21-hydroxylase,Protein,NCBIGene:1589,True,True,True,277,p_1362
+pair-091,DB05812_MESH_D011471_2,1,2,GO:0008203,cholesterol metabolic process,BiologicalProcess,GO:0008203,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,1,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_2,1,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,2,1,UniProt:P05177,Cytochrome P450 1A2,Protein,NCBIGene:1544,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,2,2,GO:0008203,cholesterol metabolic process,BiologicalProcess,GO:0008203,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,2,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_2,2,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,3,1,UniProt:P11712,Cytochrome P450 2C9,Protein,NCBIGene:1559,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,3,2,GO:0008203,cholesterol metabolic process,BiologicalProcess,GO:0008203,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,3,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_2,3,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,4,1,UniProt:P08684,Cytochrome P450 3A4,Protein,NCBIGene:1576,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,4,2,GO:0008203,cholesterol metabolic process,BiologicalProcess,GO:0008203,True,True,False,,
+pair-091,DB05812_MESH_D011471_2,4,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_2,4,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,0,1,UniProt:P15538,"Cytochrome P450 11B1, mitochondrial",Protein,NCBIGene:1584,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,0,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,0,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_3,0,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,1,1,UniProt:P08686,Steroid 21-hydroxylase,Protein,NCBIGene:1589,True,True,True,277,p_1362
+pair-091,DB05812_MESH_D011471_3,1,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,1,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_3,1,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,2,1,UniProt:P05177,Cytochrome P450 1A2,Protein,NCBIGene:1544,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,2,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,2,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_3,2,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,3,1,UniProt:P11712,Cytochrome P450 2C9,Protein,NCBIGene:1559,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,3,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,3,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_3,3,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,4,1,UniProt:P08684,Cytochrome P450 3A4,Protein,NCBIGene:1576,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,4,2,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,True,True,False,,
+pair-091,DB05812_MESH_D011471_3,4,3,GO:0061370,testosterone biosynthetic process,BiologicalProcess,GO:0061370,True,True,True,108,p_2747
+pair-091,DB05812_MESH_D011471_3,4,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,True,True,False,,
+pair-091,DB05812_MESH_D011471_4,0,1,UniProt:P10275,Androgen receptor,Protein,NCBIGene:367,True,True,True,45,p_429
+pair-091,DB05812_MESH_D011471_4,0,2,GO:0060767,epithelial cell proliferation involved in prostate gland development,BiologicalProcess,GO:0060767,True,True,False,,
+pair-091,DB05812_MESH_D011471_5,0,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_5,0,2,UniProt:P05093,"Steroid 17-alpha-hydroxylase/17,20 lyase",Protein,NCBIGene:1586,False,True,True,411,p_1500
+pair-091,DB05812_MESH_D011471_5,0,3,GO:0006702,androgen biosynthetic process,BiologicalProcess,GO:0006702,False,True,True,20,p_1637
+pair-091,DB05812_MESH_D011471_5,0,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,1,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_5,1,2,UniProt:P05093,"Steroid 17-alpha-hydroxylase/17,20 lyase",Protein,NCBIGene:1586,False,True,True,411,p_1500
+pair-091,DB05812_MESH_D011471_5,1,3,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,1,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,2,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_5,2,2,UniProt:P26439,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 2,Protein,NCBIGene:3284,False,True,True,15,p_1237
+pair-091,DB05812_MESH_D011471_5,2,3,GO:0006702,androgen biosynthetic process,BiologicalProcess,GO:0006702,False,True,True,20,p_1637
+pair-091,DB05812_MESH_D011471_5,2,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,3,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_5,3,2,UniProt:P26439,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 2,Protein,NCBIGene:3284,False,True,True,15,p_1237
+pair-091,DB05812_MESH_D011471_5,3,3,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,3,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,4,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_5,4,2,UniProt:P14060,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 1,Protein,NCBIGene:3283,False,True,True,145,p_10485
+pair-091,DB05812_MESH_D011471_5,4,3,GO:0006702,androgen biosynthetic process,BiologicalProcess,GO:0006702,False,True,True,20,p_1637
+pair-091,DB05812_MESH_D011471_5,4,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,5,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_5,5,2,UniProt:P14060,3 beta-hydroxysteroid dehydrogenase/Delta 5-->4-isomerase type 1,Protein,NCBIGene:3283,False,True,True,145,p_10485
+pair-091,DB05812_MESH_D011471_5,5,3,GO:0006704,glucocorticoid biosynthetic process,BiologicalProcess,GO:0006704,False,True,False,,
+pair-091,DB05812_MESH_D011471_5,5,4,HP:0030088,Increased serum testosterone level,PhenotypicFeature,HP:0030088,False,True,False,,
+pair-091,DB05812_MESH_D011471_6,0,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_6,0,2,UniProt:P18405,3-oxo-5-alpha-steroid 4-dehydrogenase 1,Protein,NCBIGene:6715,False,True,True,4,p_7139
+pair-091,DB05812_MESH_D011471_6,0,3,GO:0033764,"steroid dehydrogenase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor",MolecularActivity,GO:0033764,False,True,False,,
+pair-091,DB05812_MESH_D011471_6,0,4,CHEBI:16330,17β-hydroxy-5α-androstan-3-one,ChemicalSubstance,CHEBI:16330,False,True,True,50,p_4234
+pair-091,DB05812_MESH_D011471_6,1,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_6,1,2,UniProt:P31213,3-oxo-5-alpha-steroid 4-dehydrogenase 2,Protein,NCBIGene:6716,False,True,True,3,p_78
+pair-091,DB05812_MESH_D011471_6,1,3,GO:0033764,"steroid dehydrogenase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor",MolecularActivity,GO:0033764,False,True,False,,
+pair-091,DB05812_MESH_D011471_6,1,4,CHEBI:16330,17β-hydroxy-5α-androstan-3-one,ChemicalSubstance,CHEBI:16330,False,True,True,50,p_4234
+pair-091,DB05812_MESH_D011471_6,2,1,MESH:C000600172,delta4-abiraterone,Drug,,False,False,,,
+pair-091,DB05812_MESH_D011471_6,2,2,UniProt:Q9H8P0,Polyprenol reductase,Protein,NCBIGene:79644,False,True,True,7,p_2473
+pair-091,DB05812_MESH_D011471_6,2,3,GO:0033764,"steroid dehydrogenase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor",MolecularActivity,GO:0033764,False,True,False,,
+pair-091,DB05812_MESH_D011471_6,2,4,CHEBI:16330,17β-hydroxy-5α-androstan-3-one,ChemicalSubstance,CHEBI:16330,False,True,True,50,p_4234
+pair-092,DB08936_MESH_D065631_1,0,1,UniProt:P35367,Histamine H1 receptor,Protein,NCBIGene:3269,True,True,True,48,p_1939
+pair-092,DB08936_MESH_D065631_1,0,2,GO:0004969,histamine receptor activity,MolecularActivity,GO:0004969,True,True,False,,
+pair-092,DB08936_MESH_D065631_1,0,3,GO:0071420,cellular response to histamine,BiologicalProcess,GO:0071420,True,True,False,,
+pair-092,DB08936_MESH_D065631_1,0,4,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-093,DB08797_MESH_D005334_1,0,1,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-093,DB08797_MESH_D005334_1,0,2,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,True,197,p_11273
+pair-093,DB08797_MESH_D005334_1,0,3,UBERON:0000955,Brain,GrossAnatomicalStructure,UBERON:0000955,True,True,False,,
+pair-093,DB08797_MESH_D005334_1,0,4,GO:0001659,Temperature Homeostasis,BiologicalProcess,GO:0001659,True,True,False,,
+pair-093,DB08797_MESH_D005334_1,1,1,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-093,DB08797_MESH_D005334_1,1,2,MESH:D011453,Prostaglandins,ChemicalSubstance,CHEBI:26333,True,True,True,197,p_11273
+pair-093,DB08797_MESH_D005334_1,1,3,UBERON:0000955,Brain,GrossAnatomicalStructure,UBERON:0000955,True,True,False,,
+pair-093,DB08797_MESH_D005334_1,1,4,GO:0001659,Temperature Homeostasis,BiologicalProcess,GO:0001659,True,True,False,,
+pair-094,DB05109_MESH_D008080_1,0,1,GO:0006283,Transcription-coupled nucleotide-excision repair,BiologicalProcess,GO:0006283,False,False,,,
+pair-094,DB05109_MESH_D008080_1,0,2,GO:0006281,DNA repair,BiologicalProcess,GO:0006281,False,False,,,
+pair-094,DB05109_MESH_D008080_1,1,1,UniProt:P08183,ATP-dependent translocase ABCB1,Protein,NCBIGene:5243,False,False,,,
+pair-094,DB05109_MESH_D008080_1,1,2,HP:0020174,Refractory drug response,PhenotypicFeature,HP:0020174,False,False,,,
+pair-094,DB05109_MESH_D008080_1,2,1,GO:0007049,Cell cycle,BiologicalProcess,GO:0007049,False,False,,,
+pair-094,DB05109_MESH_D008080_1,2,2,GO:0008283,Cell population proliferation,BiologicalProcess,GO:0008283,False,False,,,
+pair-094,DB05109_MESH_D008080_1,3,1,MESH:D004247,DNA,ChemicalSubstance,CHEBI:16991,False,False,,,
+pair-095,DB00468_MESH_D016778_1,0,1,UniProt:Q8IL04,Heme ligase,Protein,NCBIGene:812028,True,True,False,,
+pair-095,DB00468_MESH_D016778_1,0,2,GO:0042167,heme catabolic process,BiologicalProcess,GO:0042167,True,True,False,,
+pair-095,DB00468_MESH_D016778_1,0,3,MESH:D006418,Heme,ChemicalSubstance,CHEBI:30413,True,True,True,4,p_5532
+pair-095,DB00468_MESH_D016778_1,0,4,taxonomy:5833,Plasmodium falciparum,OrganismTaxon,NCBITaxon:5833,True,True,True,47,p_2553
+pair-095,DB00468_MESH_D016778_2,0,1,GO:0006412,translation,BiologicalProcess,GO:0006412,True,True,False,,
+pair-095,DB00468_MESH_D016778_2,0,2,taxonomy:5833,Plasmodium falciparum,OrganismTaxon,NCBITaxon:5833,True,True,True,47,p_2553
+pair-095,DB00468_MESH_D016778_2,1,1,GO:0071897,DNA biosynthetic process,BiologicalProcess,GO:0071897,True,True,False,,
+pair-095,DB00468_MESH_D016778_2,1,2,taxonomy:5833,Plasmodium falciparum,OrganismTaxon,NCBITaxon:5833,True,True,True,47,p_2553
+pair-095,DB00468_MESH_D016778_2,2,1,reactome:R-HSA-70171,Glycolysis,Pathway,REACT:R-HSA-70171,True,True,False,,
+pair-095,DB00468_MESH_D016778_2,2,2,taxonomy:5833,Plasmodium falciparum,OrganismTaxon,NCBITaxon:5833,True,True,True,47,p_2553
+pair-096,DB00201_MESH_D003027_1,0,1,UniProt:P29274,Adenosine receptor A2a,Protein,NCBIGene:135,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,0,2,GO:0004016,adenylate cyclase activity,BiologicalProcess,GO:0004016,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,0,3,MESH:D000242,Cyclic AMP,ChemicalSubstance,CHEBI:17489,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,0,4,GO:0019233,sensory perception of pain,BiologicalProcess,GO:0019233,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,0,5,HP:0012531,Pain,PhenotypicFeature,HP:0012531,True,True,True,455,p_10764
+pair-096,DB00201_MESH_D003027_1,1,1,UniProt:P29275,Adenosine receptor A2b,Protein,NCBIGene:136,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,1,2,GO:0004016,adenylate cyclase activity,BiologicalProcess,GO:0004016,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,1,3,MESH:D000242,Cyclic AMP,ChemicalSubstance,CHEBI:17489,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,1,4,GO:0019233,sensory perception of pain,BiologicalProcess,GO:0019233,True,True,False,,
+pair-096,DB00201_MESH_D003027_1,1,5,HP:0012531,Pain,PhenotypicFeature,HP:0012531,True,True,True,455,p_10764
+pair-096,DB00201_MESH_D003027_1,2,1,InterPro:IPR023088,3'5'-cyclic nucleotide phosphodiesterase,GeneFamily,,False,False,,,
+pair-096,DB00201_MESH_D003027_1,2,2,GO:0006198,cAMP catabolic process,BiologicalProcess,GO:0006198,False,True,False,,
+pair-096,DB00201_MESH_D003027_1,2,3,MESH:D000242,Cyclic AMP,ChemicalSubstance,CHEBI:17489,False,True,False,,
+pair-096,DB00201_MESH_D003027_1,2,4,GO:0019233,sensory perception of pain,BiologicalProcess,GO:0019233,False,True,False,,
+pair-096,DB00201_MESH_D003027_1,2,5,HP:0012531,Pain,PhenotypicFeature,HP:0012531,False,True,True,455,p_10764
+pair-097,DB00759_MESH_D001991_1,0,1,GO:0044391,ribosomal subunit,CellularComponent,GO:0044391,True,True,False,,
+pair-097,DB00759_MESH_D001991_1,0,2,GO:0006412,translation,BiologicalProcess,GO:0006412,True,True,False,,
+pair-097,DB00759_MESH_D001991_1,0,3,taxonomy:2104,Mycoplasma pneumoniae,OrganismTaxon,NCBITaxon:2104,True,True,False,,
+pair-098,DB00476_MESH_D005356_1,0,1,UniProt:P31645,Sodium-dependent serotonin transporter,Protein,NCBIGene:6532,True,True,True,94,p_1665
+pair-098,DB00476_MESH_D005356_1,0,2,GO:0051610,Serotonin uptake,BiologicalProcess,GO:0051610,True,True,True,94,p_1665
+pair-098,DB00476_MESH_D005356_1,0,3,MESH:D012701,Serotonin,ChemicalSubstance,CHEBI:28790,True,True,True,2,p_2433
+pair-098,DB00476_MESH_D005356_1,0,4,GO:0060096,"Serotonin secretion, neurotransmission",BiologicalProcess,GO:0060096,True,True,False,,
+pair-098,DB00476_MESH_D005356_1,0,5,GO:0019233,Sensory perception of pain,BiologicalProcess,GO:0019233,True,True,False,,
+pair-098,DB00476_MESH_D005356_1,1,1,UniProt:P23975,Sodium-dependent noradrenaline transporter,Protein,NCBIGene:6530,True,True,True,23,p_2151
+pair-098,DB00476_MESH_D005356_1,1,2,GO:0051620,Noradrenaline uptake,BiologicalProcess,GO:0051620,True,True,True,87,p_8465
+pair-098,DB00476_MESH_D005356_1,1,3,MESH:D009638,Noradrenaline,ChemicalSubstance,CHEBI:18357,True,True,True,13,p_8362
+pair-098,DB00476_MESH_D005356_1,1,4,GO:0061533,"Norepinephrine secretion, neurotransmission",BiologicalProcess,GO:0061533,True,True,False,,
+pair-098,DB00476_MESH_D005356_1,1,5,GO:0019233,Sensory perception of pain,BiologicalProcess,GO:0019233,True,True,False,,
+pair-099,DB00457_MESH_D006973_1,0,1,UniProt:P35348,Alpha-1A adrenergic receptor,Protein,NCBIGene:148,True,True,True,4,p_9485
+pair-099,DB00457_MESH_D006973_1,0,2,reactome:R-HSA-416476,G alpha (q) signalling events,Pathway,REACT:R-HSA-416476,True,True,False,,
+pair-099,DB00457_MESH_D006973_1,0,3,GO:0042310,vasoconstriction,BiologicalProcess,GO:0042310,True,True,True,261,p_11533
+pair-099,DB00457_MESH_D006973_1,0,4,HP:0032263,Increased blood pressure,PhenotypicFeature,HP:0032263,True,True,False,,
+pair-099,DB00457_MESH_D006973_1,1,1,UniProt:P35368,Alpha-1B adrenergic receptor,Protein,NCBIGene:147,True,True,True,36,p_4686
+pair-099,DB00457_MESH_D006973_1,1,2,reactome:R-HSA-416476,G alpha (q) signalling events,Pathway,REACT:R-HSA-416476,True,True,False,,
+pair-099,DB00457_MESH_D006973_1,1,3,GO:0042310,vasoconstriction,BiologicalProcess,GO:0042310,True,True,True,261,p_11533
+pair-099,DB00457_MESH_D006973_1,1,4,HP:0032263,Increased blood pressure,PhenotypicFeature,HP:0032263,True,True,False,,
+pair-099,DB00457_MESH_D006973_1,2,1,UniProt:P25100,Alpha-1D adrenergic receptor,Protein,NCBIGene:146,True,True,True,92,p_9457
+pair-099,DB00457_MESH_D006973_1,2,2,reactome:R-HSA-416476,G alpha (q) signalling events,Pathway,REACT:R-HSA-416476,True,True,False,,
+pair-099,DB00457_MESH_D006973_1,2,3,GO:0042310,vasoconstriction,BiologicalProcess,GO:0042310,True,True,True,261,p_11533
+pair-099,DB00457_MESH_D006973_1,2,4,HP:0032263,Increased blood pressure,PhenotypicFeature,HP:0032263,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,0,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,91,p_2428
+pair-100,DB00635_MESH_D000799_1,0,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,12,p_7147
+pair-100,DB00635_MESH_D000799_1,0,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,20,p_5708
+pair-100,DB00635_MESH_D000799_1,0,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,0,5,GO:0019370,leukotriene biosynthetic process,BiologicalProcess,GO:0019370,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,0,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,0,7,UBERON:0002067,dermis,GrossAnatomicalStructure,UBERON:0002067,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,1,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,91,p_2428
+pair-100,DB00635_MESH_D000799_1,1,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,12,p_7147
+pair-100,DB00635_MESH_D000799_1,1,3,UniProt:P04083,Annexin A1,Protein,NCBIGene:301,True,True,True,20,p_5708
+pair-100,DB00635_MESH_D000799_1,1,4,UniProt:P47712,Cytosolic phospholipase A2,Protein,NCBIGene:5321,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,1,5,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,1,6,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,1,7,UBERON:0002067,dermis,GrossAnatomicalStructure,UBERON:0002067,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,2,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,91,p_2428
+pair-100,DB00635_MESH_D000799_1,2,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,12,p_7147
+pair-100,DB00635_MESH_D000799_1,2,3,UniProt:P23219,Prostaglandin G/H synthase 1,Protein,NCBIGene:5742,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,2,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,2,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,2,6,UBERON:0002067,dermis,GrossAnatomicalStructure,UBERON:0002067,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,3,1,MESH:D011239,Prednisolone,ChemicalSubstance,CHEBI:8378,True,True,True,91,p_2428
+pair-100,DB00635_MESH_D000799_1,3,2,UniProt:P04150,Glucocorticoid receptor,Protein,NCBIGene:2908,True,True,True,12,p_7147
+pair-100,DB00635_MESH_D000799_1,3,3,UniProt:P35354,Prostaglandin G/H synthase 2,Protein,NCBIGene:5743,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,3,4,GO:0001516,prostaglandin biosynthetic process,BiologicalProcess,GO:0001516,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,3,5,GO:0006954,inflammatory response,BiologicalProcess,GO:0006954,True,True,False,,
+pair-100,DB00635_MESH_D000799_1,3,6,UBERON:0002067,dermis,GrossAnatomicalStructure,UBERON:0002067,True,True,False,,

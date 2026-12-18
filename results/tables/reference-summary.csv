@@ -1,0 +1,5 @@
+mapping_policy,metric,found,assessed
+normalization_first,Any intermediate,130,157
+normalization_first,All expected nodes,5,160
+normalization_first,Exact sequence,3,160
+normalization_first,Exact multihop sequence,0,157

@@ -1,0 +1,1471 @@
+{
+  "format_version": "1-exploratory",
+  "started_at_utc": "2026-12-16T01:58:15.995689+00:00",
+  "environment": "ci",
+  "endpoint": "https://shepherd.ci.transltr.io/aragorn/query",
+  "cohort": "random-100",
+  "selection": {
+    "selected_at_utc": "2026-12-16T01:56:00.329529+00:00",
+    "seed": 20261216,
+    "method": "random.Random(seed).sample(sorted unique (drugbank or drug_mesh when DrugBank is missing, disease_mesh) pairs, size), without replacement",
+    "python_version": "3.11.12 (main, May 24 2025, 19:14:29) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "source_provenance": {
+      "repository": "https://github.com/SuLab/DrugMechDB",
+      "commit": "aef224217071216748740c10faeb6db8e3f15901",
+      "commit_date": "2026-06-03T01:25:55Z",
+      "source_url": "https://raw.githubusercontent.com/SuLab/DrugMechDB/aef224217071216748740c10faeb6db8e3f15901/indication_paths.json",
+      "retrieved_at_utc": "2026-12-14T15:31:22.126799+00:00",
+      "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+      "records": 4846
+    },
+    "population_pairs": 4648,
+    "population_records": 4846,
+    "sample_size": 100,
+    "preselection_eligibility_filter": false,
+    "replacement_of_unresolved_pairs": false,
+    "include_all_source_records_for_each_pair": true,
+    "population_sha256": "1ce05ef2ff4a94c445677c0116f4447230cb76cb7532d13bcf885e4130a5c4c8"
+  },
+  "graph": {
+    "completed_at_utc": "2026-12-16T01:56:27.372710+00:00",
+    "graph_release": "1.0.2",
+    "graph_build": "388d8fe696cb",
+    "babel_version": "2026jul22",
+    "confirmed_graph_records": 406,
+    "mapping_class_counts": {
+      "strict_compatible": 342,
+      "graph_grouping_beyond_strict": 71,
+      "unmapped": 27
+    }
+  },
+  "query": {
+    "parameters": {
+      "bypass_cache": true,
+      "timeout": 300
+    },
+    "client_timeout_seconds": 330,
+    "concurrency": 2,
+    "automatic_retries": 0,
+    "category_constraints": null,
+    "intermediate_constraints": null,
+    "return_limit": "service_default; capture applied limit from logs"
+  },
+  "evaluation": {
+    "mode": "graph_representative_sequence_diagnostic",
+    "biological_identity_status": "unreviewed",
+    "pair_recovery": "any eligible branch",
+    "mapping_incomplete": "separate, no replacement",
+    "strict_identity_rate": null
+  },
+  "cases": [
+    {
+      "pair_id": "pair-001",
+      "source_drug_key": "DB:DB00350",
+      "disease_mesh": "MESH:D006973",
+      "drug": "minoxidil",
+      "disease": "Hypertension",
+      "reference_ids": [
+        "DB00350_MESH_D006973_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6942",
+      "submitted_target": "MONDO:0005044"
+    },
+    {
+      "pair_id": "pair-002",
+      "source_drug_key": "DB:DB01611",
+      "disease_mesh": "MESH:D008180",
+      "drug": "hydroxychloroquine",
+      "disease": "Systemic lupus erythematosus",
+      "reference_ids": [
+        "DB01611_MESH_D008180_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:5801",
+      "submitted_target": "MONDO:0007915"
+    },
+    {
+      "pair_id": "pair-003",
+      "source_drug_key": "DB:DB00707",
+      "disease_mesh": "MESH:D004938",
+      "drug": "Porfimer sodium",
+      "disease": "Malignant tumor of esophagus",
+      "reference_ids": [
+        "DB00707_MESH_D004938_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:60773",
+      "submitted_target": "MONDO:0021355"
+    },
+    {
+      "pair_id": "pair-004",
+      "source_drug_key": "DB:DB12214",
+      "disease_mesh": "MESH:D003924",
+      "drug": "luseogliflozin",
+      "disease": "Diabetes mellitus type 2",
+      "reference_ids": [
+        "DB12214_MESH_D003924_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:134725",
+      "submitted_target": "MONDO:0005148"
+    },
+    {
+      "pair_id": "pair-005",
+      "source_drug_key": "DB:DB09310",
+      "disease_mesh": "MESH:C567691",
+      "drug": "catridecacog",
+      "disease": "Hereditary factor XIII A subunit deficiency",
+      "reference_ids": [
+        "DB09310_MESH_C567691_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "UMLS:C3709760",
+      "submitted_target": "MONDO:0013187"
+    },
+    {
+      "pair_id": "pair-006",
+      "source_drug_key": "DB:DB08819",
+      "disease_mesh": "MESH:D005902",
+      "drug": "tafluprost",
+      "disease": "Open-angle glaucoma",
+      "reference_ids": [
+        "DB08819_MESH_D005902_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:66899",
+      "submitted_target": "MONDO:0005338"
+    },
+    {
+      "pair_id": "pair-007",
+      "source_drug_key": "DB:DB06414",
+      "disease_mesh": "MESH:D015658",
+      "drug": "Etravirine",
+      "disease": "Human immunodeficiency virus infection",
+      "reference_ids": [
+        "DB06414_MESH_D015658_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:63589",
+      "submitted_target": "MONDO:0005109"
+    },
+    {
+      "pair_id": "pair-008",
+      "source_drug_key": "DB:DB00595",
+      "disease_mesh": "MESH:D015001",
+      "drug": "oxytetracycline",
+      "disease": "Yaws",
+      "reference_ids": [
+        "DB00595_MESH_D015001_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:133011",
+      "submitted_target": "MONDO:0006019"
+    },
+    {
+      "pair_id": "pair-009",
+      "source_drug_key": "DB:DB00838",
+      "disease_mesh": "MESH:D008179",
+      "drug": "clocortolone pivalate",
+      "disease": "Discoid lupus erythematosus",
+      "reference_ids": [
+        "DB00838_MESH_D008179_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:59582",
+      "submitted_target": "MONDO:0019558"
+    },
+    {
+      "pair_id": "pair-010",
+      "source_drug_key": "DB:DB00310",
+      "disease_mesh": "MESH:D004487",
+      "drug": "chlortalidone",
+      "disease": "Edema",
+      "reference_ids": [
+        "DB00310_MESH_D004487_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3654",
+      "submitted_target": "HP:0000969"
+    },
+    {
+      "pair_id": "pair-011",
+      "source_drug_key": "DB:DB00265",
+      "disease_mesh": "MESH:D011537",
+      "drug": "crotamiton",
+      "disease": "Itching of skin",
+      "reference_ids": [
+        "DB00265_MESH_D011537_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:31439",
+      "submitted_target": "HP:0000989"
+    },
+    {
+      "pair_id": "pair-012",
+      "source_drug_key": "DB:DB05015",
+      "disease_mesh": "MESH:D016411",
+      "drug": "belinostat",
+      "disease": "Lymphoma, T-Cell, Peripheral",
+      "reference_ids": [
+        "DB05015_MESH_D016411_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:61076",
+      "submitted_target": "MONDO:0000430"
+    },
+    {
+      "pair_id": "pair-013",
+      "source_drug_key": "DB:DB08918",
+      "disease_mesh": "MESH:D003865",
+      "drug": "levomilnacipran",
+      "disease": "Major depressive disorder",
+      "reference_ids": [
+        "DB08918_MESH_D003865_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:136040",
+      "submitted_target": "MONDO:0002009"
+    },
+    {
+      "pair_id": "pair-014",
+      "source_drug_key": "DB:DB01005",
+      "disease_mesh": "MESH:D010051",
+      "drug": "hydroxycarbamide",
+      "disease": "Malignant tumor of ovary",
+      "reference_ids": [
+        "DB01005_MESH_D010051_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:44423",
+      "submitted_target": "MONDO:0008170"
+    },
+    {
+      "pair_id": "pair-015",
+      "source_drug_key": "DB:DB01364",
+      "disease_mesh": "MESH:D001986",
+      "drug": "Ephedrine",
+      "disease": "Bronchospasm",
+      "reference_ids": [
+        "DB01364_MESH_D001986_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:15407",
+      "submitted_target": "MONDO:0001358"
+    },
+    {
+      "pair_id": "pair-016",
+      "source_drug_key": "DB:DB01022",
+      "disease_mesh": "MESH:D006996",
+      "drug": "Phytomenadione",
+      "disease": "Hypocalcemia",
+      "reference_ids": [
+        "DB01022_MESH_D006996_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:28384",
+      "submitted_target": "HP:0002901"
+    },
+    {
+      "pair_id": "pair-017",
+      "source_drug_key": "DB:DB00218",
+      "disease_mesh": "MESH:D010930",
+      "drug": "moxifloxacin",
+      "disease": "Plague",
+      "reference_ids": [
+        "DB00218_MESH_D010930_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:63611",
+      "submitted_target": "MONDO:0019095"
+    },
+    {
+      "pair_id": "pair-018",
+      "source_drug_key": "DB:DB01551",
+      "disease_mesh": "MESH:D012220",
+      "drug": "dihydrocodeine",
+      "disease": "Rhinitis",
+      "reference_ids": [
+        "DB01551_MESH_D012220_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:135276",
+      "submitted_target": "MONDO:0003014"
+    },
+    {
+      "pair_id": "pair-019",
+      "source_drug_key": "DB:DB01603",
+      "disease_mesh": "MESH:D011023",
+      "drug": "meticillin",
+      "disease": "Staphylococcal pneumonia",
+      "reference_ids": [
+        "DB01603_MESH_D011023_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6827",
+      "submitted_target": "MONDO:0005970"
+    },
+    {
+      "pair_id": "pair-020",
+      "source_drug_key": "DB:DB00547",
+      "disease_mesh": "MESH:D003876",
+      "drug": "desoximetasone",
+      "disease": "Atopic dermatitis",
+      "reference_ids": [
+        "DB00547_MESH_D003876_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:691037",
+      "submitted_target": "MONDO:0004980"
+    },
+    {
+      "pair_id": "pair-021",
+      "source_drug_key": "DB:DB01112",
+      "disease_mesh": "MESH:D013290",
+      "drug": "cefuroxime",
+      "disease": "Streptococcal Infections",
+      "reference_ids": [
+        "DB01112_MESH_D013290_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3515",
+      "submitted_target": "MONDO:0021680"
+    },
+    {
+      "pair_id": "pair-022",
+      "source_drug_key": "DB:DB00529",
+      "disease_mesh": "MESH:D017726",
+      "drug": "foscarnet",
+      "disease": "Cytomegalovirus Retinitis",
+      "reference_ids": [
+        "DB00529_MESH_D017726_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:127780",
+      "submitted_target": "MONDO:0000878"
+    },
+    {
+      "pair_id": "pair-023",
+      "source_drug_key": "DB:DB00573",
+      "disease_mesh": "MESH:D010003",
+      "drug": "fenoprofen",
+      "disease": "Osteoarthritis",
+      "reference_ids": [
+        "DB00573_MESH_D010003_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:5004",
+      "submitted_target": "MONDO:0005178"
+    },
+    {
+      "pair_id": "pair-024",
+      "source_drug_key": "DB:DB01607",
+      "disease_mesh": "MESH:D012488",
+      "drug": "ticarcillin",
+      "disease": "Salpingitis",
+      "reference_ids": [
+        "DB01607_MESH_D012488_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:9587",
+      "submitted_target": "MONDO:0003619"
+    },
+    {
+      "pair_id": "pair-025",
+      "source_drug_key": "DB:DB06724",
+      "disease_mesh": "MESH:D006996",
+      "drug": "Calcium Carbonate",
+      "disease": "Hypocalcemia",
+      "reference_ids": [
+        "DB06724_MESH_D006996_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3311",
+      "submitted_target": "HP:0002901"
+    },
+    {
+      "pair_id": "pair-026",
+      "source_drug_key": "DB:DB00669",
+      "disease_mesh": "MESH:D003027",
+      "drug": "sumatriptan",
+      "disease": "Cluster headache syndrome",
+      "reference_ids": [
+        "DB00669_MESH_D003027_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:10650",
+      "submitted_target": "MONDO:0043537"
+    },
+    {
+      "pair_id": "pair-027",
+      "source_drug_key": "DB:DB11750",
+      "disease_mesh": "MESH:D012536",
+      "drug": "Clobetasol",
+      "disease": "Scalp Dermatoses",
+      "reference_ids": [
+        "DB11750_MESH_D012536_1",
+        "DB11750_MESH_D012536_2"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:205919",
+      "submitted_target": "MONDO:0006605"
+    },
+    {
+      "pair_id": "pair-028",
+      "source_drug_key": "DB:DB14512",
+      "disease_mesh": "MESH:D016410",
+      "drug": "mometasone furoate",
+      "disease": "Lymphoma, T-Cell, Cutaneous",
+      "reference_ids": [
+        "DB14512_MESH_D016410_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6970",
+      "submitted_target": "MONDO:0000607"
+    },
+    {
+      "pair_id": "pair-029",
+      "source_drug_key": "DB:DB01380",
+      "disease_mesh": "MESH:D007634",
+      "drug": "cortisone acetate",
+      "disease": "Keratitis",
+      "reference_ids": [
+        "DB01380_MESH_D007634_1",
+        "DB01380_MESH_D007634_2"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:16962",
+      "submitted_target": "MONDO:0003085"
+    },
+    {
+      "pair_id": "pair-030",
+      "source_drug_key": "DB:DB00279",
+      "disease_mesh": "MESH:D006043",
+      "drug": "Liothyronine",
+      "disease": "Simple goiter",
+      "reference_ids": [
+        "DB00279_MESH_D006043_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "UMLS:C0041014",
+      "submitted_target": "MONDO:0006742"
+    },
+    {
+      "pair_id": "pair-031",
+      "source_drug_key": "DB:DB00443",
+      "disease_mesh": "MESH:D013717",
+      "drug": "betamethasone acetate",
+      "disease": "Tenosynovitis",
+      "reference_ids": [
+        "DB00443_MESH_D013717_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3077",
+      "submitted_target": "MONDO:0004855"
+    },
+    {
+      "pair_id": "pair-032",
+      "source_drug_key": "DB:DB00443",
+      "disease_mesh": "MESH:D000309",
+      "drug": "betamethasone acetate",
+      "disease": "Adrenal Insufficiency",
+      "reference_ids": [
+        "DB00443_MESH_D000309_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3077",
+      "submitted_target": "MONDO:0000004"
+    },
+    {
+      "pair_id": "pair-033",
+      "source_drug_key": "DB:DB05381",
+      "disease_mesh": "MESH:D010003",
+      "drug": "histamine",
+      "disease": "Osteoarthritis",
+      "reference_ids": [
+        "DB05381_MESH_D010003_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:18295",
+      "submitted_target": "MONDO:0005178"
+    },
+    {
+      "pair_id": "pair-034",
+      "source_drug_key": "DB:DB00766",
+      "disease_mesh": "MESH:D011023",
+      "drug": "clavulanic acid",
+      "disease": "Staphylococcal pneumonia",
+      "reference_ids": [
+        "DB00766_MESH_D011023_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:48947",
+      "submitted_target": "MONDO:0005970"
+    },
+    {
+      "pair_id": "pair-035",
+      "source_drug_key": "DB:DB00741",
+      "disease_mesh": "MESH:D003233",
+      "drug": "hydrocortisone",
+      "disease": "Conjunctivitis, Allergic",
+      "reference_ids": [
+        "DB00741_MESH_D003233_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:17650",
+      "submitted_target": "MONDO:0005642"
+    },
+    {
+      "pair_id": "pair-036",
+      "source_drug_key": "DB:DB09142",
+      "disease_mesh": "MESH:D005705",
+      "drug": "sincalide",
+      "disease": "GallBladder Diseases (Diagnostic)",
+      "reference_ids": [
+        "DB09142_MESH_D005705_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "UMLS:C0037167",
+      "submitted_target": "MONDO:0005281"
+    },
+    {
+      "pair_id": "pair-037",
+      "source_drug_key": "DB:DB01234",
+      "disease_mesh": "MESH:D007819",
+      "drug": "dexamethasone",
+      "disease": "Edema of larynx",
+      "reference_ids": [
+        "DB01234_MESH_D007819_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:41879",
+      "submitted_target": "HP:0012027"
+    },
+    {
+      "pair_id": "pair-038",
+      "source_drug_key": "DB:DB00438",
+      "disease_mesh": "MESH:D004716",
+      "drug": "ceftazidime",
+      "disease": "Endometritis",
+      "reference_ids": [
+        "DB00438_MESH_D004716_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3508",
+      "submitted_target": "MONDO:0000918"
+    },
+    {
+      "pair_id": "pair-039",
+      "source_drug_key": "DB:DB01165",
+      "disease_mesh": "MESH:D018784",
+      "drug": "ofloxacin",
+      "disease": "Abdominal abscess",
+      "reference_ids": [
+        "DB01165_MESH_D018784_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:194135",
+      "submitted_target": "UMLS:C0243001"
+    },
+    {
+      "pair_id": "pair-040",
+      "source_drug_key": "DB:DB00252",
+      "disease_mesh": "MESH:D012640",
+      "drug": "Phenytoin",
+      "disease": "Seizures",
+      "reference_ids": [
+        "DB00252_MESH_D012640_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8107",
+      "submitted_target": "MONDO:0001386"
+    },
+    {
+      "pair_id": "pair-041",
+      "source_drug_key": "DB:DB00254",
+      "disease_mesh": "MESH:D011019",
+      "drug": "doxycycline",
+      "disease": "Pneumonia, Mycoplasma",
+      "reference_ids": [
+        "DB00254_MESH_D011019_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:50845",
+      "submitted_target": "MONDO:0005867"
+    },
+    {
+      "pair_id": "pair-042",
+      "source_drug_key": "DB:DB14655",
+      "disease_mesh": "MESH:D001943",
+      "drug": "Drostanolone propionate",
+      "disease": "Breast Neoplasms",
+      "reference_ids": [
+        "DB14655_MESH_D001943_2"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:34838",
+      "submitted_target": "MONDO:0021100"
+    },
+    {
+      "pair_id": "pair-043",
+      "source_drug_key": "DB:DB00266",
+      "disease_mesh": "MESH:D009203",
+      "drug": "dicoumarol",
+      "disease": "Myocardial infarction",
+      "reference_ids": [
+        "DB00266_MESH_D009203_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:4513",
+      "submitted_target": "MONDO:0005068"
+    },
+    {
+      "pair_id": "pair-044",
+      "source_drug_key": "DB:DB01607",
+      "disease_mesh": "MESH:D011023",
+      "drug": "ticarcillin",
+      "disease": "Pneumonia, Staphylococcal",
+      "reference_ids": [
+        "DB01607_MESH_D011023_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:9587",
+      "submitted_target": "MONDO:0005970"
+    },
+    {
+      "pair_id": "pair-045",
+      "source_drug_key": "DB:DB00620",
+      "disease_mesh": "MESH:D006689",
+      "drug": "triamcinolone",
+      "disease": "Hodgkin Disease",
+      "reference_ids": [
+        "DB00620_MESH_D006689_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:9667",
+      "submitted_target": "MONDO:0004952"
+    },
+    {
+      "pair_id": "pair-046",
+      "source_drug_key": "DB:DB00959",
+      "disease_mesh": "MESH:D012628",
+      "drug": "methylprednisolone",
+      "disease": "Dermatitis, Seborrheic",
+      "reference_ids": [
+        "DB00959_MESH_D012628_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6888",
+      "submitted_target": "MONDO:0006608"
+    },
+    {
+      "pair_id": "pair-047",
+      "source_drug_key": "DB:DB01206",
+      "disease_mesh": "MESH:D006689",
+      "drug": "lomustine",
+      "disease": "Hodgkin's disease",
+      "reference_ids": [
+        "DB01206_MESH_D006689_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6520",
+      "submitted_target": "MONDO:0004952"
+    },
+    {
+      "pair_id": "pair-048",
+      "source_drug_key": "DB:DB00547",
+      "disease_mesh": "MESH:D011538",
+      "drug": "desoximetasone",
+      "disease": "Pruritus ani",
+      "reference_ids": [
+        "DB00547_MESH_D011538_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:691037",
+      "submitted_target": "UMLS:C0033775"
+    },
+    {
+      "pair_id": "pair-049",
+      "source_drug_key": "DB:DB00153",
+      "disease_mesh": "MESH:D014808",
+      "drug": "ergocalciferol",
+      "disease": "Vitamin D deficiency",
+      "reference_ids": [
+        "DB00153_MESH_D014808_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:27300",
+      "submitted_target": "MONDO:0100471"
+    },
+    {
+      "pair_id": "pair-050",
+      "source_drug_key": "DB:DB01137",
+      "disease_mesh": "MESH:D011023",
+      "drug": "levofloxacin",
+      "disease": "Staphylococcal pneumonia",
+      "reference_ids": [
+        "DB01137_MESH_D011023_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:63598",
+      "submitted_target": "MONDO:0005970"
+    },
+    {
+      "pair_id": "pair-051",
+      "source_drug_key": "DB:DB00608",
+      "disease_mesh": "MESH:D016778",
+      "drug": "chloroquine",
+      "disease": "Falciparum malaria",
+      "reference_ids": [
+        "DB00608_MESH_D016778_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3638",
+      "submitted_target": "MONDO:0005920"
+    },
+    {
+      "pair_id": "pair-052",
+      "source_drug_key": "DB:DB00578",
+      "disease_mesh": "MESH:D011472",
+      "drug": "Carbenicillin",
+      "disease": "Prostatitis",
+      "reference_ids": [
+        "DB00578_MESH_D011472_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:3393",
+      "submitted_target": "MONDO:0005280"
+    },
+    {
+      "pair_id": "pair-053",
+      "source_drug_key": "DB:DB01430",
+      "disease_mesh": "MESH:D029424",
+      "drug": "almitrine",
+      "disease": "Chronic obstructive lung disease",
+      "reference_ids": [
+        "DB01430_MESH_D029424_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:53778",
+      "submitted_target": "MONDO:0005002"
+    },
+    {
+      "pair_id": "pair-054",
+      "source_drug_key": "DB:DB02659",
+      "disease_mesh": "MESH:D003248",
+      "drug": "cholic acid",
+      "disease": "Constipation",
+      "reference_ids": [
+        "DB02659_MESH_D003248_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:16359",
+      "submitted_target": "MONDO:0002203"
+    },
+    {
+      "pair_id": "pair-055",
+      "source_drug_key": "DB:DB00624",
+      "disease_mesh": "MESH:D019584",
+      "drug": "testosterone cypionate",
+      "disease": "Menopausal flushing",
+      "reference_ids": [
+        "DB00624_MESH_D019584_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:17347",
+      "submitted_target": "HP:0031217"
+    },
+    {
+      "pair_id": "pair-056",
+      "source_drug_key": "DB:DB02659",
+      "disease_mesh": "MESH:D002769",
+      "drug": "cholic acid",
+      "disease": "Cholelithiasis",
+      "reference_ids": [
+        "DB02659_MESH_D002769_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:16359",
+      "submitted_target": "MONDO:0012672"
+    },
+    {
+      "pair_id": "pair-057",
+      "source_drug_key": "DB:DB06202",
+      "disease_mesh": "MESH:D015663",
+      "drug": "lasofoxifene",
+      "disease": "Postmenopausal osteoporosis",
+      "reference_ids": [
+        "DB06202_MESH_D015663_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:135938",
+      "submitted_target": "MONDO:0008159"
+    },
+    {
+      "pair_id": "pair-058",
+      "source_drug_key": "DB:DB02703",
+      "disease_mesh": "MESH:D000073605",
+      "drug": "fusidic acid",
+      "disease": "Spotted Fever Group Rickettsiosis",
+      "reference_ids": [
+        "DB02703_MESH_D000073605_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:29013",
+      "submitted_target": "MONDO:0001195"
+    },
+    {
+      "pair_id": "pair-059",
+      "source_drug_key": "DB:DB01234",
+      "disease_mesh": "MESH:D013966",
+      "drug": "dexamethasone",
+      "disease": "Thyroiditis",
+      "reference_ids": [
+        "DB01234_MESH_D013966_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:41879",
+      "submitted_target": "MONDO:0004126"
+    },
+    {
+      "pair_id": "pair-060",
+      "source_drug_key": "DB:DB09345",
+      "disease_mesh": "MESH:D011538",
+      "drug": "pramocaine",
+      "disease": "Pruritus Ani",
+      "reference_ids": [
+        "DB09345_MESH_D011538_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8357",
+      "submitted_target": "UMLS:C0033775"
+    },
+    {
+      "pair_id": "pair-061",
+      "source_drug_key": "DB:DB00741",
+      "disease_mesh": "MESH:D004892",
+      "drug": "hydrocortisone",
+      "disease": "Erythema Multiforme",
+      "reference_ids": [
+        "DB00741_MESH_D004892_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:17650",
+      "submitted_target": "MONDO:0006545"
+    },
+    {
+      "pair_id": "pair-062",
+      "source_drug_key": "DB:DB09345",
+      "disease_mesh": "MESH:D014008",
+      "drug": "pramocaine",
+      "disease": "Tinea pedis",
+      "reference_ids": [
+        "DB09345_MESH_D014008_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8357",
+      "submitted_target": "MONDO:0005984"
+    },
+    {
+      "pair_id": "pair-063",
+      "source_drug_key": "DB:DB00053",
+      "disease_mesh": "MESH:D005776",
+      "drug": "imiglucerase",
+      "disease": "Gaucher Disease",
+      "reference_ids": [
+        "DB00053_MESH_D005776_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "NCBIGene:2629",
+      "submitted_target": "MONDO:0018150"
+    },
+    {
+      "pair_id": "pair-064",
+      "source_drug_key": "DB:DB00315",
+      "disease_mesh": "MESH:D008881",
+      "drug": "zolmitriptan",
+      "disease": "Migraine",
+      "reference_ids": [
+        "DB00315_MESH_D008881_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:10124",
+      "submitted_target": "MONDO:0005277"
+    },
+    {
+      "pair_id": "pair-065",
+      "source_drug_key": "DB:DB01260",
+      "disease_mesh": "MESH:D011538",
+      "drug": "desonide",
+      "disease": "Pruritus Ani",
+      "reference_ids": [
+        "DB01260_MESH_D011538_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:204734",
+      "submitted_target": "UMLS:C0033775"
+    },
+    {
+      "pair_id": "pair-066",
+      "source_drug_key": "DB:DB00603",
+      "disease_mesh": "MESH:D019584",
+      "drug": "Medroxyprogesterone",
+      "disease": "Menopausal flushing",
+      "reference_ids": [
+        "DB00603_MESH_D019584_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6715",
+      "submitted_target": "HP:0031217"
+    },
+    {
+      "pair_id": "pair-067",
+      "source_drug_key": "DB:DB00635",
+      "disease_mesh": "MESH:D012871",
+      "drug": "prednisone",
+      "disease": "Skin Diseases",
+      "reference_ids": [
+        "DB00635_MESH_D012871_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8382",
+      "submitted_target": "MONDO:0005093"
+    },
+    {
+      "pair_id": "pair-068",
+      "source_drug_key": "DB:DB00741",
+      "disease_mesh": "MESH:D014008",
+      "drug": "hydrocortisone",
+      "disease": "Tinea Pedis",
+      "reference_ids": [
+        "DB00741_MESH_D014008_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:17650",
+      "submitted_target": "MONDO:0005984"
+    },
+    {
+      "pair_id": "pair-069",
+      "source_drug_key": "DB:DB00959",
+      "disease_mesh": "MESH:D011657",
+      "drug": "methylprednisolone",
+      "disease": "Pulmonary Eosinophilia",
+      "reference_ids": [
+        "DB00959_MESH_D011657_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6888",
+      "submitted_target": "MONDO:0004802"
+    },
+    {
+      "pair_id": "pair-070",
+      "source_drug_key": "DB:DB02266",
+      "disease_mesh": "MESH:D010146",
+      "drug": "flufenamic acid",
+      "disease": "Pain",
+      "reference_ids": [
+        "DB02266_MESH_D010146_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:42638",
+      "submitted_target": "HP:0012531"
+    },
+    {
+      "pair_id": "pair-071",
+      "source_drug_key": "DB:DB00559",
+      "disease_mesh": "MESH:D006976",
+      "drug": "bosentan",
+      "disease": "Pulmonary hypertension",
+      "reference_ids": [
+        "DB00559_MESH_D006976_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:31300",
+      "submitted_target": "MONDO:0005149"
+    },
+    {
+      "pair_id": "pair-072",
+      "source_drug_key": "DB:DB01165",
+      "disease_mesh": "MESH:D011023",
+      "drug": "ofloxacin",
+      "disease": "Pneumonia, Staphylococcal",
+      "reference_ids": [
+        "DB01165_MESH_D011023_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:194135",
+      "submitted_target": "MONDO:0005970"
+    },
+    {
+      "pair_id": "pair-073",
+      "source_drug_key": "DB:DB00684",
+      "disease_mesh": "MESH:D013203",
+      "drug": "tobramycin",
+      "disease": "Staphylococcal Infections",
+      "reference_ids": [
+        "DB00684_MESH_D013203_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:28864",
+      "submitted_target": "MONDO:0024313"
+    },
+    {
+      "pair_id": "pair-074",
+      "source_drug_key": "DB:DB09043",
+      "disease_mesh": "MESH:D003924",
+      "drug": "albiglutide",
+      "disease": "Diabetes mellitus type 2",
+      "reference_ids": [
+        "DB09043_MESH_D003924_1"
+      ],
+      "query_ready": false,
+      "skip_reason": "endpoint_unmapped_ambiguous_or_inconsistent_across_references",
+      "submitted_source": null,
+      "submitted_target": "MONDO:0005148"
+    },
+    {
+      "pair_id": "pair-075",
+      "source_drug_key": "DB:DB01272",
+      "disease_mesh": "MESH:D006009",
+      "drug": "alglucosidase alfa",
+      "disease": "Lysosomal alpha-1,4-glucosidase deficiency - infantile onset",
+      "reference_ids": [
+        "DB01272_MESH_D006009_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "NCBIGene:2548",
+      "submitted_target": "MONDO:0009290"
+    },
+    {
+      "pair_id": "pair-076",
+      "source_drug_key": "DB:DB00874",
+      "disease_mesh": "MESH:D065631",
+      "drug": "guaifenesin",
+      "disease": "Allergic rhinitis",
+      "reference_ids": [
+        "DB00874_MESH_D065631_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:5551",
+      "submitted_target": "MONDO:0011786"
+    },
+    {
+      "pair_id": "pair-077",
+      "source_drug_key": "DB:DB00091",
+      "disease_mesh": "MESH:D001172",
+      "drug": "ciclosporin",
+      "disease": "Rheumatoid arthritis",
+      "reference_ids": [
+        "DB00091_MESH_D001172_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "UMLS:C0010592",
+      "submitted_target": "MONDO:0008383"
+    },
+    {
+      "pair_id": "pair-078",
+      "source_drug_key": "DB:DB09098",
+      "disease_mesh": "MESH:D004393",
+      "drug": "somatrem",
+      "disease": "Pituitary dwarfism",
+      "reference_ids": [
+        "DB09098_MESH_D004393_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "UMLS:C0143083",
+      "submitted_target": "MONDO:0006909"
+    },
+    {
+      "pair_id": "pair-079",
+      "source_drug_key": "DB:DB00446",
+      "disease_mesh": "MESH:D001907",
+      "drug": "chloramphenicol",
+      "disease": "Boutonneuse fever",
+      "reference_ids": [
+        "DB00446_MESH_D001907_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:17698",
+      "submitted_target": "MONDO:0024472"
+    },
+    {
+      "pair_id": "pair-080",
+      "source_drug_key": "DB:DB00635",
+      "disease_mesh": "MESH:D008224",
+      "drug": "prednisone",
+      "disease": "Lymphoma, Follicular",
+      "reference_ids": [
+        "DB00635_MESH_D008224_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8382",
+      "submitted_target": "MONDO:0018906"
+    },
+    {
+      "pair_id": "pair-081",
+      "source_drug_key": "DB:DB00624",
+      "disease_mesh": "MESH:D005058",
+      "drug": "Testosterone",
+      "disease": "Male hypogonadism",
+      "reference_ids": [
+        "DB00624_MESH_D005058_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:17347",
+      "submitted_target": "MONDO:0005758"
+    },
+    {
+      "pair_id": "pair-082",
+      "source_drug_key": "DB:DB00056",
+      "disease_mesh": "MESH:D015470",
+      "drug": "Gemtuzumab ozogamicin",
+      "disease": "Acute myeloid leukemia, disease",
+      "reference_ids": [
+        "DB00056_MESH_D015470_3"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "UMLS:C0872968",
+      "submitted_target": "MONDO:0018874"
+    },
+    {
+      "pair_id": "pair-083",
+      "source_drug_key": "DB:DB00977",
+      "disease_mesh": "MESH:D065446",
+      "drug": "Ethinylestradiol",
+      "disease": "Premenstrual dysphoric disorder",
+      "reference_ids": [
+        "DB00977_MESH_D065446_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:4903",
+      "submitted_target": "MONDO:1010182"
+    },
+    {
+      "pair_id": "pair-084",
+      "source_drug_key": "DB:DB00747",
+      "disease_mesh": "MESH:D043183",
+      "drug": "scopolamine",
+      "disease": "Irritable bowel syndrome",
+      "reference_ids": [
+        "DB00747_MESH_D043183_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:16794",
+      "submitted_target": "MONDO:0005052"
+    },
+    {
+      "pair_id": "pair-085",
+      "source_drug_key": "DB:DB06767",
+      "disease_mesh": "MESH:D003371",
+      "drug": "ammonium chloride",
+      "disease": "Cough",
+      "reference_ids": [
+        "DB06767_MESH_D003371_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:31206",
+      "submitted_target": "HP:0012735"
+    },
+    {
+      "pair_id": "pair-086",
+      "source_drug_key": "DB:DB06168",
+      "disease_mesh": "MESH:D010505",
+      "drug": "canakinumab",
+      "disease": "Familial Mediterranean fever",
+      "reference_ids": [
+        "DB06168_MESH_D010505_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "UMLS:C2718754",
+      "submitted_target": "MONDO:0018088"
+    },
+    {
+      "pair_id": "pair-087",
+      "source_drug_key": "DB:DB00319",
+      "disease_mesh": "MESH:D018784",
+      "drug": "piperacillin",
+      "disease": "Abdominal abscess",
+      "reference_ids": [
+        "DB00319_MESH_D018784_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8232",
+      "submitted_target": "UMLS:C0243001"
+    },
+    {
+      "pair_id": "pair-088",
+      "source_drug_key": "DB:DB00851",
+      "disease_mesh": "MESH:D006689",
+      "drug": "dacarbazine",
+      "disease": "Hodgkin's disease",
+      "reference_ids": [
+        "DB00851_MESH_D006689_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:177836",
+      "submitted_target": "MONDO:0004952"
+    },
+    {
+      "pair_id": "pair-089",
+      "source_drug_key": "DB:DB00541",
+      "disease_mesh": "MESH:D009396",
+      "drug": "vincristine",
+      "disease": "Nephroblastoma",
+      "reference_ids": [
+        "DB00541_MESH_D009396_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:28445",
+      "submitted_target": "MONDO:0006058"
+    },
+    {
+      "pair_id": "pair-090",
+      "source_drug_key": "DB:DB00691",
+      "disease_mesh": "MESH:D006973",
+      "drug": "moexipril",
+      "disease": "Hypertension",
+      "reference_ids": [
+        "DB00691_MESH_D006973_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:6960",
+      "submitted_target": "MONDO:0005044"
+    },
+    {
+      "pair_id": "pair-091",
+      "source_drug_key": "DB:DB05812",
+      "disease_mesh": "MESH:D011471",
+      "drug": "abiraterone acetate",
+      "disease": "Malignant tumor of prostate",
+      "reference_ids": [
+        "DB05812_MESH_D011471_1",
+        "DB05812_MESH_D011471_2",
+        "DB05812_MESH_D011471_3",
+        "DB05812_MESH_D011471_4",
+        "DB05812_MESH_D011471_5",
+        "DB05812_MESH_D011471_6"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:68642",
+      "submitted_target": "MONDO:0008315"
+    },
+    {
+      "pair_id": "pair-092",
+      "source_drug_key": "DB:DB08936",
+      "disease_mesh": "MESH:D065631",
+      "drug": "chlorcyclizine",
+      "disease": "Allergic rhinitis",
+      "reference_ids": [
+        "DB08936_MESH_D065631_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:94402",
+      "submitted_target": "MONDO:0011786"
+    },
+    {
+      "pair_id": "pair-093",
+      "source_drug_key": "DB:DB08797",
+      "disease_mesh": "MESH:D005334",
+      "drug": "Salicylamide",
+      "disease": "Fever",
+      "reference_ids": [
+        "DB08797_MESH_D005334_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:32114",
+      "submitted_target": "HP:0001945"
+    },
+    {
+      "pair_id": "pair-094",
+      "source_drug_key": "DB:DB05109",
+      "disease_mesh": "MESH:D008080",
+      "drug": "Trabectedin",
+      "disease": "Liposarcoma",
+      "reference_ids": [
+        "DB05109_MESH_D008080_1"
+      ],
+      "query_ready": false,
+      "skip_reason": "endpoint_unmapped_ambiguous_or_inconsistent_across_references",
+      "submitted_source": null,
+      "submitted_target": "MONDO:0005060"
+    },
+    {
+      "pair_id": "pair-095",
+      "source_drug_key": "DB:DB00468",
+      "disease_mesh": "MESH:D016778",
+      "drug": "Quinine",
+      "disease": "Malaria, Falciparum",
+      "reference_ids": [
+        "DB00468_MESH_D016778_1",
+        "DB00468_MESH_D016778_2"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:15854",
+      "submitted_target": "MONDO:0005920"
+    },
+    {
+      "pair_id": "pair-096",
+      "source_drug_key": "DB:DB00201",
+      "disease_mesh": "MESH:D003027",
+      "drug": "caffeine",
+      "disease": "Cluster Headache",
+      "reference_ids": [
+        "DB00201_MESH_D003027_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:27732",
+      "submitted_target": "MONDO:0043537"
+    },
+    {
+      "pair_id": "pair-097",
+      "source_drug_key": "DB:DB00759",
+      "disease_mesh": "MESH:D001991",
+      "drug": "tetracycline",
+      "disease": "Bronchitis",
+      "reference_ids": [
+        "DB00759_MESH_D001991_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:27902",
+      "submitted_target": "MONDO:0003781"
+    },
+    {
+      "pair_id": "pair-098",
+      "source_drug_key": "DB:DB00476",
+      "disease_mesh": "MESH:D005356",
+      "drug": "duloxetine",
+      "disease": "Fibromyalgia",
+      "reference_ids": [
+        "DB00476_MESH_D005356_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:36795",
+      "submitted_target": "MONDO:0005546"
+    },
+    {
+      "pair_id": "pair-099",
+      "source_drug_key": "DB:DB00457",
+      "disease_mesh": "MESH:D006973",
+      "drug": "prazosin",
+      "disease": "Hypertensive disorder",
+      "reference_ids": [
+        "DB00457_MESH_D006973_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8364",
+      "submitted_target": "MONDO:0005044"
+    },
+    {
+      "pair_id": "pair-100",
+      "source_drug_key": "DB:DB00635",
+      "disease_mesh": "MESH:D000799",
+      "drug": "prednisone",
+      "disease": "Angioedema",
+      "reference_ids": [
+        "DB00635_MESH_D000799_1"
+      ],
+      "query_ready": true,
+      "skip_reason": null,
+      "submitted_source": "CHEBI:8382",
+      "submitted_target": "MONDO:0010481"
+    }
+  ],
+  "completed_at_utc": "2026-12-16T02:13:05.762845+00:00"
+}

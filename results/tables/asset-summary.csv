@@ -1,0 +1,3 @@
+mapping_policy,asset_type,tests,passed,mean_ndcg,pass_rate
+normalization_first,1-node,353,113,0.08949906319865632,0.32011331444759206
+normalization_first,2-node,730,9,0.002098389562056613,0.012328767123287671

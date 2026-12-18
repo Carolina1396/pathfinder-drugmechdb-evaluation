@@ -1,0 +1,12 @@
+{
+  "completed_at_utc": "2026-12-16T01:56:27.372710+00:00",
+  "graph_release": "1.0.2",
+  "graph_build": "388d8fe696cb",
+  "babel_version": "2026jul22",
+  "confirmed_graph_records": 406,
+  "mapping_class_counts": {
+    "strict_compatible": 342,
+    "graph_grouping_beyond_strict": 71,
+    "unmapped": 27
+  }
+}

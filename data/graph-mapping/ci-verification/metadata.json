@@ -1,0 +1,13 @@
+{
+  "url": "https://retriever.ci.transltr.io/rehydrate",
+  "completed_at_utc": "2026-12-17T16:22:42.782231+00:00",
+  "http_status": 200,
+  "response_sha256": "8b33760541c10e8f1331e46575eb3b2db6fb335232832ed05db7e86f6c7287cc",
+  "data_release_versions": {
+    "infores:dogpark-tier0": "1.0.2"
+  },
+  "equivalence_lists_match_local": {
+    "MONDO:0000837": true,
+    "GO:0045453": true
+  }
+}

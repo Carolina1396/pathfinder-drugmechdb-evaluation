@@ -1,0 +1,15 @@
+{
+  "query_cases": 17,
+  "assets": 79,
+  "asset_statuses": {
+    "PASSED": 26,
+    "FAILED": 53
+  },
+  "http_statuses": {
+    "200": 17
+  },
+  "returned_paths": 8331,
+  "passing_assets_with_first_match_top_10": 4,
+  "combined_node_assets": 11,
+  "combined_node_assets_passed": 0
+}

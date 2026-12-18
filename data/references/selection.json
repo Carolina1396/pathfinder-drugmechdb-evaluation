@@ -1,0 +1,22 @@
+{
+  "selected_at_utc": "2026-12-16T01:56:00.329529+00:00",
+  "seed": 20261216,
+  "method": "random.Random(seed).sample(sorted unique (drugbank or drug_mesh when DrugBank is missing, disease_mesh) pairs, size), without replacement",
+  "python_version": "3.11.12 (main, May 24 2025, 19:14:29) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "source_provenance": {
+    "repository": "https://github.com/SuLab/DrugMechDB",
+    "commit": "aef224217071216748740c10faeb6db8e3f15901",
+    "commit_date": "2026-06-03T01:25:55Z",
+    "source_url": "https://raw.githubusercontent.com/SuLab/DrugMechDB/aef224217071216748740c10faeb6db8e3f15901/indication_paths.json",
+    "retrieved_at_utc": "2026-12-14T15:31:22.126799+00:00",
+    "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+    "records": 4846
+  },
+  "population_pairs": 4648,
+  "population_records": 4846,
+  "sample_size": 100,
+  "preselection_eligibility_filter": false,
+  "replacement_of_unresolved_pairs": false,
+  "include_all_source_records_for_each_pair": true,
+  "population_sha256": "1ce05ef2ff4a94c445677c0116f4447230cb76cb7532d13bcf885e4130a5c4c8"
+}
