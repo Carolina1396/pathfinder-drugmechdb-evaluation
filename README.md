@@ -39,3 +39,36 @@ provenance/               Versions, checksums, reference draft, licenses, pinned
 tests/                    Metric boundary checks
 ```
 
+
+## ARAX comparison
+
+The same frozen cohort, requests, normalization-first mappings, and 160 usable reference sequences are evaluated against Shepherd's ARAX Pathfinder worker.
+
+- [ARAGORN–ARAX comparison report](runs/arax-ci-20261218T232533Z/report.md)
+- [One notebook for both analyses](analysis.ipynb)
+- [ARAX query outcomes and timings](runs/arax-ci-20261218T232533Z/analysis/queries.csv)
+
+Rebuild the comparison offline:
+
+```sh
+python3 compare_arax.py --run runs/arax-ci-20261218T232533Z
+python3 compare_arax.py --run runs/arax-ci-20261218T232533Z --check
+```
+
+The fixed-benchmark results retain all 160 references and all 353 one-node / 730 two-node assets. Unavailable responses contribute zero to these end-to-end scores, while query errors, successful empty results, and mapping exclusions are reported separately. A second comparison uses only pairs with compatible successful responses from both workers. The distinct-node table retains all 440 source IDs and uses Found / Mapped.
+
+The ARAX API currently omits graph-release metadata. Endpoint IDs and overlapping graph-equivalence records are checked against the frozen evidence, but complete graph-version parity is unconfirmed. The runs also occurred on different dates.
+
+### Collect a new ARAX run
+
+This command sends live requests; use a new UTC timestamp for each independent run. It reuses the saved 98 query-ready requests, with concurrency two, a 330-second client timeout, and no automatic retries. The other two pairs remain preparation exclusions.
+
+```sh
+python3 collect_arax.py --run runs/arax-ci-YYYYMMDDTHHMMSSZ --pairs pair-025 pair-032 pair-057
+python3 compare_arax.py --run runs/arax-ci-YYYYMMDDTHHMMSSZ --inspect
+# After inspecting the pilot, collect the remaining requests:
+python3 collect_arax.py --run runs/arax-ci-YYYYMMDDTHHMMSSZ
+python3 compare_arax.py --run runs/arax-ci-YYYYMMDDTHHMMSSZ
+```
+
+Collection resumes only requests without a saved outcome; it does not overwrite responses or retry failed requests. Each run contains frozen input snapshots, exact requests, complete compressed responses, logs, timing/status metadata, checksums, per-reference/asset/node results, and a generated report.

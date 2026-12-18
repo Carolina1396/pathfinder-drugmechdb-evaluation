@@ -1,0 +1,28 @@
+{
+  "message": {
+    "query_graph": {
+      "nodes": {
+        "n0": {
+          "ids": [
+            "NCBIGene:2629"
+          ]
+        },
+        "n1": {
+          "ids": [
+            "MONDO:0018150"
+          ]
+        }
+      },
+      "paths": {
+        "p0": {
+          "subject": "n0",
+          "object": "n1"
+        }
+      }
+    }
+  },
+  "parameters": {
+    "bypass_cache": true,
+    "timeout": 300
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "message": {
+    "query_graph": {
+      "nodes": {
+        "n0": {
+          "ids": [
+            "UMLS:C0143083"
+          ]
+        },
+        "n1": {
+          "ids": [
+            "MONDO:0006909"
+          ]
+        }
+      },
+      "paths": {
+        "p0": {
+          "subject": "n0",
+          "object": "n1"
+        }
+      }
+    }
+  },
+  "parameters": {
+    "bypass_cache": true,
+    "timeout": 300
+  }
+}

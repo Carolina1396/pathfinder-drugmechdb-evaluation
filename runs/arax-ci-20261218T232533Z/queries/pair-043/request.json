@@ -1,0 +1,28 @@
+{
+  "message": {
+    "query_graph": {
+      "nodes": {
+        "n0": {
+          "ids": [
+            "CHEBI:4513"
+          ]
+        },
+        "n1": {
+          "ids": [
+            "MONDO:0005068"
+          ]
+        }
+      },
+      "paths": {
+        "p0": {
+          "subject": "n0",
+          "object": "n1"
+        }
+      }
+    }
+  },
+  "parameters": {
+    "bypass_cache": true,
+    "timeout": 300
+  }
+}

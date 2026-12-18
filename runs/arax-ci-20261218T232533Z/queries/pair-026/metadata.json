@@ -1,0 +1,15 @@
+{
+  "completed_at_utc": "2026-12-18T23:35:27.858557+00:00",
+  "data_release_versions": null,
+  "elapsed_seconds": 40.76,
+  "http_status": 200,
+  "outcome": "response_received",
+  "pair_id": "pair-026",
+  "request_sha256": "9a392515defbd17cece271cad75a6ea1f077892dbd2518034dc9c5707e8cb93c",
+  "response_bytes": 4210503,
+  "response_sha256": "f6213af7c2e10278c7c22e37239791fa53186c72fa605239ea66a1710bfaa1fa",
+  "returned_results": 1,
+  "service_status": null,
+  "started_at_utc": "2026-12-18T23:34:47.098891+00:00",
+  "url": "https://shepherd.ci.transltr.io/arax/query"
+}

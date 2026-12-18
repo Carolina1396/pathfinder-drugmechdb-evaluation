@@ -1,0 +1,140 @@
+{
+  "analysis_code_sha256": {
+    "compare_arax.py": "8005db377d33f6c7c54a40c37cae55c57be51b8dfe1e6845ce4044799e5052df",
+    "reproduce.py": "019f74f37a44c084b3cc7b186c965a6e2ed4bcfa6bf8d280f6d25bf72c8f82a4"
+  },
+  "aragorn_fixed": {
+    "all_node_matches": 5,
+    "all_nodes_uniquely_mapped": 165,
+    "any_intermediate_matches": 130,
+    "assessable_multihop_paths": 157,
+    "assessable_paths": 160,
+    "assets": {
+      "1-node": {
+        "mean_ndcg": 0.08949906319865632,
+        "passed": 113,
+        "tests": 353
+      },
+      "2-node": {
+        "mean_ndcg": 0.002098389562056613,
+        "passed": 9,
+        "tests": 730
+      }
+    },
+    "collapsed_paths": 5,
+    "exact_matches": 3,
+    "exact_multihop_matches": 0,
+    "mean_all_node_ndcg": 0.02261417896222766,
+    "reference_paths": 212
+  },
+  "aragorn_shared_success": {
+    "all_node_matches": 5,
+    "all_nodes_uniquely_mapped": 165,
+    "any_intermediate_matches": 130,
+    "assessable_multihop_paths": 157,
+    "assessable_paths": 160,
+    "assets": {
+      "1-node": {
+        "mean_ndcg": 0.08949906319865632,
+        "passed": 113,
+        "tests": 353
+      },
+      "2-node": {
+        "mean_ndcg": 0.002098389562056613,
+        "passed": 9,
+        "tests": 730
+      }
+    },
+    "collapsed_paths": 5,
+    "exact_matches": 3,
+    "exact_multihop_matches": 0,
+    "mean_all_node_ndcg": 0.02261417896222766,
+    "reference_paths": 206
+  },
+  "arax_distinct": {
+    "expected": 440,
+    "found": 241,
+    "mapped": 412
+  },
+  "arax_fixed": {
+    "all_node_matches": 5,
+    "all_nodes_uniquely_mapped": 165,
+    "any_intermediate_matches": 130,
+    "assessable_multihop_paths": 157,
+    "assessable_paths": 160,
+    "assets": {
+      "1-node": {
+        "mean_ndcg": 0.1459885036918153,
+        "passed": 119,
+        "tests": 353
+      },
+      "2-node": {
+        "mean_ndcg": 0.00784307256982054,
+        "passed": 25,
+        "tests": 730
+      }
+    },
+    "collapsed_paths": 5,
+    "exact_matches": 0,
+    "exact_multihop_matches": 0,
+    "mean_all_node_ndcg": 0.020484051119379728,
+    "reference_paths": 212
+  },
+  "arax_query_outcomes": {
+    "preparation_excluded": 2,
+    "success_with_paths": 98
+  },
+  "arax_returned_paths": 48580,
+  "arax_shared_success": {
+    "all_node_matches": 5,
+    "all_nodes_uniquely_mapped": 165,
+    "any_intermediate_matches": 130,
+    "assessable_multihop_paths": 157,
+    "assessable_paths": 160,
+    "assets": {
+      "1-node": {
+        "mean_ndcg": 0.1459885036918153,
+        "passed": 119,
+        "tests": 353
+      },
+      "2-node": {
+        "mean_ndcg": 0.00784307256982054,
+        "passed": 25,
+        "tests": 730
+      }
+    },
+    "collapsed_paths": 5,
+    "exact_matches": 0,
+    "exact_multihop_matches": 0,
+    "mean_all_node_ndcg": 0.020484051119379728,
+    "reference_paths": 206
+  },
+  "graph_release_unreported_pairs": 98,
+  "mapping_records_checked": 1593,
+  "ndcg_matches_pinned_testharness": true,
+  "reference_hop_counts": {
+    "1": 3,
+    "2": 3,
+    "3": 24,
+    "4": 27,
+    "5": 44,
+    "6": 26,
+    "7": 27,
+    "8": 6
+  },
+  "returned_hop_counts": {
+    "aragorn": {
+      "1": 93,
+      "2": 91,
+      "3": 3642,
+      "4": 44710
+    },
+    "arax": {
+      "3": 3059,
+      "4": 45521
+    }
+  },
+  "run_name": "arax-ci-20261218T232533Z",
+  "shared_success_pairs": 98,
+  "started_at_utc": "2026-12-18T23:25:33.985035+00:00"
+}

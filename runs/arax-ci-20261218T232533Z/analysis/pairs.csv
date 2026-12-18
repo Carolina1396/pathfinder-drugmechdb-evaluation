@@ -1,0 +1,101 @@
+pair_id,drug,disease,arax_outcome,aragorn_references,aragorn_multihop_references,aragorn_any_intermediate_matches,aragorn_exact_matches,aragorn_1-node_tests,aragorn_1-node_passed,aragorn_2-node_tests,aragorn_2-node_passed,arax_references,arax_multihop_references,arax_any_intermediate_matches,arax_exact_matches,arax_1-node_tests,arax_1-node_passed,arax_2-node_tests,arax_2-node_passed
+pair-001,minoxidil,Hypertension,success_with_paths,1,1,1,0,5,1,10,0,1,1,1,0,5,1,10,0
+pair-002,hydroxychloroquine,Systemic lupus erythematosus,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-003,Porfimer sodium,Malignant tumor of esophagus,success_with_paths,1,1,0,0,2,0,1,0,1,1,0,0,2,0,1,0
+pair-004,luseogliflozin,Diabetes mellitus type 2,success_with_paths,2,2,2,0,6,3,11,0,2,2,2,0,6,3,11,2
+pair-005,catridecacog,Hereditary factor XIII A subunit deficiency,success_with_paths,1,1,1,0,2,1,1,0,1,1,1,0,2,1,1,0
+pair-006,tafluprost,Open-angle glaucoma,success_with_paths,1,1,1,0,5,2,10,0,1,1,1,0,5,3,10,1
+pair-007,Etravirine,Human immunodeficiency virus infection,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-008,oxytetracycline,Yaws,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-009,clocortolone pivalate,Discoid lupus erythematosus,success_with_paths,2,2,2,0,6,2,14,0,2,2,2,0,6,3,14,0
+pair-010,chlortalidone,Edema,success_with_paths,1,1,1,0,4,2,6,0,1,1,1,0,4,1,6,0
+pair-011,crotamiton,Itching of skin,success_with_paths,1,1,1,0,2,2,1,0,1,1,1,0,2,1,1,0
+pair-012,belinostat,"Lymphoma, T-Cell, Peripheral",success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-013,levomilnacipran,Major depressive disorder,success_with_paths,2,2,2,0,6,3,6,1,2,2,2,0,6,3,6,1
+pair-014,hydroxycarbamide,Malignant tumor of ovary,success_with_paths,1,1,1,0,3,1,3,0,1,1,1,0,3,1,3,0
+pair-015,Ephedrine,Bronchospasm,success_with_paths,1,1,1,0,2,1,1,0,1,1,1,0,2,1,1,0
+pair-016,Phytomenadione,Hypocalcemia,success_with_paths,1,1,1,0,2,1,1,0,1,1,1,0,2,1,1,0
+pair-017,moxifloxacin,Plague,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-018,dihydrocodeine,Rhinitis,success_with_paths,1,1,0,0,5,0,10,0,1,1,0,0,5,0,10,0
+pair-019,meticillin,Staphylococcal pneumonia,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-020,desoximetasone,Atopic dermatitis,success_with_paths,1,1,1,0,4,2,6,0,1,1,1,0,4,2,6,0
+pair-021,cefuroxime,Streptococcal Infections,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-022,foscarnet,Cytomegalovirus Retinitis,success_with_paths,1,1,0,0,3,0,3,0,1,1,0,0,3,0,3,0
+pair-023,fenoprofen,Osteoarthritis,success_with_paths,4,4,4,0,6,3,13,0,4,4,4,0,6,2,13,0
+pair-024,ticarcillin,Salpingitis,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-025,Calcium Carbonate,Hypocalcemia,success_with_paths,1,1,1,0,1,1,0,0,1,1,0,0,1,0,0,0
+pair-026,sumatriptan,Cluster headache syndrome,success_with_paths,2,2,2,0,4,2,2,0,2,2,2,0,4,3,2,1
+pair-027,Clobetasol,Scalp Dermatoses,success_with_paths,1,1,1,0,6,1,15,0,1,1,1,0,6,1,15,0
+pair-028,mometasone furoate,"Lymphoma, T-Cell, Cutaneous",success_with_paths,1,1,1,0,4,1,6,0,1,1,1,0,4,1,6,0
+pair-029,cortisone acetate,Keratitis,success_with_paths,12,12,8,0,12,1,37,0,12,12,9,0,12,3,37,0
+pair-030,Liothyronine,Simple goiter,success_with_paths,2,2,2,0,5,3,9,0,2,2,2,0,5,3,9,0
+pair-031,betamethasone acetate,Tenosynovitis,success_with_paths,4,4,4,0,9,3,28,0,4,4,4,0,9,3,28,0
+pair-032,betamethasone acetate,Adrenal Insufficiency,success_with_paths,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+pair-033,histamine,Osteoarthritis,success_with_paths,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+pair-034,clavulanic acid,Staphylococcal pneumonia,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-035,hydrocortisone,"Conjunctivitis, Allergic",success_with_paths,4,4,4,0,9,3,28,0,4,4,4,0,9,3,28,0
+pair-036,sincalide,GallBladder Diseases (Diagnostic),success_with_paths,1,1,0,0,1,0,0,0,1,1,0,0,1,0,0,0
+pair-037,dexamethasone,Edema of larynx,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-038,ceftazidime,Endometritis,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-039,ofloxacin,Abdominal abscess,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-040,Phenytoin,Seizures,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-041,doxycycline,"Pneumonia, Mycoplasma",success_with_paths,1,1,1,0,4,1,6,0,1,1,1,0,4,1,6,0
+pair-042,Drostanolone propionate,Breast Neoplasms,success_with_paths,1,1,1,0,3,2,3,1,1,1,1,0,3,2,3,1
+pair-043,dicoumarol,Myocardial infarction,success_with_paths,1,1,1,0,5,1,10,0,1,1,1,0,5,1,10,0
+pair-044,ticarcillin,"Pneumonia, Staphylococcal",success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-045,triamcinolone,Hodgkin Disease,success_with_paths,4,4,4,0,9,3,28,0,4,4,4,0,9,2,28,0
+pair-046,methylprednisolone,"Dermatitis, Seborrheic",success_with_paths,4,4,4,0,9,3,28,0,4,4,4,0,9,1,28,0
+pair-047,lomustine,Hodgkin's disease,success_with_paths,1,1,0,0,3,0,3,0,1,1,0,0,3,0,3,0
+pair-048,desoximetasone,Pruritus ani,success_with_paths,1,1,1,0,5,2,10,0,1,1,1,0,5,2,10,0
+pair-049,ergocalciferol,Vitamin D deficiency,success_with_paths,1,1,1,0,3,1,3,0,1,1,1,0,3,1,3,0
+pair-050,levofloxacin,Staphylococcal pneumonia,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-051,chloroquine,Falciparum malaria,success_with_paths,2,2,2,0,3,3,2,0,2,2,0,0,3,0,2,0
+pair-052,Carbenicillin,Prostatitis,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-053,almitrine,Chronic obstructive lung disease,success_with_paths,2,2,2,0,5,1,9,0,2,2,2,0,5,2,9,0
+pair-054,cholic acid,Constipation,success_with_paths,1,1,0,0,1,0,0,0,1,1,0,0,1,0,0,0
+pair-055,testosterone cypionate,Menopausal flushing,success_with_paths,1,1,0,0,2,0,1,0,1,1,1,0,2,1,1,0
+pair-056,cholic acid,Cholelithiasis,success_with_paths,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+pair-057,lasofoxifene,Postmenopausal osteoporosis,success_with_paths,2,2,2,0,4,2,5,0,2,2,1,0,4,1,5,0
+pair-058,fusidic acid,Spotted Fever Group Rickettsiosis,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-059,dexamethasone,Thyroiditis,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-060,pramocaine,Pruritus Ani,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-061,hydrocortisone,Erythema Multiforme,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-062,pramocaine,Tinea pedis,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-063,imiglucerase,Gaucher Disease,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-064,zolmitriptan,Migraine,success_with_paths,3,3,3,0,5,3,3,0,3,3,3,0,5,4,3,1
+pair-065,desonide,Pruritus Ani,success_with_paths,2,2,2,0,7,2,20,0,2,2,2,0,7,2,20,0
+pair-066,Medroxyprogesterone,Menopausal flushing,success_with_paths,2,2,2,0,4,2,2,0,2,2,2,0,4,2,2,0
+pair-067,prednisone,Skin Diseases,success_with_paths,4,4,4,0,10,2,37,0,4,4,4,0,10,4,37,3
+pair-068,hydrocortisone,Tinea Pedis,success_with_paths,4,4,4,0,9,3,28,0,4,4,4,0,9,2,28,0
+pair-069,methylprednisolone,Pulmonary Eosinophilia,success_with_paths,4,4,4,0,9,3,28,0,4,4,4,0,9,2,28,0
+pair-070,flufenamic acid,Pain,success_with_paths,2,2,2,0,5,2,9,0,2,2,2,0,5,3,9,1
+pair-071,bosentan,Pulmonary hypertension,success_with_paths,2,2,0,0,3,0,2,0,2,2,0,0,3,0,2,0
+pair-072,ofloxacin,"Pneumonia, Staphylococcal",success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-073,tobramycin,Staphylococcal Infections,success_with_paths,2,2,0,0,5,0,9,0,2,2,0,0,5,0,9,0
+pair-074,albiglutide,Diabetes mellitus type 2,preparation_excluded,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-075,alglucosidase alfa,"Lysosomal alpha-1,4-glucosidase deficiency - infantile onset",success_with_paths,1,1,1,0,5,1,10,0,1,1,1,0,5,2,10,0
+pair-076,guaifenesin,Allergic rhinitis,success_with_paths,1,1,0,0,2,0,1,0,1,1,0,0,2,0,1,0
+pair-077,ciclosporin,Rheumatoid arthritis,success_with_paths,4,4,0,0,7,0,20,0,4,4,4,0,7,2,20,0
+pair-078,somatrem,Pituitary dwarfism,success_with_paths,1,1,1,0,4,3,6,2,1,1,1,0,4,3,6,2
+pair-079,chloramphenicol,Boutonneuse fever,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-080,prednisone,"Lymphoma, Follicular",success_with_paths,4,4,4,0,10,4,37,1,4,4,4,0,10,3,37,2
+pair-081,Testosterone,Male hypogonadism,success_with_paths,1,1,0,0,3,0,3,0,1,1,1,0,3,1,3,0
+pair-082,Gemtuzumab ozogamicin,"Acute myeloid leukemia, disease",success_with_paths,1,1,0,0,2,0,1,0,1,1,0,0,2,0,1,0
+pair-083,Ethinylestradiol,Premenstrual dysphoric disorder,success_with_paths,1,1,1,0,4,1,6,0,1,1,0,0,4,0,6,0
+pair-084,scopolamine,Irritable bowel syndrome,success_with_paths,2,2,2,0,4,1,5,0,2,2,2,0,4,1,5,0
+pair-085,ammonium chloride,Cough,success_with_paths,1,1,0,0,3,0,3,0,1,1,0,0,3,0,3,0
+pair-086,canakinumab,Familial Mediterranean fever,success_with_paths,2,2,2,0,4,2,4,1,2,2,2,0,4,1,4,0
+pair-087,piperacillin,Abdominal abscess,success_with_paths,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-088,dacarbazine,Hodgkin's disease,success_with_paths,2,2,0,0,4,0,5,0,2,2,0,0,4,0,5,0
+pair-089,vincristine,Nephroblastoma,success_with_paths,1,1,0,0,4,0,6,0,1,1,1,0,4,1,6,0
+pair-090,moexipril,Hypertension,success_with_paths,2,2,2,0,5,1,9,0,2,2,2,0,5,1,9,0
+pair-091,abiraterone acetate,Malignant tumor of prostate,success_with_paths,17,17,17,0,15,7,36,0,17,17,17,0,15,10,36,1
+pair-092,chlorcyclizine,Allergic rhinitis,success_with_paths,1,1,1,0,4,1,6,0,1,1,1,0,4,1,6,0
+pair-093,Salicylamide,Fever,success_with_paths,2,2,2,0,5,1,9,0,2,2,2,0,5,2,9,0
+pair-094,Trabectedin,Liposarcoma,preparation_excluded,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair-095,Quinine,"Malaria, Falciparum",success_with_paths,4,4,4,0,7,2,9,0,4,4,0,0,7,0,9,0
+pair-096,caffeine,Cluster Headache,success_with_paths,2,2,2,0,6,1,14,0,2,2,2,0,6,3,14,1
+pair-097,tetracycline,Bronchitis,success_with_paths,1,1,0,0,3,0,3,0,1,1,1,0,3,1,3,0
+pair-098,duloxetine,Fibromyalgia,success_with_paths,2,2,2,0,9,6,20,2,2,2,2,0,9,5,20,4
+pair-099,prazosin,Hypertensive disorder,success_with_paths,3,3,3,0,6,4,12,0,3,3,3,0,6,4,12,0
+pair-100,prednisone,Angioedema,success_with_paths,4,4,4,0,10,3,37,1,4,4,4,0,10,5,37,4

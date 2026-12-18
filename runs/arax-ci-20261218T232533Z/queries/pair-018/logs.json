@@ -1,0 +1,52 @@
+[
+  {
+    "level": "INFO",
+    "message": "Getting message from db for query id 51bcebbf-9986-45db-856c-37d3326d4c12",
+    "timestamp": "2026-12-18T23:33:35.842452+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "Starting pathfinder.get_paths()",
+    "timestamp": "2026-12-18T23:33:35.851557+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "Calling get_paths() from catrax-pathfinder version: 3.1.0",
+    "timestamp": "2026-12-18T23:33:35.852225+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "Finding paths process has started",
+    "timestamp": "2026-12-18T23:33:35.852344+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "PathFinder found 500 paths",
+    "timestamp": "2026-12-18T23:33:53.847443+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "Number of edges cached: 80496",
+    "timestamp": "2026-12-18T23:33:53.937390+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "pathfinder.get_paths() finished in 18.323 seconds",
+    "timestamp": "2026-12-18T23:33:54.174769+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "Rehydrating knowledge graph with retriever",
+    "timestamp": "2026-12-18T23:33:54.175160+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "Task took 19.487679481506348",
+    "timestamp": "2026-12-18T23:33:55.334881+00:00"
+  },
+  {
+    "level": "INFO",
+    "message": "Finished task 1797636835347-0 in 0.013845443725585938",
+    "timestamp": "2026-12-18T23:33:55.362490+00:00"
+  }
+]

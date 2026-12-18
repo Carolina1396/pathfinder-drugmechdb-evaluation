@@ -1,0 +1,60 @@
+{
+  "definitions": {
+    "assets": "Distinct expected intermediate-node sets of size 1 or 2 within a query; both nodes must co-occur for size 2.",
+    "distinct_recovery": "Normalization-first with all preferred/equivalent IDs; unique candidates only. Found / Mapped includes endpoints and mapped IDs without query evidence.",
+    "mapping_reproduction": "Replay complete cached graph lookup evidence; full graph scan not rerun.",
+    "reference_policy": "Normalization-first with all preferred/equivalent IDs; unique candidates only for every metric. Reference and asset metrics exclude collapsed or incomplete sequences and require compatible saved responses."
+  },
+  "distinct": {
+    "expected": 440,
+    "found": 249,
+    "mapped": 412,
+    "query_evaluable": 402
+  },
+  "intermediate_occurrences": 833,
+  "mapping_statuses": {
+    "graph_ambiguous": 1,
+    "graph_unique": 412,
+    "graph_unmapped": 9,
+    "normalizer_unresolved": 18
+  },
+  "normalization_first": {
+    "all_node_matches": 5,
+    "all_nodes_uniquely_mapped": 165,
+    "any_intermediate_matches": 130,
+    "assessable_multihop_paths": 157,
+    "assessable_paths": 160,
+    "assets": {
+      "1-node": {
+        "mean_ndcg": 0.08949906319865632,
+        "passed": 113,
+        "tests": 353
+      },
+      "2-node": {
+        "mean_ndcg": 0.002098389562056613,
+        "passed": 9,
+        "tests": 730
+      }
+    },
+    "collapsed_paths": 5,
+    "exact_matches": 3,
+    "exact_multihop_matches": 0,
+    "mean_all_node_ndcg": 0.02261417896222766,
+    "reference_paths": 212
+  },
+  "population_pairs": 4648,
+  "returned_paths": 48536,
+  "run_id": "20261216T015815Z",
+  "selected_pairs": 100,
+  "source_records": 108,
+  "successful_queries": 98,
+  "validation": {
+    "all_asset_ndcg_scores_match_pinned_testharness": true,
+    "all_paths_reconstructed": true,
+    "all_raw_response_hashes_verified": true,
+    "cohort_resampled_from_source": true,
+    "distinct_node_counts_reproduced": true,
+    "input_files_verified": 431,
+    "normalization_first_counts_reproduced": true
+  }
+}
